@@ -1,0 +1,2855 @@
+{
+  "schema": "baba-lab.level-concepts.v1",
+  "cohort_sha256": "f5174a84e844a8ee701ddca43be041f261e1d9bbd014eb23fa8d677f5f39a523",
+  "method": "Three assistant reviewers divided the 75 levels into slices and inspected initial states and verified winning references. Teaching intent and novelty are analyst proposals, not designer-certified curriculum or measured agent learning.",
+  "definitions": {
+    "used_mechanics": "Mechanics or representational ideas used or exposed by the board/reference.",
+    "new_concepts": "Conservative proposed introductions or materially new combinations in this benchmark order. Empty on practice/recombination levels.",
+    "evidence": "A recorded winning-reference action and hash supporting the tag. Confidence is an analyst judgement."
+  },
+  "source_parts": [
+    {
+      "file": "level-concepts-001-025.json",
+      "sha256": "1bdd3ee7d3aa7319aef5013610ebc5fb4b9134aa7e5fbe3ada922a738d7932cd"
+    },
+    {
+      "file": "level-concepts-026-050.json",
+      "sha256": "c509aeac0f41812066ba07093dec5e693a5c00132c8336d0619a51aba8ceaba5"
+    },
+    {
+      "file": "level-concepts-051-075.json",
+      "sha256": "47fe8f2bc35a625ad69c78fa0502c4de5bfb548be5c7fb36ec5d0f12273bbf7d"
+    }
+  ],
+  "introductions": 27,
+  "practice": 48,
+  "levels": [
+    {
+      "task_id": "puzzle-001",
+      "used_mechanics": [
+        "you",
+        "push",
+        "win"
+      ],
+      "new_concepts": [
+        "you_push_win"
+      ],
+      "takeaway": "YOU determines the controlled object; PUSH objects can be moved and a WIN object is the destination.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "Initial rules include BABA IS YOU, ROCK IS PUSH, FLAG IS WIN and WALL IS STOP; three rock objects lie in the room.",
+          "state_hash": "941b932456e4562483052fbb742b24f557b8e41e0b6d83c1ce1595e6844d536c"
+        },
+        {
+          "source": "reference",
+          "action": 8,
+          "detail": "The reference wins after eight directional commands without changing a rule.",
+          "state_hash": "7bc5ceeb4d1eefb096d4664fbc6e766e41b13608fc806eb12c65b85e31151d71"
+        }
+      ],
+      "confidence": "high",
+      "name": "Baba Is You",
+      "world": "The Beginning",
+      "ordinal": 1,
+      "level_sha256": "24805945c144b2aa57cd6ce78458d395d2ea8deda9b3e6f0b1ae572ad361ca3b"
+    },
+    {
+      "task_id": "puzzle-002",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "text_as_object"
+      ],
+      "new_concepts": [
+        "rule_editing"
+      ],
+      "takeaway": "Words are physical objects: breaking a sentence removes its property and assembling a new sentence changes the goal.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 3,
+          "detail": "WALL IS STOP disappears from the active rules after its text is displaced.",
+          "state_hash": "04179fa6322bd3ffefaa1f1446680ab328e2ae656984b5904958587f212c8fa0"
+        },
+        {
+          "source": "reference",
+          "action": 60,
+          "detail": "FLAG IS WIN is assembled; the reference subsequently reaches a win at action 64.",
+          "state_hash": "410f369342fb02c41d120ab2f9662a0c5e8a135df5e67e6a2d8914852c2c21e0"
+        }
+      ],
+      "confidence": "high",
+      "name": "Where Do I Go?",
+      "world": "The Beginning",
+      "ordinal": 2,
+      "level_sha256": "b77703439bdcb9fd36262237f73cb60b56d87b313f3e540dfba92b6f5c7d016c"
+    },
+    {
+      "task_id": "puzzle-003",
+      "used_mechanics": [
+        "control_transfer",
+        "rule_editing",
+        "rule_breaking"
+      ],
+      "new_concepts": [
+        "control_follows_you"
+      ],
+      "takeaway": "The player is whichever noun has YOU, even a wall; the name or appearance of Baba is not essential.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "WALL IS YOU is active and the only controlled non-text object is a wall; the surrounding flag objects have FLAG IS STOP.",
+          "state_hash": "05e2a3285907382d7cba290f52d75579e8e55f558d4acccac573c5078a430761"
+        },
+        {
+          "source": "reference",
+          "action": 33,
+          "detail": "FLAG IS WIN is formed while WALL IS YOU remains active; the controlled wall wins at action 37.",
+          "state_hash": "0cdd9b301ffeb2d220036090b147198c9495f63486d6914ed501db26ed796f8a"
+        }
+      ],
+      "confidence": "high",
+      "name": "Now What Is This?",
+      "world": "The Beginning",
+      "ordinal": 3,
+      "level_sha256": "a3d9c812f69eb7db9248386584cce6e373643e5ae215155ff1da6bc1c90d0f28"
+    },
+    {
+      "task_id": "puzzle-004",
+      "used_mechanics": [
+        "sink",
+        "push",
+        "rule_editing",
+        "win_reassignment"
+      ],
+      "new_concepts": [
+        "sink"
+      ],
+      "takeaway": "A SINK object can consume an overlapping object and itself; sacrificing a pushable object can clear a route.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "WATER IS SINK is active alongside ROCK IS PUSH and FLAG IS WIN.",
+          "state_hash": "13ea090130caec454580da67e9e16754bef7a6e469f913bdf802f1cd4eecc5fd"
+        },
+        {
+          "source": "reference",
+          "action": 15,
+          "detail": "A rock and a water tile are both removed in the same transition.",
+          "state_hash": "b43f4af6acd2539c7d3a12c21d00087322b1b62a8f3513580e49164c17f6f371"
+        },
+        {
+          "source": "reference",
+          "action": 37,
+          "detail": "ROCK IS WIN is formed after ROCK IS PUSH and FLAG IS WIN were broken, providing an alternative goal.",
+          "state_hash": "2dd292638c5ff12c91a1995aa16ae29e59c85891b280363892af2b30c5cacf89"
+        }
+      ],
+      "confidence": "high",
+      "name": "Out Of Reach",
+      "world": "The Beginning",
+      "ordinal": 4,
+      "level_sha256": "aed11694cf5a0e094d1ec9da259daecff71028d4cf0f2e197e5033f605557ea9"
+    },
+    {
+      "task_id": "puzzle-005",
+      "used_mechanics": [
+        "defeat",
+        "push_chains",
+        "rule_breaking",
+        "text_as_object"
+      ],
+      "new_concepts": [
+        "defeat"
+      ],
+      "takeaway": "DEFEAT is a rule affecting contact with YOU; remotely pushing a chain of objects can alter a dangerous rule without walking into its hazard.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "SKULL IS DEFEAT is active, with three pushable rocks and a large skull barrier.",
+          "state_hash": "ca3707272c7d5c29310d439cb95d34aeab27ec234c14fa0b39985e53d044cda7"
+        },
+        {
+          "source": "reference",
+          "action": 27,
+          "detail": "The reference pushes the SKULL rule text out of its active sentence, removing SKULL IS DEFEAT before the final approach.",
+          "state_hash": "defe77dfa49d5b84accd3ddd807c79e61159aa1cdd2dae761a24931c6a572dbd"
+        }
+      ],
+      "confidence": "high",
+      "name": "Still Out Of Reach",
+      "world": "The Beginning",
+      "ordinal": 5,
+      "level_sha256": "8c5d950e7213662b292330d0bf75ae51ed37e968431e31a37a97f4a3198d22f0"
+    },
+    {
+      "task_id": "puzzle-006",
+      "used_mechanics": [
+        "hot_melt",
+        "push",
+        "rule_editing",
+        "rule_combination"
+      ],
+      "new_concepts": [
+        "hot_melt"
+      ],
+      "takeaway": "HOT and MELT interact on contact, and a hazardous noun can also receive PUSH so its objects can be rearranged.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "BABA IS YOU and BABA IS MELT coexist while LAVA IS HOT is active.",
+          "state_hash": "5e65db887e9632f2a92f7786b9b7aab3ec6aa78800e54d83d4e156b59df84dd2"
+        },
+        {
+          "source": "reference",
+          "action": 60,
+          "detail": "LAVA IS PUSH is formed without removing LAVA IS HOT; the reference uses the combined properties and wins at action 75.",
+          "state_hash": "fe858c56aca0e1118f9c4629dd270425084777d5eb8597e252101d7b9c027b98"
+        }
+      ],
+      "confidence": "high",
+      "name": "Volcano",
+      "world": "The Beginning",
+      "ordinal": 6,
+      "level_sha256": "f1444b5d37849c6111b4ecdbd7828773708a387dbdb2fea19eb60dcc8d18ecfa"
+    },
+    {
+      "task_id": "puzzle-007",
+      "used_mechanics": [
+        "multiple_you",
+        "control_transfer",
+        "rule_sharing",
+        "rule_breaking",
+        "defeat"
+      ],
+      "new_concepts": [
+        "multiple_you"
+      ],
+      "takeaway": "Giving YOU to a noun with many instances controls all those objects together; some controlled objects can be lost while others continue.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 25,
+          "detail": "WALL IS YOU replaces BABA IS YOU.",
+          "state_hash": "a0f7f1cfbe2707961d28759797f981e2c33cb0db3813a15e51fdbafd44fb606a"
+        },
+        {
+          "source": "reference",
+          "action": 26,
+          "detail": "The wall count begins decreasing while many wall objects remain YOU.",
+          "state_hash": "5f4b56d653f18c8ebe43a260b76e2389c8c5e6a7139f82be3fbb47ceca3af87a"
+        },
+        {
+          "source": "reference",
+          "action": 27,
+          "detail": "The reference wins with 42 remaining controlled wall objects.",
+          "state_hash": "4f279a9789aa4613f0d8c7e54de8c52f73d9a293f80e1a5f2d9e07099b05fd28"
+        }
+      ],
+      "confidence": "high",
+      "name": "Off Limits",
+      "world": "The Beginning",
+      "ordinal": 7,
+      "level_sha256": "c0e58ad7f24420f7cfda3671a977c1aaa8c2279a53d0b43f9899b81c2132e210"
+    },
+    {
+      "task_id": "puzzle-008",
+      "used_mechanics": [
+        "rule_sharing",
+        "rule_intersection",
+        "rule_editing"
+      ],
+      "new_concepts": [
+        "rule_intersection"
+      ],
+      "takeaway": "A word can participate in more than one sentence: a shared IS supports two crossing rules simultaneously.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "BABA IS YOU uses the IS text at (9,5); the other IS is retained in GRASS IS STOP.",
+          "state_hash": "3b1e99ab26681974847d6c1635c182a67b7f4d29761881ccb54d2de3034e4e1a"
+        },
+        {
+          "source": "reference",
+          "action": 72,
+          "detail": "FLAG is at (9,4) and WIN at (9,6), forming vertical FLAG IS WIN through that same IS at (9,5) while horizontal BABA IS YOU remains intact.",
+          "state_hash": "55f08450d55ef67198d6ef6b4fffa84e43d7b30d852d8c610f05a928b5d2d739"
+        }
+      ],
+      "confidence": "high",
+      "name": "Grass Yard",
+      "world": "The Beginning",
+      "ordinal": 8,
+      "level_sha256": "132588022070dc2a29c6e73ae8ce29f642d2fe865a7f2e4ea6933e2e67beb84b"
+    },
+    {
+      "task_id": "puzzle-009",
+      "used_mechanics": [
+        "level_move",
+        "move",
+        "defeat"
+      ],
+      "new_concepts": [
+        "level_move"
+      ],
+      "takeaway": "LEVEL can be a rule subject: LEVEL IS MOVE changes the level’s room offset while ordinary object rules still apply.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "LEVEL IS MOVE is active together with BABA IS YOU, ROCK IS DEFEAT and FLAG IS WIN.",
+          "state_hash": "5fae7c73cf717f5164652725f5073a197a67d61f3b3e6afceabb94e9d8b7c39b"
+        },
+        {
+          "source": "reference",
+          "action": 1,
+          "detail": "The room offset changes from (0,0) to (0,1).",
+          "state_hash": "71a367960744452b4fd143e4081ec5165c7d622922f31db9b2c9da31dde5e302"
+        },
+        {
+          "source": "reference",
+          "action": 22,
+          "detail": "The offset has reached (0,22), and the reference wins without altering its active rules.",
+          "state_hash": "0e5a440a3e327d3dad17e91edf6734881a49642878070e57ee9cac136cb53ada"
+        }
+      ],
+      "confidence": "high",
+      "name": "Slideshow",
+      "world": "The Beginning",
+      "ordinal": 9,
+      "level_sha256": "698c07e964ddcd288d8dbe2e5d38d49b006c1a4303a21ac864c1c6387b21853c"
+    },
+    {
+      "task_id": "puzzle-010",
+      "used_mechanics": [
+        "level_property",
+        "hot_melt",
+        "noun_transform",
+        "identity_rule",
+        "multiple_you",
+        "control_transfer",
+        "rule_sharing",
+        "rule_intersection"
+      ],
+      "new_concepts": [
+        "noun_transform",
+        "level_property_scope"
+      ],
+      "takeaway": "A noun can transform into another noun through X IS Y; assigning YOU to the destination noun first preserves control. LEVEL itself can also receive properties affecting the room or its win condition.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 27,
+          "detail": "KEY IS YOU is formed before BABA IS YOU is removed at action 30.",
+          "state_hash": "156586663f9085c08ab413715fc6d3ced6a3f04d9d97a8ccfa29250ce13c81a2"
+        },
+        {
+          "source": "reference",
+          "action": 41,
+          "detail": "BABA IS KEY transforms Baba into a second controlled key. Its KEY word at (13,12) is also the subject of vertical KEY IS YOU, so a shared word joins the transformation and control rules. This is the earliest actual noun transformation in the first 25 verified references.",
+          "state_hash": "3ac71b89a8b039d5fc868708e3eaba55fea16d68be1606f28010111db6b0888c"
+        },
+        {
+          "source": "reference",
+          "action": 103,
+          "detail": "LEVEL IS HOT is formed.",
+          "state_hash": "707496488369495b53ea040302366ce4afd5c59d641a849ca5bccc49b5fa5cc0"
+        },
+        {
+          "source": "reference",
+          "action": 118,
+          "detail": "WALL IS MELT becomes active and all 77 wall objects disappear while LEVEL IS HOT is active.",
+          "state_hash": "e2a0fb4b3ea4a853bc6b0faa57fc43a813bc7a6f261d38df9df9f1effdc6dabc"
+        },
+        {
+          "source": "reference",
+          "action": 125,
+          "detail": "LEVEL IS WIN is formed and the reference wins.",
+          "state_hash": "dad1cf842225ccedaceb105bdd030253294a236bc3b68744754d0de4eb95b672"
+        }
+      ],
+      "confidence": "medium",
+      "name": "Fragile Existence",
+      "world": "The Beginning",
+      "ordinal": 10,
+      "level_sha256": "fbaa459041046981259860be5a0ee6378c788f8ccabf9ed73b4126bc00c1801a"
+    },
+    {
+      "task_id": "puzzle-011",
+      "used_mechanics": [
+        "has",
+        "weak",
+        "move",
+        "negation",
+        "defeat",
+        "rule_combination",
+        "rule_editing",
+        "rule_sharing",
+        "rule_intersection"
+      ],
+      "new_concepts": [
+        "property_conjunction",
+        "has_respawn_after_control_loss"
+      ],
+      "takeaway": "AND composes simultaneous properties, while HAS specifies what appears when an object is destroyed. A prepared moving, weak object can recreate a YOU object after control is temporarily lost.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "The initial rules include FLAG HAS KEKE, KEKE IS PUSH, KEKE IS WEAK, KEKE IS KEKE and KEKE IS NOT YOU.",
+          "state_hash": "17e559efe435728568f55c371daefa2cb6ea7d27ae9a49efe59b4e0b85ff87f7"
+        },
+        {
+          "source": "reference",
+          "action": 55,
+          "detail": "The reference constructs horizontal FLAG IS PUSH AND MOVE: FLAG (11,12), IS (12,12), PUSH (13,12), AND (14,12), MOVE (15,12). This is substantive use of property conjunction before Turns.",
+          "state_hash": "24491751f04e863cfa0ecf258aa3eaf31bb5c5650a3023380971f163095c4aec"
+        },
+        {
+          "source": "reference",
+          "action": 81,
+          "detail": "KEKE HAS BABA, KEKE IS MOVE and KEKE IS WEAK become active together. The physical property chain is KEKE IS WEAK AND MOVE on row 12; KEKE and BABA also participate in crossing HAS/control sentences.",
+          "state_hash": "7061bfe80cfd64e17cfa0039d0adcd01c616741b602e42a23373c29765da7243"
+        },
+        {
+          "source": "reference",
+          "action": 83,
+          "detail": "A wait causes LEVEL IS DEFEAT to become active and removes the visible Baba.",
+          "state_hash": "9001e69b5cf636bdc36a58c8ffdb08939c30a156084d9e1b2192f23794cbf15f"
+        },
+        {
+          "source": "reference",
+          "action": 85,
+          "detail": "Autonomous Keke movement breaks LEVEL IS DEFEAT while no Baba is present.",
+          "state_hash": "10a0aa5a16529a90dfd2d162a43c7855933ae05ee2ffa331eac59f4f9eff7a48"
+        },
+        {
+          "source": "reference",
+          "action": 93,
+          "detail": "The weak Keke disappears at the flag cell and a new Baba with YOU appears at that cell; the reference subsequently wins at action 117.",
+          "state_hash": "cfc5886f4b754167c9589cb0792a16603b48104915a65d9b09107318a70abc0e"
+        }
+      ],
+      "confidence": "high",
+      "name": "Hostile Environment",
+      "world": "The Beginning",
+      "ordinal": 11,
+      "level_sha256": "e838ace31c2c8c53361bba6a2dafead8baf356a804aa5c8c6d032fa6b30176c0"
+    },
+    {
+      "task_id": "puzzle-012",
+      "used_mechanics": [
+        "hide",
+        "bonus",
+        "text_as_object"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "TEXT IS HIDE and ORB IS HIDE are active; no text entities are visible in the compact opening board.",
+          "state_hash": "b28111481b20f8495836b2ba0015a17997b93dbe343ae8dedd72943b0840c777"
+        },
+        {
+          "source": "reference",
+          "action": 11,
+          "detail": "ORB IS BONUS is formed despite the hidden text.",
+          "state_hash": "40af180476383c6051de35a1d73a33b40c148d6b68f4ab738dfaf66bb95f7b4d"
+        },
+        {
+          "source": "reference",
+          "action": 21,
+          "detail": "The reference wins. The bonus/hidden-text interaction is observed, but this secret level is not assigned a necessary new teaching target.",
+          "state_hash": "0e7ac0c9a804b0f709e2efaf1d482eb281eab43a2dab5b182fb119b05adb3697"
+        }
+      ],
+      "confidence": "medium",
+      "name": "?",
+      "world": "The Beginning",
+      "ordinal": 12,
+      "level_sha256": "9a05dae95972619aafc99e280ddeb8e6111c3e79176080765186741a63a54044"
+    },
+    {
+      "task_id": "puzzle-013",
+      "used_mechanics": [
+        "sink",
+        "text_as_object",
+        "rule_combination",
+        "rule_breaking"
+      ],
+      "new_concepts": [
+        "text_destruction"
+      ],
+      "takeaway": "Text is physical material that can be sacrificed to a SINK object, not merely a permanent rule label.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "BABA IS YOU and BABA IS SINK are jointly active; JELLY IS SINK is also active.",
+          "state_hash": "f827df0df29aca62949ad8eac591054580223f079955f9610771389b6cb75998"
+        },
+        {
+          "source": "reference",
+          "action": 11,
+          "detail": "The BABA IS SINK rule is broken while BABA IS YOU remains active.",
+          "state_hash": "05f6b53a106725c063ef313a2eb0d241d58c0bc4696d9b66e432bb9f0843a6ad"
+        },
+        {
+          "source": "reference",
+          "action": 29,
+          "detail": "The reference pushes a WALL text tile into a jelly: both the text tile and the jelly disappear in the transition.",
+          "state_hash": "14077dcb3edafdb6dc91cb090e7831ef6c99ed879717660f6bc59d2f7fc845e4"
+        }
+      ],
+      "confidence": "high",
+      "name": "Icy Waters",
+      "world": "The Lake",
+      "ordinal": 13,
+      "level_sha256": "a178aa682afdc68347759bdc2cd3b4a39f16ef03eee75f0c0a98a2230dac0515"
+    },
+    {
+      "task_id": "puzzle-014",
+      "used_mechanics": [
+        "sink",
+        "push",
+        "defeat",
+        "rule_sharing",
+        "noun_transform",
+        "multiple_you",
+        "rule_combination"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 35,
+          "detail": "The reference forms STAR IS SINK AND PUSH horizontally at x=14..18, y=6. This is property conjunction, already substantively used in Hostile Environment at action 55; it is not a compound subject YOU rule.",
+          "state_hash": "90e2a0251aa6c90301cb706298d3b317ebb954f630a232d35b97b9ffafe78c90"
+        },
+        {
+          "source": "reference",
+          "action": 42,
+          "detail": "The star and skull are both removed by their interaction.",
+          "state_hash": "53f4c9e69be311ba1aa2709289380286ea3390ccf01fdc4fb197631d68d196f8"
+        },
+        {
+          "source": "reference",
+          "action": 143,
+          "detail": "CRAB IS BABA creates a second Baba; both have YOU through BABA IS YOU. The vertical words are CRAB (7,8), IS (7,9), BABA (7,10), IS (7,11), YOU (7,12), giving overlapping triples sharing BABA. AND is inactive at (18,8); no CRAB IS YOU rule is present. This reference does not form X AND Y IS YOU.",
+          "state_hash": "5449aeae8bb3777bae037c8a5b705125ccc79ddc34464b29b0f8964be463de8e"
+        }
+      ],
+      "confidence": "high",
+      "name": "Turns",
+      "world": "The Lake",
+      "ordinal": 14,
+      "level_sha256": "fbb90f9ef884c4e84502f748717d7b2565f34c1f2788b4be07dddc35ad00bfa0"
+    },
+    {
+      "task_id": "puzzle-015",
+      "used_mechanics": [
+        "move",
+        "noun_transform",
+        "rule_breaking",
+        "win_reassignment"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "KEKE IS MOVE is active for three Keke objects; the existing love object has both PUSH and WIN.",
+          "state_hash": "21303731eb57331d7dd613064341cce487e09219bd01e5e7bf19b3d241c567eb"
+        },
+        {
+          "source": "reference",
+          "action": 12,
+          "detail": "KEKE IS MOVE is broken.",
+          "state_hash": "b7da63250c56778878bcd947c8753a7ecb2a963ba77cbe67011406f39c661497"
+        },
+        {
+          "source": "reference",
+          "action": 34,
+          "detail": "KEKE IS LOVE transforms three Keke objects into loves, producing four love objects under LOVE IS WIN. Noun transformation is already demonstrated by BABA IS KEY in reference puzzle-010 at action 41 and CRAB IS BABA in puzzle-014 at action 143; this is multi-object practice, not the first X IS Y rule form.",
+          "state_hash": "ccd94c99ba75c588455e875c4268d9f5b1bce9015e168bce212e88dfa5b8895f"
+        }
+      ],
+      "confidence": "high",
+      "name": "Affection",
+      "world": "The Lake",
+      "ordinal": 15,
+      "level_sha256": "6e41c281ba73438cafa2cc4372e5dd4bb306c97d757d3c81fbdb8b4a5dffe475"
+    },
+    {
+      "task_id": "puzzle-016",
+      "used_mechanics": [
+        "multiple_you",
+        "control_transfer",
+        "rule_breaking",
+        "defeat"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 65,
+          "detail": "PILLAR IS YOU replaces BABA IS YOU. One pillar is lost while five other pillar objects remain controllable.",
+          "state_hash": "0f5b7d9f30ecb140f59cf297371afacf6b525c2345f3a864d15425cc3a15a985"
+        },
+        {
+          "source": "reference",
+          "action": 66,
+          "detail": "A controlled pillar reaches the win. This practices the multi-object control already demonstrated in Off Limits.",
+          "state_hash": "7d0b931bda9235aa93db753582f10691801ea8d93247a40c2e9472bb35d523b9"
+        }
+      ],
+      "confidence": "high",
+      "name": "Pillar Yard",
+      "world": "The Lake",
+      "ordinal": 16,
+      "level_sha256": "a989fc4bf8c2130b848a87a5ff96e701a5263de040d48210e2462bc6276e6799"
+    },
+    {
+      "task_id": "puzzle-017",
+      "used_mechanics": [
+        "self_win",
+        "rule_sharing",
+        "rule_editing"
+      ],
+      "new_concepts": [
+        "self_win"
+      ],
+      "takeaway": "The controlled object can itself acquire WIN; an inaccessible flag need not remain the destination.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 7,
+          "detail": "FLAG IS WIN is broken.",
+          "state_hash": "855578f22bd468cd9becc024310663e07415f08ec8b6636076fcc3d967181769"
+        },
+        {
+          "source": "reference",
+          "action": 20,
+          "detail": "BABA IS WIN is formed while BABA IS YOU remains active, and the reference immediately wins.",
+          "state_hash": "f7b1988ef62c3d1f17d064344ff44f15864d5aa682e848e7c27e54d62911cd52"
+        }
+      ],
+      "confidence": "high",
+      "name": "Brick Wall",
+      "world": "The Lake",
+      "ordinal": 17,
+      "level_sha256": "539d5643213693065e3b9d628c7915d1cc0c881c77423f7ed42e906a18234c02"
+    },
+    {
+      "task_id": "puzzle-018",
+      "used_mechanics": [
+        "open_shut",
+        "push",
+        "rule_sharing",
+        "rule_intersection",
+        "property_transfer"
+      ],
+      "new_concepts": [
+        "open_shut"
+      ],
+      "takeaway": "OPEN and SHUT consume the interacting objects; OPEN is a transferable property and can be assigned to a rock when keys are exhausted.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "KEY IS OPEN and KEY IS PUSH coexist; three doors have both SHUT and STOP.",
+          "state_hash": "b79fcf45c0e04deca23d3351bcf026ddc56e02512648b03edc855255ebe6169e"
+        },
+        {
+          "source": "reference",
+          "action": 9,
+          "detail": "The first key and door disappear together.",
+          "state_hash": "fa1b86b646ad721123436123318c95bb58d2f288783be0d49c2dfd99bdd30791"
+        },
+        {
+          "source": "reference",
+          "action": 14,
+          "detail": "The second key and door disappear together.",
+          "state_hash": "07f0f4c8d5446225ec1bc5a63e3f42a86dbefff21aeb0357c7f43391d9534a68"
+        },
+        {
+          "source": "reference",
+          "action": 95,
+          "detail": "ROCK IS OPEN is formed while the rock is pushable.",
+          "state_hash": "fc0b44b249be7b3080308005f3d59ce71d751c19712d85ab558e1e5adf810339"
+        },
+        {
+          "source": "reference",
+          "action": 118,
+          "detail": "The rock and final door disappear together.",
+          "state_hash": "a67388d178e122a5e21c7e09a8e0c9cb8472a8e371fb744b96d5c4ff8682d664"
+        }
+      ],
+      "confidence": "high",
+      "name": "Lock",
+      "world": "The Lake",
+      "ordinal": 18,
+      "level_sha256": "b2a93f024025101533422fb63f8c3d8b7511d864320ea58618f8b0ec5927ddb4"
+    },
+    {
+      "task_id": "puzzle-019",
+      "used_mechanics": [
+        "open_shut",
+        "rule_sharing",
+        "rule_intersection",
+        "rule_breaking",
+        "property_transfer"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 25,
+          "detail": "KEY IS PUSH is formed around the movable IS at (10,8).",
+          "state_hash": "52efce3a3bf88a7af337abf8df5ecc165f0e57f8d72ae508884f89852d782b84"
+        },
+        {
+          "source": "reference",
+          "action": 37,
+          "detail": "The same IS supports horizontal KEY IS OPEN and vertical KEY IS PUSH simultaneously.",
+          "state_hash": "66fbb2c105cc0e5818c4f9e07a67096a7a1ec5dfec0670688ac8e6ef2fd70697"
+        },
+        {
+          "source": "reference",
+          "action": 71,
+          "detail": "DOOR IS PUSH replaces DOOR IS SHUT, letting the reference manipulate the remaining door. This is further shared-rule and property practice.",
+          "state_hash": "ec3effdde7641819ec47396c1bfcd286e58614368bd17dde9ff425ea6c20f0e6"
+        }
+      ],
+      "confidence": "high",
+      "name": "Novice Locksmith",
+      "world": "The Lake",
+      "ordinal": 19,
+      "level_sha256": "4c40f74f378c6ab68aa61d83000df65706d33af7cfdf34065488752139a8b67e"
+    },
+    {
+      "task_id": "puzzle-020",
+      "used_mechanics": [
+        "noun_transform",
+        "rule_breaking",
+        "defeat",
+        "win_reassignment"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 30,
+          "detail": "JELLY IS STOP is broken.",
+          "state_hash": "498d53adf7fae071440d247453568f59a68c0eb86d6472954020bc964c216fcd"
+        },
+        {
+          "source": "reference",
+          "action": 41,
+          "detail": "WALL IS JELLY transforms all 34 walls into jellies, while WALL IS DEFEAT remains a rule about the old noun.",
+          "state_hash": "a57129d4df33c656febf863e5841663ec0becd75c8eeb8c47a9f558cbe92df2b"
+        },
+        {
+          "source": "reference",
+          "action": 98,
+          "detail": "JELLY IS WIN is formed. The reference composes earlier noun-transformation and goal-reassignment ideas.",
+          "state_hash": "fdecb0501987249c0d80473ffc26e0c23e4cabe0ba29e54c625835fc3d90690b"
+        }
+      ],
+      "confidence": "high",
+      "name": "Locked In",
+      "world": "The Lake",
+      "ordinal": 20,
+      "level_sha256": "5c292631484922054bcfdb72c54590a22d283394cbae544adcc43b7285911651"
+    },
+    {
+      "task_id": "puzzle-021",
+      "used_mechanics": [
+        "identity_rule",
+        "noun_transform",
+        "rule_breaking"
+      ],
+      "new_concepts": [
+        "identity_rule"
+      ],
+      "takeaway": "A self-identity rule can block other noun transformations. Remove it and incompatible transformation rules before trying to change the object.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "ROCK IS ROCK, FLAG IS ROCK and FLAG IS WIN are active, but there is a rock object and no flag object.",
+          "state_hash": "a6049008cc6befb709d3fffd433321506fea83b86fdb7179f3fc3263cb9c8420"
+        },
+        {
+          "source": "reference",
+          "action": 12,
+          "detail": "ROCK IS ROCK is broken.",
+          "state_hash": "f3a2e28d17f3afde194b58a2af8fb2327ead6dfee50d8e2c18298c9e21f24c4b"
+        },
+        {
+          "source": "reference",
+          "action": 18,
+          "detail": "FLAG IS ROCK is broken.",
+          "state_hash": "9978a5b0cf8225d505101535923b4300297fed51771b80b7e3fba4d962bdb224"
+        },
+        {
+          "source": "reference",
+          "action": 104,
+          "detail": "ROCK IS FLAG is formed and the rock object becomes a flag.",
+          "state_hash": "b706c93ec32c855d4f43f93a414420cf0c2a2926ce627fc70284f0a068f1d934"
+        }
+      ],
+      "confidence": "high",
+      "name": "Changeless",
+      "world": "The Lake",
+      "ordinal": 21,
+      "level_sha256": "27a7696f1e7010a21bb5d56abc945f3c6c6aab5f79dc50fa65a48a7fcf7a67b4"
+    },
+    {
+      "task_id": "puzzle-022",
+      "used_mechanics": [
+        "open_shut",
+        "multiple_you",
+        "control_transfer",
+        "noun_transform",
+        "rule_combination"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "KEY IS PUSH and KEY IS OPEN coexist; HEDGE AND DOOR IS STOP is represented by both object rules.",
+          "state_hash": "248c464e32983a8050f7cbe79fc5467a6e0321973829de9b5757d87c92c5e2f1"
+        },
+        {
+          "source": "reference",
+          "action": 36,
+          "detail": "DOOR IS YOU is added while KEKE IS YOU is still active.",
+          "state_hash": "508eb050185903e47176855814f1df40488794477673e5502a903d6779bab936"
+        },
+        {
+          "source": "reference",
+          "action": 44,
+          "detail": "KEKE IS YOU is broken.",
+          "state_hash": "f95debf6c854173cae3151e2184dc8d29dbfe356513d956bffaef110f80bebaa"
+        },
+        {
+          "source": "reference",
+          "action": 68,
+          "detail": "KEY IS DOOR creates a second door, now also controlled. This combines earlier ideas; no separate new learning target is assigned.",
+          "state_hash": "8f0e903c75e35ae3837f5552448053b001bba29ea22a156ed271264b0ae25670"
+        }
+      ],
+      "confidence": "medium",
+      "name": "Two Doors",
+      "world": "The Lake",
+      "ordinal": 22,
+      "level_sha256": "96b071ca5ebcf7cfaf9c6ccb22fde99051277484b3e84ecaab874f6bf7708929"
+    },
+    {
+      "task_id": "puzzle-023",
+      "used_mechanics": [
+        "identity_rule",
+        "noun_transform",
+        "multiple_you",
+        "rule_breaking",
+        "win_reassignment"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "FLAG IS FLAG prevents changing the flag noun, while FLAG IS PUSH and FLAG IS STOP remain separate properties.",
+          "state_hash": "535396554a3aa19e9c92f154bb840a7dd933ddc86bda4a3cea992948907c2190"
+        },
+        {
+          "source": "reference",
+          "action": 34,
+          "detail": "JELLY IS BABA transforms the jelly into a second controlled Baba.",
+          "state_hash": "f32b78cddfcb95c2fb60387ba8646828dcdf8e0c044ddc08bed93c3e6b4dac32"
+        },
+        {
+          "source": "reference",
+          "action": 62,
+          "detail": "FLAG IS WIN is formed. The reference works around identity using already-seen transformation and rule-reassignment ideas.",
+          "state_hash": "a2cfff3b40d8a2e131c6cec4a72046f7b8af9ee13e380bc540b32db1cb6907a4"
+        }
+      ],
+      "confidence": "high",
+      "name": "Jelly Throne",
+      "world": "The Lake",
+      "ordinal": 23,
+      "level_sha256": "997df87d16d3d2e0dc5a0cab918cd4629dd9676d0a803880b30f256d627cc5b6"
+    },
+    {
+      "task_id": "puzzle-024",
+      "used_mechanics": [
+        "open_shut",
+        "identity_rule",
+        "rule_combination",
+        "rule_breaking",
+        "property_transfer"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 8,
+          "detail": "BABA IS OPEN is broken before approaching the shut door.",
+          "state_hash": "921c8c7c2b43799c16281398f8f1dce0020f1f9685a790427b8af331768db213"
+        },
+        {
+          "source": "reference",
+          "action": 29,
+          "detail": "FLAG IS OPEN is formed.",
+          "state_hash": "4ab7789ff913b55ac76ec1ede683266a0c6752c0dabecb5d3163a1706c83f9cc"
+        },
+        {
+          "source": "reference",
+          "action": 49,
+          "detail": "The flag and door have disappeared, leaving Baba alive.",
+          "state_hash": "0e2c62903b14517e3685606dd08678f4c02dd254cc0bf6dd3f9504500487d0b9"
+        },
+        {
+          "source": "reference",
+          "action": 85,
+          "detail": "BABA IS BABA is formed.",
+          "state_hash": "213069391df6d196dddfd39edd89f9874383479ab48aa8af7f83b0bdac3938d3"
+        },
+        {
+          "source": "reference",
+          "action": 113,
+          "detail": "The inspector reports BABA NEVER IS CRAB during later word manipulation, showing the identity constraint at work.",
+          "state_hash": "c8c4b14208e54759a045dedd27cf412a89a4cef8589499ff198c0011d168a6f2"
+        },
+        {
+          "source": "reference",
+          "action": 115,
+          "detail": "CRAB IS WIN is formed. The level is tagged as composition of already-introduced mechanics.",
+          "state_hash": "6b403979a76a86d991c5e1382fff8862633c8eadc41df1510907e61c670becaf"
+        }
+      ],
+      "confidence": "medium",
+      "name": "Crab Storage",
+      "world": "The Lake",
+      "ordinal": 24,
+      "level_sha256": "fb99f58dce397c871ef997b0960da11e020e0543a06855b3abd2e37c0a727569"
+    },
+    {
+      "task_id": "puzzle-025",
+      "used_mechanics": [
+        "open_shut",
+        "push",
+        "rule_combination",
+        "rule_breaking",
+        "defeat",
+        "win_reassignment"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 27,
+          "detail": "WALL IS SHUT is added while WALL IS STOP remains active.",
+          "state_hash": "427e274348e5651e9e2848f6614328455f40c338e47d1638dd90a593eeeff847"
+        },
+        {
+          "source": "reference",
+          "action": 76,
+          "detail": "STAR IS OPEN is formed alongside STAR IS PUSH.",
+          "state_hash": "945470e25f4c4db50cff21fb7855c66f5990e52b8806b10989f6f39a5eaed32e"
+        },
+        {
+          "source": "reference",
+          "action": 87,
+          "detail": "The star and one wall tile disappear together.",
+          "state_hash": "c59d20e573716587cc010651f953fb7b929c8455bf24416650632ff629dc8c0b"
+        },
+        {
+          "source": "reference",
+          "action": 113,
+          "detail": "KEY IS WIN is formed while KEY IS DEFEAT remains active.",
+          "state_hash": "10592af2ef89e60e3a5b2062bd2b67d65956f2fe89a249b5765932014f38834e"
+        },
+        {
+          "source": "reference",
+          "action": 120,
+          "detail": "KEY IS DEFEAT is removed before the final approach. No distinct new semantic target is assigned.",
+          "state_hash": "3a0974c85e6b1304aa0df0ba78d95ab1cb7686fcb67977a5817f1147aa6734cf"
+        }
+      ],
+      "confidence": "high",
+      "name": "Burglary",
+      "world": "The Lake",
+      "ordinal": 25,
+      "level_sha256": "38efa329950e1c920039812ab9f5ac4d4de4e756203f383ce0631e46ae9bce82"
+    },
+    {
+      "task_id": "puzzle-026",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "rule_sharing",
+        "multiple_you",
+        "defeat"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 76,
+          "detail": "ROCK IS YOU becomes active while BABA IS YOU remains active, sharing the single YOU word.",
+          "state_hash": "57e8e616f23b1491bf2a9302b3e1bc63df8b6645b6047ecf2dbafc7490358476"
+        },
+        {
+          "source": "reference",
+          "action": 94,
+          "detail": "FLAG IS DEFEAT is replaced by FLAG IS WIN while CRAB IS DEFEAT becomes active.",
+          "state_hash": "9ae874b8b1f514cf4b5f62edda46eaf66acc2795a54a33372b87feaac77abf1d"
+        },
+        {
+          "source": "reference",
+          "action": 97,
+          "detail": "The reference wins with both Baba and the rock retaining YOU.",
+          "state_hash": "de5ca30b6990bea02e712211f74aa77afd4e6e47bc3a68f575dd96ce724c3c38"
+        }
+      ],
+      "confidence": "high",
+      "name": "Submerged Ruins",
+      "world": "The Lake",
+      "ordinal": 26,
+      "level_sha256": "59dc64d4fa4692083c3ad463fe45c6e182cc812d16fc3e1b8cb25f70134bce51"
+    },
+    {
+      "task_id": "puzzle-027",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "control_transfer",
+        "defeat"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 103,
+          "detail": "ROCK IS YOU replaces BABA IS YOU.",
+          "state_hash": "63ca284d03635f6b3a6bd124de2a751eb23a1e3e5031f8647fbecd4268241885"
+        },
+        {
+          "source": "reference",
+          "action": 115,
+          "detail": "BABA IS YOU is restored and ROCK IS YOU is removed.",
+          "state_hash": "77492b555588442ec0a628681d02a9eb6c263e687e0d18691c9f5469b1a690d7"
+        },
+        {
+          "source": "reference",
+          "action": 214,
+          "detail": "Control switches back to ROCK IS YOU, then the reference wins at action 215.",
+          "state_hash": "1d1d6be854a40efeb8f98b9a30ebe1b4c1193a1e9a94e80f07077493ea0ff8c6"
+        }
+      ],
+      "confidence": "high",
+      "name": "Sunken Temple",
+      "world": "The Lake",
+      "ordinal": 27,
+      "level_sha256": "9608e98c99d136a23847e7aeb702c3142fa634da83f387631354dc20b9dc2ab6"
+    },
+    {
+      "task_id": "puzzle-028",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "control_transfer",
+        "multiple_you",
+        "colour_properties"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "ROSE IS RED and VIOLET IS BLUE are active alongside BABA IS YOU and FLAG IS WIN.",
+          "state_hash": "ecd2905dfb853a0ac2525402a2e25e5c5f3739bc0fdf2ffe37af627246070284"
+        },
+        {
+          "source": "reference",
+          "action": 88,
+          "detail": "The reference makes ROSE IS YOU and BABA IS WIN while breaking BABA IS YOU and FLAG IS WIN.",
+          "state_hash": "50ec1329bcf62f199c2965660e9b7c82a8e92767796483e5768ad17229e3af5c"
+        },
+        {
+          "source": "reference",
+          "action": 93,
+          "detail": "One of the multiple controlled roses overlaps the WIN Baba and the reference wins.",
+          "state_hash": "be0ae70a4f863983d00a4338a65ba92ab8a3443c62245cb355dd4668295eee68"
+        }
+      ],
+      "confidence": "high",
+      "name": "Poem",
+      "world": "Solitary Island",
+      "ordinal": 28,
+      "level_sha256": "256b216300b19ba89f8d5840bbf39a2a81d9dafde8d06730639276cbf91553eb"
+    },
+    {
+      "task_id": "puzzle-029",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "control_transfer",
+        "multiple_you",
+        "float_layers"
+      ],
+      "new_concepts": [
+        "float_layers"
+      ],
+      "takeaway": "FLOAT separates interaction layers; changing which object is YOU can permit interaction with a grounded goal even when Baba remains floating.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "BABA IS FLOAT and BABA IS YOU are active; the FLAG IS WIN object has no FLOAT property.",
+          "state_hash": "7e6151b82eaf018a95543ec21ca94e889ed291cc44984d2ad5ca553ad5db6473"
+        },
+        {
+          "source": "reference",
+          "action": 27,
+          "detail": "WALL IS YOU replaces BABA IS YOU, while BABA IS FLOAT remains active.",
+          "state_hash": "dea661e166992f73ac6a9f9fb7b4777f7a1c50e30b4d0bd53c728b7b5a2cfffa"
+        },
+        {
+          "source": "reference",
+          "action": 29,
+          "detail": "A grounded controlled wall reaches the non-floating WIN flag and wins.",
+          "state_hash": "b7eff1575c7d854cf124b9f51f5b57fe1703f338c07b4248579b8896b3c3595c"
+        }
+      ],
+      "confidence": "high",
+      "name": "Float",
+      "world": "Solitary Island",
+      "ordinal": 29,
+      "level_sha256": "f4208f8c537df59a852c92963daf57d60c1e9f13659af50686c2314ee261c8ae"
+    },
+    {
+      "task_id": "puzzle-030",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "noun_transform",
+        "multiple_you",
+        "float_layers",
+        "hot_melt",
+        "conjunction"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 3,
+          "detail": "The reference breaks BABA IS FLOAT while BABA IS MELT and BABA IS YOU remain active.",
+          "state_hash": "6a79b91a09ff8360da2f0b36a2f9624da91dfe1ca70dcd81db472b868b6f2af1"
+        },
+        {
+          "source": "reference",
+          "action": 22,
+          "detail": "WATER IS BABA transforms the water into additional Babas that inherit BABA IS YOU.",
+          "state_hash": "634a698a1178b0aa618b1a34ba27955dc7493dfc1f5ce20e7098e75d15fe76bc"
+        },
+        {
+          "source": "reference",
+          "action": 29,
+          "detail": "One of the newly controlled Babas reaches the FLAG IS WIN object.",
+          "state_hash": "a14e5efbd2ba512872ef7b86a685cec3e26d4722ba7d6c7bdcb996ef0e16bf32"
+        }
+      ],
+      "confidence": "high",
+      "name": "Warm River",
+      "world": "Solitary Island",
+      "ordinal": 30,
+      "level_sha256": "2ab1c2bb3486608b7321f28d5c176169d7a63ad07831f62d89834611c476bb17"
+    },
+    {
+      "task_id": "puzzle-031",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "multiple_you",
+        "float_layers",
+        "sink"
+      ],
+      "new_concepts": [
+        "float_sink_interaction"
+      ],
+      "takeaway": "Compare floating text with grounded controlled rocks: SINK interactions depend on layer alignment, and a controlled object can be deliberately sacrificed to clear water.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "TEXT IS FLOAT protects text from interaction with the ground-layer WATER IS SINK.",
+          "state_hash": "eeae09a327926a72e95c67f671369e82b595969f6c110effd35b0fa0bf0c3767"
+        },
+        {
+          "source": "reference",
+          "action": 7,
+          "detail": "ROCK IS YOU becomes active alongside BABA IS YOU after ROCK IS PUSH is broken.",
+          "state_hash": "a0f2ccd4cc7dc36512edffe71499b34b2cafc0c9ec338aef1877a44bbe3f1e24"
+        },
+        {
+          "source": "reference",
+          "action": 17,
+          "detail": "A controlled rock and a water tile disappear together.",
+          "state_hash": "6bc790e08ca119171644ac5c4d33325acfbe0086143a87431a6412901bbbb2fd"
+        },
+        {
+          "source": "reference",
+          "action": 24,
+          "detail": "The second controlled rock and another water tile disappear, opening the route used by Baba to win at 27.",
+          "state_hash": "741339850a144ff7f55230215682ba2dccb6c5525a407fc2441a8f693cc08253"
+        }
+      ],
+      "confidence": "high",
+      "name": "Bridge Building",
+      "world": "Solitary Island",
+      "ordinal": 31,
+      "level_sha256": "ac127a8615fcd24739f345f6d9049be208a50efe772fa61598557cf3b4a4444d"
+    },
+    {
+      "task_id": "puzzle-032",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "text_as_object",
+        "float_layers",
+        "sink"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "ROCK IS FLOAT and ROCK IS PUSH are active, but text is not floating.",
+          "state_hash": "535267e4fa70570d6c76b954e08d4ca6fcda90d6af56acca6c59c1c0b88cceb6"
+        },
+        {
+          "source": "reference",
+          "action": 11,
+          "detail": "ROCK IS PUSH is broken.",
+          "state_hash": "7ba5075b63f80fed0202fd7489c254fa9d2dfd52e616ac15f32d717c762642ea"
+        },
+        {
+          "source": "reference",
+          "action": 33,
+          "detail": "The PUSH text and a water tile disappear together.",
+          "state_hash": "2e04ab651a8cf3ecb7bf444dbcb41f87c19b711e850234266f71d523b38370fc"
+        },
+        {
+          "source": "reference",
+          "action": 35,
+          "detail": "The IS text and a second water tile disappear, providing a bridge without sacrificing the floating rocks.",
+          "state_hash": "e1467bdfc2ccfceca3599fcd6a65b252a827b6fc04c36ac032d89b5395199981"
+        }
+      ],
+      "confidence": "high",
+      "name": "Bridge Building?",
+      "world": "Solitary Island",
+      "ordinal": 32,
+      "level_sha256": "269fe6d7c77fae1f168c9323b22d9ea4b4c8b7ab4f412f210140b69e6f58ad62"
+    },
+    {
+      "task_id": "puzzle-033",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "text_as_object",
+        "float_layers",
+        "sink",
+        "self_win"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 47,
+          "detail": "The reference breaks TEXT IS FLOAT.",
+          "state_hash": "549bf6c33769050c0e5381935f0dfe4955911d3362466792f9c3982776ddfee0"
+        },
+        {
+          "source": "reference",
+          "action": 48,
+          "detail": "The FLOAT text and the water tile at its location disappear together.",
+          "state_hash": "a2a96ca5d2c09736cbabb04ebe1b6a71d707cbb80e3cd2e960d30d6d94d3130c"
+        },
+        {
+          "source": "reference",
+          "action": 72,
+          "detail": "BABA IS WIN is formed while BABA IS YOU remains active, producing the win.",
+          "state_hash": "8f1b1f9e2bd04ae536b061ee286573c5e16642ad7176922bc0fc4d3f634536d3"
+        }
+      ],
+      "confidence": "high",
+      "name": "Victory Spring",
+      "world": "Solitary Island",
+      "ordinal": 33,
+      "level_sha256": "64d0650e9d63c2d853e66f27390453462e7b70ac637799031f00dd1b3481e0f6"
+    },
+    {
+      "task_id": "puzzle-034",
+      "used_mechanics": [
+        "rule_editing",
+        "multiple_you",
+        "text_as_object",
+        "sink"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "ROBOT IS YOU and ROBOT IS STOP apply to the robots in the separated passages.",
+          "state_hash": "d75932dae75dc55b7f874c64a65f28a0b0afceb67b3d9451fa236caf9d5a4697"
+        },
+        {
+          "source": "reference",
+          "action": 11,
+          "detail": "A robot and a water tile disappear together.",
+          "state_hash": "7a4a9c1b2d38615a3af4af105a23e2be9d9e8893a3366a94a471daa5036303d6"
+        },
+        {
+          "source": "reference",
+          "action": 32,
+          "detail": "BABA IS YOU is added while ROBOT IS YOU remains active, allowing coordinated control of different kinds.",
+          "state_hash": "88ce822f2d57244ffdea4a81c62aa7c5cec92e08da7189002f9f7fdec2c3dc97"
+        },
+        {
+          "source": "reference",
+          "action": 37,
+          "detail": "Baba reaches the WIN flag while the remaining robot is also controlled.",
+          "state_hash": "81c3e746f0446c4086c7f4034acd24c0a852a4caa20b5ace09f360c30351e34d"
+        }
+      ],
+      "confidence": "high",
+      "name": "Assembly Team",
+      "world": "Solitary Island",
+      "ordinal": 34,
+      "level_sha256": "1638c736188333d3e13669177526e2f4a0226c2eded08dd24d2f6328d91a014e"
+    },
+    {
+      "task_id": "puzzle-035",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "noun_transform",
+        "multiple_you",
+        "move",
+        "self_win",
+        "text_as_object"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 23,
+          "detail": "The reference breaks ROBOT IS MOVE.",
+          "state_hash": "1874e96cbabf2dd5b0e028cdc4b1954508975cc5379f6ec85c9329020871ed97"
+        },
+        {
+          "source": "reference",
+          "action": 47,
+          "detail": "ROBOT IS BABA transforms the robot into a Baba.",
+          "state_hash": "84e62be2e91d1e4b6581a6438c2f4f58107cce5b72d381a279014c317de29bab"
+        },
+        {
+          "source": "reference",
+          "action": 55,
+          "detail": "BABA IS MOVE becomes active alongside BABA IS YOU.",
+          "state_hash": "f1eae00597fe1103abf9b12aff277be2a2918238148436d9012cc892e1406937"
+        },
+        {
+          "source": "reference",
+          "action": 84,
+          "detail": "BABA IS WIN replaces BABA IS MOVE while BABA IS YOU remains active.",
+          "state_hash": "3d8747425f96fd551e771cda958dfd880a30576b68575d970e51278250614288"
+        }
+      ],
+      "confidence": "high",
+      "name": "Catch The Thief!",
+      "world": "Solitary Island",
+      "ordinal": 35,
+      "level_sha256": "2246e0dd84f93f4ee3a927a2b80fc3cad952671a87de5dfff861c4d78cf8aa36"
+    },
+    {
+      "task_id": "puzzle-036",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "control_transfer",
+        "noun_transform",
+        "conjunction",
+        "open_shut",
+        "self_win"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 38,
+          "detail": "KEY IS FLAG temporarily transforms the key into a flag.",
+          "state_hash": "6e0ac8bfbbb61a261003bf16ff4b984895e175c9b6f6e7ecfcbf558327e19672"
+        },
+        {
+          "source": "reference",
+          "action": 42,
+          "detail": "FLAG IS YOU replaces BABA IS YOU.",
+          "state_hash": "16c60121c1ee1e400575a0a74af53fc14569c818f783c82b8c1d219679e04416"
+        },
+        {
+          "source": "reference",
+          "action": 63,
+          "detail": "FLAG IS OPEN becomes active alongside FLAG IS YOU through the AND-containing rule arrangement.",
+          "state_hash": "d114c06b2029849c10513dcb48529b2f92dda7ad8a71b8e04b8d052a44bcc232"
+        },
+        {
+          "source": "reference",
+          "action": 84,
+          "detail": "FLAG IS WIN replaces FLAG IS OPEN while FLAG IS YOU remains active.",
+          "state_hash": "b0cda9c9abcefd47803d67337b63e81aebcff686774312351a1078e8f6530f38"
+        }
+      ],
+      "confidence": "high",
+      "name": "Tiny Pond",
+      "world": "Solitary Island",
+      "ordinal": 36,
+      "level_sha256": "d52c883e880e4df37026dbd0c027425b73edbdb96c7fac4ec40bcbc021eff86c"
+    },
+    {
+      "task_id": "puzzle-037",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "move",
+        "hot_melt",
+        "defeat"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 21,
+          "detail": "BOLT IS MOVE replaces BOLT IS PUSH while BOLT IS MELT remains active.",
+          "state_hash": "0b851a108b91ce53c8c4153a09c17ca873a140832c1547ff814cbb74fd9e5e37"
+        },
+        {
+          "source": "reference",
+          "action": 31,
+          "detail": "SKULL IS DEFEAT replaces SKULL IS HOT.",
+          "state_hash": "a453222fdde8251bde3c816801ede40d426345898dbae2ccfed3f5a35d8dfc6b"
+        },
+        {
+          "source": "reference",
+          "action": 62,
+          "detail": "BOLT IS WIN is formed after its MOVE rule has been broken.",
+          "state_hash": "e0c899e9fcca4c427eda96c7b7ed0e4e87c588ae8d3616d518a6d525bf4292c4"
+        }
+      ],
+      "confidence": "high",
+      "name": "Research Facility",
+      "world": "Solitary Island",
+      "ordinal": 37,
+      "level_sha256": "98478f7e4326a0b5fb5e07ca3a36dea8a27340a17bd8482a14d1c07bd14d949c"
+    },
+    {
+      "task_id": "puzzle-038",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "noun_transform",
+        "identity_rule",
+        "conjunction",
+        "move",
+        "defeat"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 20,
+          "detail": "COG IS ROBOT transforms the cog into a robot.",
+          "state_hash": "ac35d9b88fe6740612eef49ebb77fa78bf618f7e6980734c454ca0d5a8c65299"
+        },
+        {
+          "source": "reference",
+          "action": 48,
+          "detail": "ROBOT IS MOVE replaces ROBOT IS PUSH.",
+          "state_hash": "d4bf4eb53672b069005a6e8e3fd3bc854a0fd7ed267f87a85d4502b1aced19b5"
+        },
+        {
+          "source": "reference",
+          "action": 68,
+          "detail": "FLAG IS WIN is active together with FLAG IS FLAG and FLAG NEVER IS ROCK: the identity constraint prevents the noun transformation but does not prevent WIN.",
+          "state_hash": "f8c8ee81d7212bf4b6bb5f72098bf3e6cbb5115c68e62e41692adbc37c0d4c08"
+        }
+      ],
+      "confidence": "high",
+      "name": "Wireless Connection",
+      "world": "Solitary Island",
+      "ordinal": 38,
+      "level_sha256": "345c09cf486d48a7a6eb70ae293bdd74caacabc6c9d69247b45c468be1292942"
+    },
+    {
+      "task_id": "puzzle-039",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "control_transfer",
+        "text_as_object"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 31,
+          "detail": "KEKE IS PUSH is formed.",
+          "state_hash": "ef262f911efcb6be2a570a6c70db6515a205938c1d89a38f2f2a20847af87d73"
+        },
+        {
+          "source": "reference",
+          "action": 87,
+          "detail": "KEKE IS YOU replaces BABA IS YOU.",
+          "state_hash": "ef881fd65dff78699718fbabbf8e519590d68b06c9895158ca3e9bc2be2c86b9"
+        },
+        {
+          "source": "reference",
+          "action": 88,
+          "detail": "WALL IS STOP is broken after the control handoff.",
+          "state_hash": "70612ace8a1429716da533e64aea1795387a86fe8fffbe84672df207cd6a844b"
+        },
+        {
+          "source": "reference",
+          "action": 115,
+          "detail": "WALL IS WIN is formed; the reference wins two actions later.",
+          "state_hash": "88093179d2659453df8037e3bc750108b6ee0c024f906b235575389cf830605d"
+        }
+      ],
+      "confidence": "high",
+      "name": "Prison",
+      "world": "Solitary Island",
+      "ordinal": 39,
+      "level_sha256": "ecc30a366f66310e974eae2fe47acb46ced6d084ddcf264c7c706275aa89179b"
+    },
+    {
+      "task_id": "puzzle-040",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "float_layers",
+        "hot_melt",
+        "identity_rule",
+        "conjunction"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "WATER IS WATER is present in addition to the floating Baba and HOT water / MELT Baba rules.",
+          "state_hash": "ffd5d3032157a15163f5b9b4d707e358aefea010890048a54956414d2b96afcf"
+        },
+        {
+          "source": "reference",
+          "action": 4,
+          "detail": "BABA IS FLOAT is broken, leaving BABA IS YOU and BABA IS MELT.",
+          "state_hash": "b7c607760a62e7e3f216fbd243cb51cf8c167049d73bec9f6c168f3d6519c2da"
+        },
+        {
+          "source": "reference",
+          "action": 74,
+          "detail": "WATER IS FLOAT is formed while BABA stays grounded; WATER IS WATER remains active.",
+          "state_hash": "d16d741486aa39fc0ec1b20e046b45851617742166612ee949542e33c26f2f76"
+        },
+        {
+          "source": "reference",
+          "action": 85,
+          "detail": "Grounded Baba reaches the non-floating WIN flag without transforming the water.",
+          "state_hash": "74219617efd71f111401e0288289556737d5c8c6826be5e471301ad0c2b4b8e4"
+        }
+      ],
+      "confidence": "high",
+      "name": "Boiling River",
+      "world": "Solitary Island",
+      "ordinal": 40,
+      "level_sha256": "cd6d2b478256e158391b25041afa5023746a96f324e00f608b3551ea57a2cfa3"
+    },
+    {
+      "task_id": "puzzle-041",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "multiple_you",
+        "float_layers",
+        "sink",
+        "self_win"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "ROCK IS FLOAT and TEXT IS FLOAT are both active alongside WATER IS SINK.",
+          "state_hash": "ccfdbafc544fccae89db275fe69db866776852d3f3222da67c05bb52d37ace5c"
+        },
+        {
+          "source": "reference",
+          "action": 7,
+          "detail": "ROCK IS YOU is added while BABA IS YOU remains active.",
+          "state_hash": "59c2644df908f16671805cf39d4e769fd86c84d21394c270c010e55145d0d5ba"
+        },
+        {
+          "source": "reference",
+          "action": 32,
+          "detail": "ROCK IS WIN is formed and BABA IS YOU is removed; the floating rocks possess YOU and WIN together and win.",
+          "state_hash": "9299d5c3789d19b2cb1524a9e55668483dbb1cb17f969fac229ef539cc921a08"
+        }
+      ],
+      "confidence": "high",
+      "name": "...Bridges?",
+      "world": "Solitary Island",
+      "ordinal": 41,
+      "level_sha256": "1a24de989a6f928efb2bf2bea768171455b22b87913dea13ea11af1dcbef3a38"
+    },
+    {
+      "task_id": "puzzle-042",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "control_transfer",
+        "noun_transform",
+        "conjunction",
+        "open_shut"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 31,
+          "detail": "FLAG IS YOU and FLAG IS OPEN replace BABA IS YOU and BABA IS OPEN.",
+          "state_hash": "08ff72739f61b335476f5240fc48dc4b9b43b4bb0939596603551ffed4612e0d"
+        },
+        {
+          "source": "reference",
+          "action": 45,
+          "detail": "KEY IS BABA temporarily transforms the key into a Baba.",
+          "state_hash": "9baabab721e0a4e741ddbc3367a488d44a6199f650245a3b046036db950cf7ef"
+        },
+        {
+          "source": "reference",
+          "action": 54,
+          "detail": "BABA IS YOU and BABA IS OPEN are restored while the flag control/open rules are removed.",
+          "state_hash": "71544ffa351664b73a898d1c07121ef0c8399c83f7b5261b0075418b82bd346f"
+        },
+        {
+          "source": "reference",
+          "action": 95,
+          "detail": "FLAG IS OPEN and FLAG IS WIN become active together before Baba reaches the flag.",
+          "state_hash": "a5040c33a7fe8ad62f20c3f58d3a9c249323c907be05611eb32d1504f1783dd0"
+        }
+      ],
+      "confidence": "high",
+      "name": "Tiny Isle",
+      "world": "Solitary Island",
+      "ordinal": 42,
+      "level_sha256": "2ee789df5f083972415e56e209a9b042cdfd0c96277ea28df7a84acb33ab9894"
+    },
+    {
+      "task_id": "puzzle-043",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "noun_transform",
+        "identity_rule",
+        "conjunction",
+        "move",
+        "defeat"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 24,
+          "detail": "COG IS ROBOT transforms the cog into a robot.",
+          "state_hash": "866fc66a6685244861f56e331bece8bc2e06cbf28b29fed702cb4c819c06b320"
+        },
+        {
+          "source": "reference",
+          "action": 55,
+          "detail": "ROBOT IS MOVE becomes active.",
+          "state_hash": "12312cd056e72170dc55312be9a772f1b823e3e15c41f6cc8c69967856829105"
+        },
+        {
+          "source": "reference",
+          "action": 65,
+          "detail": "ROCK IS ICE temporarily transforms rocks.",
+          "state_hash": "58db1d57efa240ecfebc03c8ab1c19aae1cc5a4538b90cb150fec4bcfcadfa11"
+        },
+        {
+          "source": "reference",
+          "action": 112,
+          "detail": "The winning rule set includes FLAG IS FLAG, FLAG NEVER IS ICE, FLAG IS WIN and ROCK IS WIN.",
+          "state_hash": "2d027c5080dc6a2dd1afe0f98aa054716a2049d5ba9cfe8630565a56578ba011"
+        }
+      ],
+      "confidence": "high",
+      "name": "Dim Signal",
+      "world": "Solitary Island",
+      "ordinal": 43,
+      "level_sha256": "8ceb6f3f8db5fa32491ddf38d04bcec0015ca44afe993ada080b9ba1e51d234b"
+    },
+    {
+      "task_id": "puzzle-044",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "multiple_you",
+        "control_transfer"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 25,
+          "detail": "KEKE IS YOU is added alongside BABA IS YOU.",
+          "state_hash": "e8ac404092397a5118e87aacb5025629040e0f5ffcc1518fc3564fcfeb0446f1"
+        },
+        {
+          "source": "reference",
+          "action": 38,
+          "detail": "WALL IS STOP is broken.",
+          "state_hash": "008b8d17d58e20ab1f82b1ce7724190b8f4c12619103b19a105e20fd559f82a8"
+        },
+        {
+          "source": "reference",
+          "action": 48,
+          "detail": "KEKE IS WIN replaces KEKE IS YOU while BABA IS YOU remains active.",
+          "state_hash": "1785150c9b8ad193111ea9b946d5268ecdc73e246a4e30461884a62b305042f6"
+        },
+        {
+          "source": "reference",
+          "action": 51,
+          "detail": "The controlled Baba overlaps the WIN Keke and wins.",
+          "state_hash": "046f3bd8877a7092d0218dd9c8926d7c8bf950c1e39226007e20d3f33241e61b"
+        }
+      ],
+      "confidence": "high",
+      "name": "Dungeon",
+      "world": "Solitary Island",
+      "ordinal": 44,
+      "level_sha256": "0bf316594da3be42314fb3db807e1e0090f6bb05c557e6e89d515f8d95f0c0b9"
+    },
+    {
+      "task_id": "puzzle-045",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "text_as_object",
+        "sink",
+        "hot_melt",
+        "defeat"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 3,
+          "detail": "The reference breaks WATER IS SINK while WATER IS HOT remains active.",
+          "state_hash": "b9424c338c8b2f1a21b1aa79e0283dee5843bfd224274b89e7152e3df069d75d"
+        },
+        {
+          "source": "reference",
+          "action": 33,
+          "detail": "A WATER text and overlapping water tile disappear together during a rule manipulation.",
+          "state_hash": "0b5d899d00a5d16562ebe27453f1db66b6e14d0a1f1fd829d5aff4fb13c7f16a"
+        },
+        {
+          "source": "reference",
+          "action": 54,
+          "detail": "COG IS SINK is added alongside COG IS PUSH and COG IS MELT.",
+          "state_hash": "f93b588dee6dce0650594869426e4e6d4986ea9f47fd6a2e7d34e51eff95581e"
+        },
+        {
+          "source": "reference",
+          "action": 65,
+          "detail": "The SINK cog and a skull disappear together; FLAG IS WIN is subsequently formed at 67.",
+          "state_hash": "bfaeef985a2835fba4ad3ed9c969ce4480e8287955ea49925b0d53d8c35436bf"
+        }
+      ],
+      "confidence": "high",
+      "name": "Evaporating River",
+      "world": "Solitary Island",
+      "ordinal": 45,
+      "level_sha256": "6d456f5a591779853451f9568faccf13331b00dc871d53b340503c7637b4e59f"
+    },
+    {
+      "task_id": "puzzle-046",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "weak",
+        "defeat",
+        "text_as_object"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 11,
+          "detail": "BABA IS WEAK is broken, removing the initial fragility.",
+          "state_hash": "bc91833ec8d3c1188b3e43782b5c131038446d7d8f9ce87ad169cadd31efce46"
+        },
+        {
+          "source": "reference",
+          "action": 36,
+          "detail": "SKULL IS YOU becomes active and the skull objects disappear while SKULL IS DEFEAT is still active.",
+          "state_hash": "c665f50f394a2db3f69ffcc44932689405a0b1b4baba2a345122d7e890719797"
+        },
+        {
+          "source": "reference",
+          "action": 72,
+          "detail": "ROCK IS WEAK is added alongside ROCK IS PUSH.",
+          "state_hash": "b4673803a027e4c49caa4e1382bb1e95a37902d005dc527db09224c2f9de42dc"
+        },
+        {
+          "source": "reference",
+          "action": 76,
+          "detail": "A rock disappears; the reference subsequently wins at action 81.",
+          "state_hash": "13a78c4148c8b1df00c398a0dbeff82dfd49cd6cc2f2cc7b43ca39821e5a951b"
+        }
+      ],
+      "confidence": "high",
+      "name": "Fragility",
+      "world": "Temple Ruins",
+      "ordinal": 46,
+      "level_sha256": "a9a415a9304c3a0f4241a8ce5b67e3885445fc8a381bcbd4c5b018d98d9e189d"
+    },
+    {
+      "task_id": "puzzle-047",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "has",
+        "move",
+        "sink",
+        "text_as_object"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "BABA HAS ROCK and BABA IS MOVE are active; KEKE IS YOU supplies player control.",
+          "state_hash": "41cccb76ed982ba19f16aff825c93054b7df21fde5ce494e710d09a6cd4c828f"
+        },
+        {
+          "source": "reference",
+          "action": 15,
+          "detail": "Baba and a water tile disappear, and a rock appears at the water location.",
+          "state_hash": "06b5fdb70d4074499bfdbe14824963e8ec29576f634d4da5dd54bd5ad06f278e"
+        },
+        {
+          "source": "reference",
+          "action": 27,
+          "detail": "ROCK HAS BABA is formed after BABA HAS ROCK has been broken.",
+          "state_hash": "af4844f1a6b4ee93d07f34ddee708bdf3d63e67ded9296c6abe67d20b5fa2e38"
+        },
+        {
+          "source": "reference",
+          "action": 43,
+          "detail": "The rock and another water tile disappear, spawning a Baba; that Baba clears a further water tile at action 44.",
+          "state_hash": "a7ae40dd2b2c67f813e79319bc6aa0fd005d1a68ee019c138a8eefd478176f85"
+        }
+      ],
+      "confidence": "high",
+      "name": "Tunnel Vision",
+      "world": "Temple Ruins",
+      "ordinal": 47,
+      "level_sha256": "59ce6c5daafd3eb8e52aa13168770ef526de5d9e79d14d7396387dc57fa4eedc"
+    },
+    {
+      "task_id": "puzzle-048",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "has",
+        "control_transfer",
+        "hot_melt"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "BOX HAS FLAG is active; the flag is not yet an object outside the box.",
+          "state_hash": "a46c687e83ecf58ff430271b841ddd5402765b0c5a9b5325af546be29416100b"
+        },
+        {
+          "source": "reference",
+          "action": 13,
+          "detail": "BOX IS YOU replaces LOVE IS YOU.",
+          "state_hash": "081c9913ae83bb356f2b106eb04a5709d19f6d3176ba257c38180bef8f057810"
+        },
+        {
+          "source": "reference",
+          "action": 32,
+          "detail": "LOVE IS HOT replaces LOVE IS MELT.",
+          "state_hash": "42226ee669d426ce9672ce7735546f556ffcf9f0c552788c75564c38332690a9"
+        },
+        {
+          "source": "reference",
+          "action": 59,
+          "detail": "BOX IS MELT and LOVE IS YOU replace BOX IS YOU.",
+          "state_hash": "19ae17e6077276d18f741c92b6386245a7a97d44910a916c118e152d2139cd9b"
+        },
+        {
+          "source": "reference",
+          "action": 61,
+          "detail": "The box disappears and a flag is spawned at its location, enabling the win.",
+          "state_hash": "3eab3e8daedff81a86d489502744e852c011cfddc321311b1c04309e4e1058d4"
+        }
+      ],
+      "confidence": "high",
+      "name": "A Present For You",
+      "world": "Temple Ruins",
+      "ordinal": 48,
+      "level_sha256": "358ef36bd58316bf86c3587ddbcce632fe2ca77a1b541e0b0dee84fef20ce167"
+    },
+    {
+      "task_id": "puzzle-049",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "has",
+        "noun_transform",
+        "sink",
+        "float_layers",
+        "multiple_you"
+      ],
+      "new_concepts": [
+        "has_transformation_regeneration"
+      ],
+      "takeaway": "Compose destruction-triggered HAS with a noun transformation: a destroyed Keke leaves a box that turns back into Keke, allowing repeated regeneration while clearing a water barrier.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 26,
+          "detail": "BOX IS KEKE transforms the box into a second Keke; KEKE IS YOU applies to both.",
+          "state_hash": "2616a327f8d536186951ec3ef785b275c4d945092eb47d3ae4682d296f761cb4"
+        },
+        {
+          "source": "reference",
+          "action": 74,
+          "detail": "KEKE HAS BOX becomes active while BOX IS KEKE remains active.",
+          "state_hash": "5c27b2cc8f0e337c3a552e9e8f12a1ffd902368d512ce9ec1229b1ef06a02f7d"
+        },
+        {
+          "source": "reference",
+          "action": 90,
+          "detail": "Keke and a water tile disappear, and a box appears at that water location.",
+          "state_hash": "c553f6e41c22d5c110b7728d55a520dbf66782a9d43e457b67a2f827d9aca721"
+        },
+        {
+          "source": "reference",
+          "action": 91,
+          "detail": "The spawned box transforms into Keke.",
+          "state_hash": "a08efd1f2fa6b1ef9ff77f674c00d111a1e5c2de38be0e1fec6446b35ffac111"
+        },
+        {
+          "source": "reference",
+          "action": 98,
+          "detail": "The destruction/spawn sequence repeats on further water tiles through action 98, with the box-to-Keke step repeating through 99.",
+          "state_hash": "c423c32cfdc453b2b4627aaa329443013ae422a39abc1458bc17903dde960b33"
+        }
+      ],
+      "confidence": "high",
+      "name": "Unreachable Shores",
+      "world": "Temple Ruins",
+      "ordinal": 49,
+      "level_sha256": "11a6a8353c656e807e17e17cdc16ce83503e4e8fc4a9eba24b90cfd23e135d16"
+    },
+    {
+      "task_id": "puzzle-050",
+      "used_mechanics": [
+        "rule_editing",
+        "rule_breaking",
+        "has",
+        "weak",
+        "conjunction",
+        "open_shut",
+        "control_transfer",
+        "identity_rule"
+      ],
+      "new_concepts": [
+        "has_multiple_outputs"
+      ],
+      "takeaway": "HAS can have multiple AND-linked outputs. Combine BABA HAS KEY AND BOX with WEAK and BOX IS YOU so destruction produces both a tool and a newly controlled actor.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "BOX HAS KEY and BOX IS WEAK are present, but no box object is initially visible.",
+          "state_hash": "e2a93032eb333cbe688c68dbe90ea6312c243aa3504f4b09b3560827d0ecdd63"
+        },
+        {
+          "source": "reference",
+          "action": 116,
+          "detail": "BABA HAS KEY and BABA HAS BOX become active together with BABA IS WEAK and BOX IS YOU; Baba disappears and both a key and a box spawn.",
+          "state_hash": "995c8fafc48f89574d8ceb0d40745cabc27b6cf059c50ebe161c14480187a4d3"
+        },
+        {
+          "source": "reference",
+          "action": 131,
+          "detail": "KEY IS YOU becomes active.",
+          "state_hash": "1f25711cd60a09a4b5cd11a15c4f8832a79f53ff2ab73a3d5218b728c581a610"
+        },
+        {
+          "source": "reference",
+          "action": 149,
+          "detail": "The OPEN key and SHUT door disappear together before the reference wins.",
+          "state_hash": "d0d2f0b6b789e657342d8a16a3843378731f42b3c8363e66e2e5eff19a91d894"
+        }
+      ],
+      "confidence": "high",
+      "name": "But Where'S The Key",
+      "world": "Temple Ruins",
+      "ordinal": 50,
+      "level_sha256": "978a211f3ba94883d49e5ee3e1a0cfd022d226f1fe2c4a34855faed40f234753"
+    },
+    {
+      "task_id": "puzzle-051",
+      "used_mechanics": [
+        "has",
+        "weak",
+        "open_shut",
+        "rule_sharing",
+        "rule_editing"
+      ],
+      "new_concepts": [
+        "self_replenishing_has"
+      ],
+      "takeaway": "A weak object can contain both a replacement of itself and another object, making a renewable supply rather than a single consumable.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 64,
+          "detail": "The reference activates BOX HAS BOX and BOX HAS KEY together while BOX IS WEAK is active.",
+          "state_hash": "d392cb45dc48a322c50d53605144ff124569adab895ffcb24b6607ca5838e258"
+        },
+        {
+          "source": "reference",
+          "action": 73,
+          "detail": "Destroying the box produces a key and a replacement box at (13,11); repeated destructions on subsequent actions keep producing keys.",
+          "state_hash": "a3b2a3294fbef8c2e091457d968eccc608005e6342cce34cd2306fb599ea7f0f"
+        }
+      ],
+      "confidence": "high",
+      "name": "Love Is Out There",
+      "world": "Temple Ruins",
+      "ordinal": 51,
+      "level_sha256": "82adee589aec088dd739d82719dbf03a44d35f651abc990bbf001ac13d68b29a"
+    },
+    {
+      "task_id": "puzzle-052",
+      "used_mechanics": [
+        "move",
+        "defeat",
+        "rule_breaking",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 36,
+          "detail": "GHOST IS MOVE becomes active.",
+          "state_hash": "9a82c2f7fed5173bae6e5276a87be14fff53863c16cb848495172d19729c7dd4"
+        },
+        {
+          "source": "reference",
+          "action": 61,
+          "detail": "SKULL IS DEFEAT is removed; at action 79 SKULL IS WIN replaces FLAG IS WIN.",
+          "state_hash": "52474c5710d6a6db491d51581bbd337df28ac60dfd572fbaaa72983edd4ee85c"
+        }
+      ],
+      "confidence": "high",
+      "name": "Perilous Gang",
+      "world": "Temple Ruins",
+      "ordinal": 52,
+      "level_sha256": "0eb1f4dd32bf65a71846e92df689f0d1dc8538948616687958a1408ed33d9f24"
+    },
+    {
+      "task_id": "puzzle-053",
+      "used_mechanics": [
+        "has",
+        "move",
+        "open_shut",
+        "defeat",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 44,
+          "detail": "KEKE IS YOU replaces BABA IS YOU.",
+          "state_hash": "d2d2d09cd958c512b395f1a7becc5efcf9e8c53ecf34ed2f86d3a43434026171"
+        },
+        {
+          "source": "reference",
+          "action": 56,
+          "detail": "KEKE HAS BABA becomes active; subsequent reference steps assign MOVE to BABA and KEKE.",
+          "state_hash": "16b5174a1fe99de10d359f833a81390ef1b7bc455d009082f19f23d43c81832d"
+        }
+      ],
+      "confidence": "high",
+      "name": "Double Moat",
+      "world": "Temple Ruins",
+      "ordinal": 53,
+      "level_sha256": "1ed2d80b6c873c71d2aedf41cf13d6439488f943100f06ec8938f9fbc0692a6d"
+    },
+    {
+      "task_id": "puzzle-054",
+      "used_mechanics": [
+        "noun_transform",
+        "multiple_you",
+        "self_win",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 8,
+          "detail": "WALL IS ROCK becomes active after WALL IS WIN is broken.",
+          "state_hash": "85263f66fdfdcd4fdecffe173b21dad3c4e99ff758d63202d85c3a5d75c39f91"
+        },
+        {
+          "source": "reference",
+          "action": 77,
+          "detail": "ROCK IS YOU is added while ROCK IS WIN is active, and this frame wins.",
+          "state_hash": "3c64cabd1380e8fdff6ca06f480e7f312f31441de21769bc3044d0e6bb2a4c72"
+        }
+      ],
+      "confidence": "high",
+      "name": "Walls Of Gold",
+      "world": "Temple Ruins",
+      "ordinal": 54,
+      "level_sha256": "b90e42dbc4674b886413f34f206d3f2769a0da6cccf00b9fe682beafee3834fa"
+    },
+    {
+      "task_id": "puzzle-055",
+      "used_mechanics": [
+        "move",
+        "defeat",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 12,
+          "detail": "BABA IS PUSH replaces the earlier autonomous BABA movement setup.",
+          "state_hash": "7d4e9ee452bfb70cfa8e76171ec1627f2edd91cc31b2fa689b0197db013aa15b"
+        },
+        {
+          "source": "reference",
+          "action": 173,
+          "detail": "BABA IS MOVE and KEKE IS PUSH are activated while KEKE IS YOU is removed; action 184 restores KEKE IS YOU.",
+          "state_hash": "1355f64058297886ad18e6d74d78312bd183754f3d78bbebc8fd077f963a20fe"
+        }
+      ],
+      "confidence": "high",
+      "name": "Further Fields",
+      "world": "Temple Ruins",
+      "ordinal": 55,
+      "level_sha256": "525faa7a877a062aa30786273354596160cfcdb85a7a3a4f3485e5bfad8aaa16"
+    },
+    {
+      "task_id": "puzzle-056",
+      "used_mechanics": [
+        "teleport",
+        "rule_breaking",
+        "rule_editing",
+        "defeat"
+      ],
+      "new_concepts": [
+        "teleport"
+      ],
+      "takeaway": "TELE relocates objects between teleporters; switch TELE off, reposition the teleporter with PUSH, then restore TELE.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 8,
+          "detail": "Baba jumps from (11,6) to (15,7) with LOVE IS TELE active.",
+          "state_hash": "bb9c5afffa56e8162e8c68fd2151f365cb56d7bf08ebdb99078821cea5497f82"
+        },
+        {
+          "source": "reference",
+          "action": 22,
+          "detail": "LOVE IS PUSH is active after LOVE IS TELE was removed at action 19; LOVE IS TELE is restored at action 42.",
+          "state_hash": "d593a6fa26863cfe9c1faf1879952ff26559da09085efb6de31c6e786c75c59e"
+        }
+      ],
+      "confidence": "high",
+      "name": "Hop",
+      "world": "Forest Of Fall",
+      "ordinal": 56,
+      "level_sha256": "bf98fb942fbde05b56b6a5e23701d31cafd3d196c6aacd380b14d5faaee67585"
+    },
+    {
+      "task_id": "puzzle-057",
+      "used_mechanics": [
+        "pull",
+        "move",
+        "has",
+        "open_shut",
+        "rule_editing"
+      ],
+      "new_concepts": [
+        "pull"
+      ],
+      "takeaway": "PULL lets an object trail a mover; switching which noun is PULL can route a key with an autonomous mover.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "KEY IS PULL, KEKE IS MOVE, KEY IS OPEN, BOX IS SHUT and BOX HAS FLAG coexist.",
+          "state_hash": "f8261d71b494bbe0b60c1f7066cff6c74cf1b93a58420fe489ae5b26e1033de0"
+        },
+        {
+          "source": "reference",
+          "action": 53,
+          "detail": "KEKE IS PULL becomes active; action 70 transfers PULL back to KEY.",
+          "state_hash": "cdcdd0f855aef20f8e6b2f55c7bb1004a29c518b5dd4e7ce8e3e1865b98025f6"
+        },
+        {
+          "source": "reference",
+          "action": 101,
+          "detail": "The reference removes a box and key together and creates a flag.",
+          "state_hash": "e9da885174f26fcb478221467b50297a5a5ad0b21501cb218223189db56bfa2d"
+        }
+      ],
+      "confidence": "high",
+      "name": "Grand Stream",
+      "world": "Forest Of Fall",
+      "ordinal": 57,
+      "level_sha256": "49985a7565bcdc1444d0d74582b546a1be659086ee44ddc2073eae800eab08f7"
+    },
+    {
+      "task_id": "puzzle-058",
+      "used_mechanics": [
+        "teleport",
+        "hot_melt",
+        "defeat",
+        "rule_breaking"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "LOVE is simultaneously HOT, PUSH and TELE, while WATER IS MELT is active.",
+          "state_hash": "fd2ae566c29d98b9696e801c1fe2c5e22bdce9b162287edbdcf6e50466e26f67"
+        },
+        {
+          "source": "reference",
+          "action": 12,
+          "detail": "Baba teleports from (5,8) to (18,8); action 19 removes a water object after repeated PUSH toggles.",
+          "state_hash": "86852ffc14b8e4a5ff04f900da8e49a702e9e4b7e7ad5f5e5227a47f56ab2478"
+        }
+      ],
+      "confidence": "high",
+      "name": "Rocky Road",
+      "world": "Forest Of Fall",
+      "ordinal": 58,
+      "level_sha256": "0ae64ae2cabff4d578db0a4f87c544ec184d87d680cb6494ed01c68475b19825"
+    },
+    {
+      "task_id": "puzzle-059",
+      "used_mechanics": [
+        "teleport",
+        "open_shut",
+        "float_layers",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 11,
+          "detail": "ICE IS TELE becomes active.",
+          "state_hash": "90d50bfc7ff62f60f55a4c9241a2868c86b89416fe440a81baab2c82c4353a9b"
+        },
+        {
+          "source": "reference",
+          "action": 27,
+          "detail": "BABA IS TELE replaces the earlier teleporter assignment; at action 48 a door and key are removed together.",
+          "state_hash": "6852e817b822984a783d34fa6d649e99b0da917f35cab6fa9d33263874061c2b"
+        }
+      ],
+      "confidence": "high",
+      "name": "Telephone",
+      "world": "Forest Of Fall",
+      "ordinal": 59,
+      "level_sha256": "ad6d1a45134d381af0301fa3e0112d4f04b47a54dc04b3bd123c5034118ed09b"
+    },
+    {
+      "task_id": "puzzle-060",
+      "used_mechanics": [
+        "teleport",
+        "rule_editing",
+        "rule_breaking",
+        "defeat"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 9,
+          "detail": "GHOST IS PUSH replaces GHOST IS TELE.",
+          "state_hash": "1a2599bdcfef219b050d81a4f3225d82cecaa860a15ac545e5cc5ec09f54ca10"
+        },
+        {
+          "source": "reference",
+          "action": 42,
+          "detail": "GHOST IS TELE is restored, followed by removal of LEAF IS DEFEAT and formation of LOVE IS WIN at actions 46–47.",
+          "state_hash": "dfad78567b68632341f37c9f17d2a9d558e96d1ecf5197c2e7c9c2ee98f722f9"
+        }
+      ],
+      "confidence": "high",
+      "name": "Haunt",
+      "world": "Forest Of Fall",
+      "ordinal": 60,
+      "level_sha256": "2c717e85886a52d55541d15d393958504aa1debae401ae9857ec3f149811e7f3"
+    },
+    {
+      "task_id": "puzzle-061",
+      "used_mechanics": [
+        "pull",
+        "hot_melt",
+        "defeat",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "BOX IS PULL and FLAG IS PULL coexist with FLAG IS MELT and BRICK IS HOT.",
+          "state_hash": "b1e4e8e66fb64d5ca2eb6ba8477805d045c3a0094ca1152c3935f7bd2ba9ee8d"
+        },
+        {
+          "source": "reference",
+          "action": 22,
+          "detail": "One reference step adds FLAG IS WIN, BRICK IS DEFEAT and WATER IS HOT, replacing FLAG IS DEFEAT and BRICK IS HOT.",
+          "state_hash": "fc70d869bf5d390e771d3795481ab9a47a42993688bd8e071b7b6349932a6734"
+        }
+      ],
+      "confidence": "high",
+      "name": "Crate Square",
+      "world": "Forest Of Fall",
+      "ordinal": 61,
+      "level_sha256": "1d645901d1d7950820c865d83f018fb7b8d608eac84b2c61c8cfe69c0a3bf236"
+    },
+    {
+      "task_id": "puzzle-062",
+      "used_mechanics": [
+        "pull",
+        "move",
+        "weak",
+        "multiple_you",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "BABA IS YOU and FLAG IS YOU are both active; GHOST IS PULL and GHOST IS WEAK constrain the ghost.",
+          "state_hash": "40023cea9fce4f0eda7e2b42df3ea3f7f2e9df05744ac36e392bef7553a7be96"
+        },
+        {
+          "source": "reference",
+          "action": 23,
+          "detail": "The reference activates BABA IS PULL after giving GHOST the MOVE property; the winning final step activates FLAG IS WIN.",
+          "state_hash": "a76bbfdcf9c1ade126378f3a0ce4df63f76bbdd474c89907ceb4026b8a10fa9c"
+        }
+      ],
+      "confidence": "high",
+      "name": "Ghost Friend",
+      "world": "Forest Of Fall",
+      "ordinal": 62,
+      "level_sha256": "0bf694cc62097d11a4bb158a26a9b4114edc43b06cfc8391047249cdbc4a6422"
+    },
+    {
+      "task_id": "puzzle-063",
+      "used_mechanics": [
+        "has",
+        "open_shut",
+        "teleport",
+        "sink",
+        "float_layers",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "GHOST HAS FLAG, GHOST IS SHUT, KEY IS OPEN, LEAF IS TELE and TEXT IS FLOAT are active.",
+          "state_hash": "8ca54a04a0e7c26db9fcccf683b46d54fd9601aa8fc8eac2640768a01355a6dc"
+        },
+        {
+          "source": "reference",
+          "action": 114,
+          "detail": "Opening the ghost removes the ghost and key together and creates the flag in the winning frame.",
+          "state_hash": "8936581ce3ccbbc3c84474c734ae8e8bfb3e187f27a25f186c15ee64b2344e0d"
+        }
+      ],
+      "confidence": "high",
+      "name": "Ghost Guard",
+      "world": "Forest Of Fall",
+      "ordinal": 63,
+      "level_sha256": "03abdbde774962bc430859b3bcc4f8a6a42313413a8d04939d063e19607874b8"
+    },
+    {
+      "task_id": "puzzle-064",
+      "used_mechanics": [
+        "pull",
+        "move",
+        "has",
+        "open_shut",
+        "identity_rule",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "FUNGUS HAS FLAG and FUNGUS IS SHUT coexist with KEY IS OPEN and a moving LEAF constrained by LEAF IS LEAF.",
+          "state_hash": "91b61b29ca5317ab3c95d76c370f562d2cb38cc0f85c35dfd2378ddc2d9ee92a"
+        },
+        {
+          "source": "reference",
+          "action": 70,
+          "detail": "KEY IS MOVE replaces LEAF IS MOVE; KEY IS PULL is added at 73, and opening the fungus at 79 creates a flag.",
+          "state_hash": "098f86ac9b5054b3bde4702a3be8daf037ff9fd3fca81e3cae75c371ecd4ce53"
+        }
+      ],
+      "confidence": "high",
+      "name": "Leaf Chamber",
+      "world": "Forest Of Fall",
+      "ordinal": 64,
+      "level_sha256": "3aad3c9e1d0a7b6a8eabb987671c3dde7e415877be93a9145f3d965d93e89d35"
+    },
+    {
+      "task_id": "puzzle-065",
+      "used_mechanics": [
+        "negation",
+        "rule_breaking",
+        "self_win",
+        "rule_editing"
+      ],
+      "new_concepts": [
+        "negation_overrides_property"
+      ],
+      "takeaway": "An explicit negative property can cancel an existing positive property: FENCE IS NOT STOP removes the STOP barrier. This is a targeted extension of NOT, which already appears earlier in the suite.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 34,
+          "detail": "FENCE IS NOT STOP and FENCE NEVER IS STOP replace FENCE IS STOP.",
+          "state_hash": "318bcd2513836ec859bf538844715fc4f6cf1217a560a48f7883e96e8345acca"
+        },
+        {
+          "source": "reference",
+          "action": 51,
+          "detail": "BABA IS WIN becomes active and the reference wins.",
+          "state_hash": "2f1b4c45d5461cb97ba335e6fb39c33f76154bbdeef8b543ed859aa5a2024854"
+        }
+      ],
+      "confidence": "medium",
+      "name": "Not There",
+      "world": "Forest Of Fall",
+      "ordinal": 65,
+      "level_sha256": "ac663a7d1bcce73731e200b3f205423c926f4d84a18a5ab945c785ea9b470227"
+    },
+    {
+      "task_id": "puzzle-066",
+      "used_mechanics": [
+        "negation",
+        "sink",
+        "float_layers",
+        "identity_rule",
+        "rule_editing"
+      ],
+      "new_concepts": [
+        "negated_subject"
+      ],
+      "takeaway": "NOT can negate the noun subject, applying a rule to the complementary set of object types; explicit negative properties still constrain that set.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 55,
+          "detail": "NOT ROCK IS PUSH expands to PUSH rules for BABA, FLAG, HUSK, TREE and WATER; HEDGE NEVER IS PUSH also appears because HEDGE IS NOT PUSH was already active.",
+          "state_hash": "a838dddcf21e6348e8dce4f140d578431342725c282c9d61f50790e316b60866"
+        },
+        {
+          "source": "reference",
+          "action": 98,
+          "detail": "NOT BABA IS NOT YOU expands to negative YOU rules for the other object types.",
+          "state_hash": "4b0722eb8c1897a8aeddc5ed2bebab354a8b54f47c01289c946b5daf30fff7e8"
+        }
+      ],
+      "confidence": "high",
+      "name": "Catch",
+      "world": "Forest Of Fall",
+      "ordinal": 66,
+      "level_sha256": "4a6ade6829d2b3e1e4c66e75b14ee410885553aeb069b1431099b2b464812e01"
+    },
+    {
+      "task_id": "puzzle-067",
+      "used_mechanics": [
+        "negation",
+        "identity_rule",
+        "sink",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "FLAG IS YOU, FLAG IS FLAG, BOX IS BOX and FLAG IS NOT BOX constrain direct transformations.",
+          "state_hash": "a54bf21e75f19fc5b6dd9731e34dfd00b62adb49eca83989a15b58dc8336a9e0"
+        },
+        {
+          "source": "reference",
+          "action": 39,
+          "detail": "The reference makes BOX IS PUSH; later actions 52 and 54 remove boxes and water, opening the route to ME IS WIN.",
+          "state_hash": "68403b265eb830d77fb24b28e38bd42361b74b270da23bca30adac7aa2baf838"
+        }
+      ],
+      "confidence": "high",
+      "name": "Dead End",
+      "world": "Forest Of Fall",
+      "ordinal": 67,
+      "level_sha256": "9835343ed2eeedb6526c09397deac5d02382288861e134c2bf0446740f24b301"
+    },
+    {
+      "task_id": "puzzle-068",
+      "used_mechanics": [
+        "text_as_object",
+        "noun_transform",
+        "identity_rule",
+        "defeat",
+        "rule_editing"
+      ],
+      "new_concepts": [
+        "object_to_text"
+      ],
+      "takeaway": "IS TEXT can turn physical objects into word tiles naming those objects. The reference converts walls while WALL IS WALL is still active, so ordinary noun-transform restrictions should not be generalized without testing this case.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 0,
+          "detail": "The board contains ME IS YOU, WALL IS WALL and WALL IS DEFEAT.",
+          "state_hash": "67aa79c81c47e1941ea0e51f6ee30d81b41e70d09e846516d5cfb427d2f09601"
+        },
+        {
+          "source": "reference",
+          "action": 39,
+          "detail": "Wall objects are replaced by text objects carrying the word wall; WALL IS WALL remains in the recorded rules and the reference subsequently reaches the flag.",
+          "state_hash": "a879c67ff4088501b73a4c97cd6afc29c176abeac246490ac5966e849da9e122"
+        }
+      ],
+      "confidence": "high",
+      "name": "Literacy",
+      "world": "Forest Of Fall",
+      "ordinal": 68,
+      "level_sha256": "92d7b0c8cc9c4e8459530bd6ce1ef97105b70fd20048c1771e0bb82f5f4ab0b6"
+    },
+    {
+      "task_id": "puzzle-069",
+      "used_mechanics": [
+        "text_as_object",
+        "multiple_you",
+        "noun_transform",
+        "float_layers",
+        "teleport",
+        "rule_editing"
+      ],
+      "new_concepts": [
+        "text_as_controlled_object"
+      ],
+      "takeaway": "TEXT can be the subject of YOU, making the rule tiles themselves controllable; this can coexist with another controlled noun and TEXT-specific properties.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 83,
+          "detail": "Keke objects become KEKE word tiles.",
+          "state_hash": "91e6403d07084e0d96ce6393caed4a3089e24b7e16786b77b9ca75eec896be7a"
+        },
+        {
+          "source": "reference",
+          "action": 87,
+          "detail": "TEXT IS YOU and KEKE IS YOU become active together while TEXT IS FLOAT remains active; the reference later transforms BOX to KEKE and wins.",
+          "state_hash": "7c09b04446a310051d84cad0bc976289403ed56ef4014af8652481e2721929e3"
+        }
+      ],
+      "confidence": "high",
+      "name": "Broken Playground",
+      "world": "Forest Of Fall",
+      "ordinal": 69,
+      "level_sha256": "c2f9951b488e32e334ba332e93b955bc198a59cf363be626e8fadcd68ae5a81c"
+    },
+    {
+      "task_id": "puzzle-070",
+      "used_mechanics": [
+        "text_as_object",
+        "weak",
+        "hot_melt",
+        "defeat",
+        "noun_transform",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 13,
+          "detail": "TEXT IS HOT is activated while TEXT IS DEFEAT is already active.",
+          "state_hash": "21ad40de8c96f83d9e600819cce95b5e752d1b17c402b1feffddb1aeb2f85ac6"
+        },
+        {
+          "source": "reference",
+          "action": 49,
+          "detail": "TEXT IS WEAK becomes active; later the reference gives SKULL PUSH and HOT before forming FLAG IS WIN.",
+          "state_hash": "30c6d428400efa07ba9ff0d290f7027accf633e591f9e64e1839000741e83acc"
+        }
+      ],
+      "confidence": "high",
+      "name": "Fetching",
+      "world": "Forest Of Fall",
+      "ordinal": 70,
+      "level_sha256": "d57129b08164f0e30cc8d4b665c385fc488aeb7ba5e1caa508a9413c3e822e1a"
+    },
+    {
+      "task_id": "puzzle-071",
+      "used_mechanics": [
+        "has",
+        "text_as_object",
+        "sink",
+        "float_layers",
+        "defeat",
+        "rule_editing"
+      ],
+      "new_concepts": [
+        "has_text_word_spawn"
+      ],
+      "takeaway": "HAS TEXT releases a word tile bearing the destroyed object’s name; conversely, TEXT HAS BABA can turn sacrificed text into a new Baba.",
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 35,
+          "detail": "TEXT HAS BABA becomes active; at 38 a text object and water disappear and a Baba is created.",
+          "state_hash": "5c54cfe1123d14688ca0d57dda8dc6e85b0406e958f37a2d5c017ca5738bc606"
+        },
+        {
+          "source": "reference",
+          "action": 69,
+          "detail": "BABA HAS TEXT becomes active; at 79 the reference loses Baba to water and produces a BABA word tile.",
+          "state_hash": "6e8318a01199f3febbca429217ae2571a19aee635f93c7aa5662d3eb98a0a47b"
+        }
+      ],
+      "confidence": "high",
+      "name": "Scenic Pond",
+      "world": "Forest Of Fall",
+      "ordinal": 71,
+      "level_sha256": "6f5c6e91f0496f9a1e76ee13fa319ba8d4d16cf75231102d86ac6a6c3b2dd493"
+    },
+    {
+      "task_id": "puzzle-072",
+      "used_mechanics": [
+        "text_as_object",
+        "multiple_you",
+        "defeat",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 11,
+          "detail": "TEXT IS YOU replaces BABA IS YOU, transferring control to the word tiles.",
+          "state_hash": "5f1bdaa924f602773181b06c2a2c6bef71bf53954ddef92c424b37c12e95ae79"
+        },
+        {
+          "source": "reference",
+          "action": 59,
+          "detail": "BABA IS YOU is restored after the text-controlled section.",
+          "state_hash": "b2b09d12593d73eaae0f2384c9c5c016b567724c50e1bdb4258c4194e48dc2b8"
+        }
+      ],
+      "confidence": "high",
+      "name": "Skeletal Door",
+      "world": "Forest Of Fall",
+      "ordinal": 72,
+      "level_sha256": "5781ac1174b253203c5b45d89ea8e656f9b01ff4cffcdf52346074e7f692365a"
+    },
+    {
+      "task_id": "puzzle-073",
+      "used_mechanics": [
+        "teleport",
+        "defeat",
+        "rule_breaking",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 35,
+          "detail": "LOVE IS TELE is removed; LOVE IS PUSH is activated at 38.",
+          "state_hash": "d497ca21dd03033f7e1e0ed59aafd122bd0bf2c5e52857c3a56a814838f9560d"
+        },
+        {
+          "source": "reference",
+          "action": 61,
+          "detail": "LOVE IS TELE is restored after PUSH is removed, reusing the switch-and-reposition principle from Hop.",
+          "state_hash": "5342a69b35781483f0945f73a380499cac50c3664e76d1ec97f7d3dd1081f64b"
+        }
+      ],
+      "confidence": "high",
+      "name": "Jump",
+      "world": "Forest Of Fall",
+      "ordinal": 73,
+      "level_sha256": "c8509ae1e9b421f267b42fcc0fcc505632a0496800db972bbc46351185569775"
+    },
+    {
+      "task_id": "puzzle-074",
+      "used_mechanics": [
+        "negation",
+        "self_win",
+        "rule_breaking",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 34,
+          "detail": "FENCE IS NOT STOP cancels FENCE IS STOP.",
+          "state_hash": "17b3c6352477ddd9dd6d05caafca10af37ef63520596ff8c25f746c9847189fb"
+        },
+        {
+          "source": "reference",
+          "action": 66,
+          "detail": "NOT FENCE IS WIN expands to several WIN rules, including BABA IS WIN, and the reference wins.",
+          "state_hash": "9c4f5af6695b736da04c02484a2fcb243e5d8a15e748cc9837ae88b8d9a38150"
+        }
+      ],
+      "confidence": "high",
+      "name": "Even Less There",
+      "world": "Forest Of Fall",
+      "ordinal": 74,
+      "level_sha256": "ffeaead378bb4d02112b2d08817fb1cb281b7a91be8687e23ae2e43433cf0130"
+    },
+    {
+      "task_id": "puzzle-075",
+      "used_mechanics": [
+        "has",
+        "text_as_object",
+        "sink",
+        "defeat",
+        "rule_sharing",
+        "rule_editing"
+      ],
+      "new_concepts": [],
+      "takeaway": null,
+      "evidence": [
+        {
+          "source": "reference",
+          "action": 75,
+          "detail": "BABA HAS BABA and BABA HAS TEXT become active together.",
+          "state_hash": "f46f06eefe7359d5c482e1eb56ba97d832f18cc552831039ad309b74182fffc6"
+        },
+        {
+          "source": "reference",
+          "action": 85,
+          "detail": "Baba and water are removed and replacement Baba plus BABA word tiles are created; later hazard contacts continue to regenerate Baba and words.",
+          "state_hash": "3786088dbc2ef1d20095704b01ed677534f5191ef79512a5fe3c195203c580bf"
+        }
+      ],
+      "confidence": "high",
+      "name": "Deep Pool",
+      "world": "Forest Of Fall",
+      "ordinal": 75,
+      "level_sha256": "b1e50605ac5399a09275cdd60acaac506ddbc0f78e753fdc146c28d4f5bf9bba"
+    }
+  ]
+}

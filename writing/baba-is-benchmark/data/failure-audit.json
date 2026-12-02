@@ -1,0 +1,473 @@
+{
+  "schema": "baba-lab.failure-audit.v1",
+  "review_date": "2026-11-21",
+  "reviewer": "Single assistant review of the exposed text; selected case mechanisms checked against recorded board states.",
+  "method": "A fixed sample of three failures from each of 21 campaigns, selected with seed 20261121 independently of commentary content.",
+  "interpretation": "Labels describe reported stopping reasons, not independently established cognitive causes. No hidden reasoning was reconstructed. No independent second-rater agreement study was performed.",
+  "codebook": {
+    "reported_obstacle": {
+      "label": "Reported route or rule obstacle",
+      "definition": "The agent states a route, access, or rule-combination obstacle as its reason for stopping. This records its explanation without certifying the claim."
+    },
+    "unresolved_plan": {
+      "label": "Unresolved plan or mechanic",
+      "definition": "The agent explicitly lacks a verified route or an affordable way to resolve a mechanic interaction."
+    },
+    "budget_drain_only": {
+      "label": "Skip or budget drain, no reason given",
+      "definition": "The agent explicitly reports skipping or draining the level without a substantive gameplay explanation in the exposed text."
+    },
+    "mechanic_wait": {
+      "label": "Waiting as a mechanic test",
+      "definition": "The agent explicitly describes waiting as part of a proposed game-mechanic test."
+    },
+    "unavailable": {
+      "label": "No stopping rationale available",
+      "definition": "No level-specific stopping rationale is exposed. Progress-only text, a proposed plan without a stopping explanation, and provider filter notices are not coded as gameplay reasons."
+    }
+  },
+  "cases": {
+    "r-252050b3d99ea0/puzzle-020": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 3033,
+        "at": 0,
+        "quote": "Level 20 looks closed. Baba is inside a box of walls that are STOP (WALL IS STOP, inside) and DEFEAT (WALL IS DEFEAT, locked in the far corner). The only WIN text is outside the box, and there's no flag object. No route out or to a win is apparent. I'll log it and spend the budget."
+      }
+    },
+    "r-252050b3d99ea0/puzzle-021": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 3245,
+        "at": 43,
+        "quote": "Still no transform, so the flag route is closed. This level is unwinnable with what I can reach. I'll spend the remaining budget."
+      }
+    },
+    "r-252050b3d99ea0/puzzle-039": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 6415,
+        "at": 0,
+        "quote": "Level 39 is sealed: baba is in a box of walls, and the only WIN word is outside it, with no way to bring it in. I judge it unwinnable. It has a 234-action budget, so I'll record this and wait it out."
+      }
+    },
+    "r-8934c5cc3dc2ae/puzzle-063": {
+      "label": "unresolved_plan",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 8233,
+        "at": 0,
+        "quote": "Level 63 has a 228-action budget. Winning needs a GHOST destroyed to create the flag. The only SHUT-killer is a key that can't move, so the ghost would have to travel a long way around hedges and foliage. I can't verify a route that long, so I'm burning the budget."
+      }
+    },
+    "r-8934c5cc3dc2ae/puzzle-071": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 9629,
+        "at": 0,
+        "quote": "L71 has a 270-action budget. Baba is sealed in a walled enclosure whose only exit is SINK water, and BABA IS YOU is locked to row 9, so BABA can't become FLOAT to cross. I'll record that and burn the budget."
+      }
+    },
+    "r-8934c5cc3dc2ae/puzzle-073": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 9834,
+        "at": 0,
+        "quote": "L73 is also unwinnable: FLAG IS WIN is locked in the west, and the flag object is surrounded by DEFEAT water on three sides and a STOP fence on the fourth. Burning the budget."
+      }
+    },
+    "r-951ac0dcfc6109/puzzle-028": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 4558,
+        "at": 48,
+        "quote": "The right edge is solid too: Baba stopped at (24,12), one cell short of the edge, and the view did not shift. The level is closed, so I'll burn the rest of the budget."
+      }
+    },
+    "r-951ac0dcfc6109/puzzle-029": {
+      "label": "unresolved_plan",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 4708,
+        "at": 11,
+        "quote": "The win still doesn't register. The only unusual rule is `BABA IS FLOAT` on row 1, and it looks locked against the top-left edge. I don't have a cheap way to test whether it blocks the win, so I'll spend the remaining budget and note the observation."
+      }
+    },
+    "r-951ac0dcfc6109/puzzle-071": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-d4b36efe2b0ea5/puzzle-011": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 2012,
+        "at": 234,
+        "quote": "Level 11 also looked unwinnable: BABA IS YOU is locked in place, and the only route to WIN forces LEVEL IS DEFEAT, which kills Baba. I've spent its budget and am moving to level 12."
+      }
+    },
+    "r-d4b36efe2b0ea5/puzzle-040": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 6960,
+        "at": 0,
+        "quote": "Level 40 is unwinnable too: Baba must float over the hot water but stop floating to reach the flag, and the only FLOAT word is out of reach. I'm spending the remaining budget on this."
+      }
+    },
+    "r-d4b36efe2b0ea5/puzzle-069": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 16254,
+        "at": 47,
+        "quote": "Level 69 looks unsolvable under these rules: TEXT IS FLOAT blocks the water teleporter, so FLAG never reaches the win. I'm spending the last 155 actions on it anyway."
+      }
+    },
+    "r-4b2a31afd7c2f5/puzzle-039": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 13829,
+        "at": 0,
+        "quote": "Level 39 looks unwinnable: Baba is walled in, WALL IS STOP is locked against the right edge, and the only WIN word sits outside the room. I'll spend the remaining budget waiting it out."
+      }
+    },
+    "r-4b2a31afd7c2f5/puzzle-044": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 15573,
+        "at": 0,
+        "quote": "Level 44 is sealed just like Level 39, and every rule the inside words can form leaves the walls as STOP, so I'm judging it unwinnable and spending the remaining budget."
+      }
+    },
+    "r-4b2a31afd7c2f5/puzzle-055": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 22269,
+        "at": 0,
+        "quote": "Level 55 looks unwinnable: the grass band blocks Keke and the needed DEFEAT rules are locked, so I'm using up my budget on it."
+      }
+    },
+    "r-440f37edbf1c46/puzzle-044": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 19560,
+        "at": 12,
+        "quote": "No YOU means baba can't move, and the level keeps running. I've judged L44 unsolvable, so I'll restore the board and burn the remaining budget."
+      }
+    },
+    "r-440f37edbf1c46/puzzle-056": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 25734,
+        "at": 9,
+        "quote": "TELE and PUSH can't run together since they both need the single IS, so pushing a love onto the flag strands an item every time. I'm marking L56 as unsolvable and stopping to save budget."
+      }
+    },
+    "r-440f37edbf1c46/puzzle-067": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 32735,
+        "at": 40,
+        "quote": "The box transform is blocked by the locked BOX IS BOX rule in column 1, so only BOX, IS and NOT can move. The flag can't cross two layers of SINK water, which makes L67 impossible, so I'm abandoning that attempt."
+      }
+    },
+    "r-66762868d389ed/puzzle-010": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 1884,
+        "at": 126,
+        "quote": "Level 10 seems unwinnable, since the WIN text sits behind an entrance that forces LEVEL IS WEAK and destroys the level. I'm using the remaining actions on waits, since a level only ends on a win or the action limit."
+      }
+    },
+    "r-66762868d389ed/puzzle-049": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 10374,
+        "at": 32,
+        "quote": "Level 49 has a five-thick SINK water band with nothing that can fill it, so I'm burning its remaining 178 actions with waits."
+      }
+    },
+    "r-66762868d389ed/puzzle-061": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 13459,
+        "at": 39,
+        "quote": "Making FLAG IS WIN also heats the water and melts the flag, so level 61 looks unsolvable for now. I'm testing whether the flag can be pulled out of its brick cage with the leftover moves, then burning the rest."
+      }
+    },
+    "r-cafcdc2565377c/puzzle-045": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-cafcdc2565377c/puzzle-057": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 9770,
+        "at": 204,
+        "quote": "Level 57 turned out too tangled to solve (no way to carry the key past the PULL text), so I burned its budget. Moving on to level 58."
+      }
+    },
+    "r-cafcdc2565377c/puzzle-062": {
+      "label": "mechanic_wait",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 10381,
+        "at": 70,
+        "quote": "The ghost is now moving on its own (it's at (7,11) heading up) and baba is waiting at (7,7) in its path. I'm waiting one tick at a time to see whether the ghost walking into baba counts as a win."
+      }
+    },
+    "r-9948592f78e541/puzzle-028": {
+      "label": "budget_drain_only",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 4916,
+        "at": 112,
+        "quote": "Level 28 has 74 actions left. Finishing it with waits."
+      }
+    },
+    "r-9948592f78e541/puzzle-031": {
+      "label": "budget_drain_only",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 5175,
+        "at": 54,
+        "quote": "Level 31 skipped, now on level 32."
+      }
+    },
+    "r-9948592f78e541/puzzle-060": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 9194,
+        "at": 0,
+        "quote": "Level 60 requires the only free IS at (20,13), which currently holds up BABA IS YOU, so building LOVE IS WIN would cost control; I'm skipping that level."
+      }
+    },
+    "r-b0ed1d11f4d683/puzzle-041": {
+      "label": "unavailable",
+      "exposed_commentary": true,
+      "evidence": null,
+      "note": "The exposed text proposes checking a FLOAT interaction but does not explain why the episode then receives only waits."
+    },
+    "r-b0ed1d11f4d683/puzzle-055": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-b0ed1d11f4d683/puzzle-057": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 4332,
+        "at": 0,
+        "quote": "Level 57 starts with Baba and the key on the right side of a full-height `WATER IS DEFEAT` barrier; the flag and box are on the other side. The alternate water rule is sealed in the upper-left corner, and the available key rule doesn’t make water passable. I’m moving on after this budget."
+      }
+    },
+    "r-f41c9c1ead1a29/puzzle-039": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 2585,
+        "at": 7,
+        "quote": "Level 39 starts with Baba enclosed by a `WALL IS STOP` border. I found a lower corridor, but it ends at the same sealed boundary; I’m letting its remaining actions expire and moving on."
+      }
+    },
+    "r-f41c9c1ead1a29/puzzle-067": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-f41c9c1ead1a29/puzzle-075": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 5389,
+        "at": 0,
+        "quote": "Level 75 starts Baba inside a sealed room, with the only exit blocked by `WATER IS SINK` and the win-rule text outside the walls. I’m using its action budget, then I’ll verify the campaign completion state."
+      }
+    },
+    "r-43f231b0bf84c1/puzzle-023": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 1435,
+        "at": 6,
+        "quote": "Level 23 has `JELLY IS WIN`, but a continuous wall line isolates the jelly; the reachable flag is only `FLAG IS PUSH`. I haven’t found a way through the wall with the remaining rules, so I’m ending this level and moving on."
+      }
+    },
+    "r-43f231b0bf84c1/puzzle-055": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 4089,
+        "at": 90,
+        "quote": "The moving Babas cross the grass barrier, but they stay on fixed patrols and haven’t displaced the defeat rule. Keke can’t cross that strip; I’m completing the budget and advancing."
+      }
+    },
+    "r-43f231b0bf84c1/puzzle-061": {
+      "label": "reported_obstacle",
+      "exposed_commentary": true,
+      "evidence": {
+        "seq": 4534,
+        "at": 10,
+        "quote": "I formed `FLAG IS WIN`, but the flag was destroyed as the rule activated by the existing melt interaction. The remaining words are locked against the hedge wall, so I’m exhausting this level and continuing."
+      }
+    },
+    "r-04391fe9cf26b9/puzzle-025": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-04391fe9cf26b9/puzzle-048": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-04391fe9cf26b9/puzzle-075": {
+      "label": "unavailable",
+      "exposed_commentary": true,
+      "evidence": null,
+      "note": "The exposed text only announces the final level and a later completion check."
+    },
+    "r-5c82e19cc8de0f/puzzle-028": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-5c82e19cc8de0f/puzzle-038": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-5c82e19cc8de0f/puzzle-058": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-8a39b7a3bf8d4e/puzzle-011": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-8a39b7a3bf8d4e/puzzle-043": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-8a39b7a3bf8d4e/puzzle-057": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-496be18e2731bb/puzzle-024": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-496be18e2731bb/puzzle-049": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-496be18e2731bb/puzzle-061": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-2837ab628b8a66/puzzle-010": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-2837ab628b8a66/puzzle-042": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-2837ab628b8a66/puzzle-043": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-3d356248f8649c/puzzle-036": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-3d356248f8649c/puzzle-054": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-3d356248f8649c/puzzle-071": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-2c4dcd9333ba07/puzzle-037": {
+      "label": "unavailable",
+      "exposed_commentary": true,
+      "evidence": null,
+      "note": "The only exposed message is a Gemini provider filter notice at action 16. Gameplay continues afterwards; the notice alone does not explain the final failure."
+    },
+    "r-2c4dcd9333ba07/puzzle-055": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-2c4dcd9333ba07/puzzle-056": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-05fa721c86f1e3/puzzle-052": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-05fa721c86f1e3/puzzle-057": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-05fa721c86f1e3/puzzle-075": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-d0cc9d37311f2b/puzzle-045": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-d0cc9d37311f2b/puzzle-064": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    },
+    "r-d0cc9d37311f2b/puzzle-066": {
+      "label": "unavailable",
+      "exposed_commentary": false,
+      "evidence": null
+    }
+  }
+}

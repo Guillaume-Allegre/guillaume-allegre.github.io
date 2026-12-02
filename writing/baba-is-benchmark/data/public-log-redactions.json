@@ -1,0 +1,102 @@
+{
+  "schema": "baba-lab.public-log-redactions.v1",
+  "scope": "Only local transcript paths in diagnostic event text; source logs remain unchanged.",
+  "files": {
+    "data/episodes/r-252050b3d99ea0/puzzle-027.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "4c73e824d6898b49aed0069254beca2bb8ae967ab273287ccd0658f18e0b7713",
+      "public_uncompressed_sha256": "3da1d9e05570f4cef48d7420f3a1c83fa6b928dfae5697ebd204d12ce04b8168"
+    },
+    "data/episodes/r-252050b3d99ea0/puzzle-055.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "f4754cf5531d5304506aca7494a6c6ddcf34827141594cad42b1f39566864b89",
+      "public_uncompressed_sha256": "98119d5716a78ac331a963669da8c6a89e66d35f5d6e47717cc6435392468a9b"
+    },
+    "data/episodes/r-440f37edbf1c46/puzzle-026.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "fd4e69d295849a288b69dd7bd1f8cd4c474f17d5f44cb40f86646dbde2a0ca9f",
+      "public_uncompressed_sha256": "2459a0847bad1af5e450b17c8a59e62e20910da83a2a2b50cc6e3d7ff95851a7"
+    },
+    "data/episodes/r-440f37edbf1c46/puzzle-043.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "e7e39bf0287d1219ee78c1d05af7df02f0cfbc72b062f15918dafaeba45ce247",
+      "public_uncompressed_sha256": "c9dfdd25b5e9c9b4b5d7550c05579b2a1e9504c900cde5012034c0339ab7ca3f"
+    },
+    "data/episodes/r-440f37edbf1c46/puzzle-058.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "e138631ed4415e0af8128d64e6968d9952d2366638b29fc72c3e85bc0c7e55a7",
+      "public_uncompressed_sha256": "c48a47da42f0ab3912cd700d35dfa60b480e512ebd2eaf3e4ba83972a63447c2"
+    },
+    "data/episodes/r-4b2a31afd7c2f5/puzzle-027.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "f59face906cbc80079ba7346fcc81d8680ceb69537ca41c9d36d9e1ae6b05eda",
+      "public_uncompressed_sha256": "73f0da06c80bf1bea9c8646d557effef5ba60aee393262a239dcd27d3aa76230"
+    },
+    "data/episodes/r-4b2a31afd7c2f5/puzzle-046.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "12538873bd1313b80adb520ba05335a1c75827b7dbbae896cd42e9895d65de40",
+      "public_uncompressed_sha256": "33472ad95efad1bd8d2f53a1335204bb411df44d11526d01321c16670ec6ce1d"
+    },
+    "data/episodes/r-4b2a31afd7c2f5/puzzle-062.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "c139a1f582b7a3271add9ab411c56ede240825d2980d0fc2a75d337f4e67cfa9",
+      "public_uncompressed_sha256": "5adb3dd5feb4709c77c2d58d36222bfcaba173fbdd851cf96d0742820850f1e5"
+    },
+    "data/episodes/r-66762868d389ed/puzzle-027.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "8c894cf8ab4b1d419547497d477887f96c15a477261291e566036f65fb7a28f8",
+      "public_uncompressed_sha256": "a3c6df5be7b66f6944e8e3a3c94bf87ff6057f0d02e8f99b6acd71dcf4f313ac"
+    },
+    "data/episodes/r-66762868d389ed/puzzle-054.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "f3271bbe99334bf86da3249100adb661973da5739ce4859d2f8e1978ea60f15f",
+      "public_uncompressed_sha256": "5c78ed59c95148712238bfaf28ec59189148b489bb65ea1b48a33922d2b8cd72"
+    },
+    "data/episodes/r-8934c5cc3dc2ae/puzzle-031.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "406437cbfd7cdf8c7757a764486e68712cf3c8bd27049f8409a36fe9ecfab02a",
+      "public_uncompressed_sha256": "d206857c4bca1b7aa728a149e8ec8e317fb14a877d2dd53ef70e656a12058171"
+    },
+    "data/episodes/r-8934c5cc3dc2ae/puzzle-064.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "94cfe2dac456e9d93ebe95d340d08a3c66100d9f0b39747b0738a57618762636",
+      "public_uncompressed_sha256": "e7c7ded888eea77bf2b49913ed9a4b961eb40a3a5ed6d13c422e4c0f02c6fea5"
+    },
+    "data/episodes/r-951ac0dcfc6109/puzzle-026.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "ca489d7325a5dfbe1dd3958d250cae6b20097c6385ea70ab0c87690f50d8a683",
+      "public_uncompressed_sha256": "8818a88afd4ef92cd5d2a7329b48b4d4225d8feb31be587e12f9aaab0b9c5271"
+    },
+    "data/episodes/r-951ac0dcfc6109/puzzle-066.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "73d29860b039b267214e8c528b71f045b93be10479ca5d7717015f4092ff6518",
+      "public_uncompressed_sha256": "4d2a5889488aa6b80273931cfd1860a92be5b157bd01d9fe75a0d12d5d4f7e16"
+    },
+    "data/episodes/r-9948592f78e541/puzzle-037.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "11ca410ed80a6a13f47ddf796bd0fdf0697336053954ff62044b2adbb39c0ddb",
+      "public_uncompressed_sha256": "9356896ebd2949727ecd192c0882c8ff7611b2ca5742c5c23d9894ba03ed70dc"
+    },
+    "data/episodes/r-cafcdc2565377c/puzzle-036.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "ab7df9b2cf1ab5528e3aa7981c4a03267c6fd47c50ce112a7c487eaed37d382d",
+      "public_uncompressed_sha256": "2d004ff6f2c55e2934c6c4a6b5938e74851c3dd918266a69790f1d06438f1915"
+    },
+    "data/episodes/r-cafcdc2565377c/puzzle-067.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "9032a18b1241145ae40093765ecbde0174283f1915e9a23700477c258ad919b3",
+      "public_uncompressed_sha256": "201dfc0a7b0e258cfb6daf99c0247ba37ea5ab3a5a7ca5f7c65050dae73a0e81"
+    },
+    "data/episodes/r-d4b36efe2b0ea5/puzzle-038.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "c9736725be519e25d5b2855884de245f71e6612dd78165a2ceaebb93279c4106",
+      "public_uncompressed_sha256": "fcc508a041cbfa3ac9e2204fa9e33d735f7ce9692077fa9ebb9ba4fdef9e4a86"
+    },
+    "data/episodes/r-d4b36efe2b0ea5/puzzle-064.json.gz": {
+      "local_paths_redacted": 1,
+      "original_uncompressed_sha256": "a9a184ffc3809802ae3d6e528438eaa23d894d06c579abc65f43c0b8b511067e",
+      "public_uncompressed_sha256": "e9646b15e0b6429b0ad76ab1adb74df8a6ee98519413fe13198068ec95e5a552"
+    }
+  },
+  "local_paths_redacted": 19
+}

@@ -1,0 +1,1038 @@
+key,label,rep,task,trajectory,actions,directional,waits,undos,restarts,terminal_waits,before_terminal_wait,wait_visible_changes,terminal_wait_visible_changes,final_visible_you,last_visible_you_action,reviewed_stopping_reason
+r-b0ed1d11f4d683/puzzle-004,GPT-6 Luna,1,puzzle-004,short_wait_tail,110,76,33,1,0,33,77,0,0,0,75,not_reviewed
+r-b0ed1d11f4d683/puzzle-005,GPT-6 Luna,1,puzzle-005,short_wait_tail,74,43,31,0,0,31,43,0,0,1,74,not_reviewed
+r-b0ed1d11f4d683/puzzle-006,GPT-6 Luna,1,puzzle-006,long_wait_tail,150,20,130,0,0,130,20,0,0,1,150,not_reviewed
+r-b0ed1d11f4d683/puzzle-007,GPT-6 Luna,1,puzzle-007,short_wait_tail,54,43,9,2,0,9,45,0,0,1,54,not_reviewed
+r-b0ed1d11f4d683/puzzle-008,GPT-6 Luna,1,puzzle-008,short_wait_tail,160,114,46,0,0,46,114,0,0,1,160,not_reviewed
+r-b0ed1d11f4d683/puzzle-010,GPT-6 Luna,1,puzzle-010,long_wait_tail,250,86,155,8,1,155,95,0,0,0,91,not_reviewed
+r-b0ed1d11f4d683/puzzle-011,GPT-6 Luna,1,puzzle-011,long_wait_tail,234,35,198,0,1,198,36,0,0,0,35,not_reviewed
+r-b0ed1d11f4d683/puzzle-013,GPT-6 Luna,1,puzzle-013,short_wait_tail,64,52,12,0,0,4,60,0,0,0,59,not_reviewed
+r-b0ed1d11f4d683/puzzle-014,GPT-6 Luna,1,puzzle-014,short_wait_tail,298,173,122,0,3,122,176,0,0,1,298,not_reviewed
+r-b0ed1d11f4d683/puzzle-015,GPT-6 Luna,1,puzzle-015,short_wait_tail,72,46,24,0,2,24,48,24,24,1,72,not_reviewed
+r-b0ed1d11f4d683/puzzle-016,GPT-6 Luna,1,puzzle-016,long_wait_tail,132,27,105,0,0,105,27,0,0,1,132,not_reviewed
+r-b0ed1d11f4d683/puzzle-017,GPT-6 Luna,1,puzzle-017,long_wait_tail,40,8,32,0,0,32,8,0,0,1,40,not_reviewed
+r-b0ed1d11f4d683/puzzle-020,GPT-6 Luna,1,puzzle-020,long_wait_tail,208,16,191,1,0,191,17,0,0,1,208,not_reviewed
+r-b0ed1d11f4d683/puzzle-021,GPT-6 Luna,1,puzzle-021,long_wait_tail,214,74,140,0,0,140,74,0,0,1,214,not_reviewed
+r-b0ed1d11f4d683/puzzle-022,GPT-6 Luna,1,puzzle-022,long_wait_tail,158,66,91,0,1,91,67,0,0,2,158,not_reviewed
+r-b0ed1d11f4d683/puzzle-023,GPT-6 Luna,1,puzzle-023,long_wait_tail,146,7,139,0,0,139,7,0,0,1,146,not_reviewed
+r-b0ed1d11f4d683/puzzle-024,GPT-6 Luna,1,puzzle-024,long_wait_tail,248,21,226,1,0,226,22,0,0,1,248,not_reviewed
+r-b0ed1d11f4d683/puzzle-025,GPT-6 Luna,1,puzzle-025,wait_only,276,0,276,0,0,276,0,0,0,1,276,not_reviewed
+r-b0ed1d11f4d683/puzzle-026,GPT-6 Luna,1,puzzle-026,long_wait_tail,194,31,162,0,1,162,32,0,0,1,194,not_reviewed
+r-b0ed1d11f4d683/puzzle-027,GPT-6 Luna,1,puzzle-027,long_wait_tail,430,6,423,0,1,423,7,0,0,1,430,not_reviewed
+r-b0ed1d11f4d683/puzzle-028,GPT-6 Luna,1,puzzle-028,long_wait_tail,186,25,161,0,0,161,25,0,0,1,186,not_reviewed
+r-b0ed1d11f4d683/puzzle-029,GPT-6 Luna,1,puzzle-029,non_wait_finish,58,50,0,8,0,0,58,0,0,1,58,not_reviewed
+r-b0ed1d11f4d683/puzzle-030,GPT-6 Luna,1,puzzle-030,long_wait_tail,66,7,59,0,0,59,7,0,0,0,6,not_reviewed
+r-b0ed1d11f4d683/puzzle-031,GPT-6 Luna,1,puzzle-031,long_wait_tail,54,5,49,0,0,49,5,0,0,1,54,not_reviewed
+r-b0ed1d11f4d683/puzzle-032,GPT-6 Luna,1,puzzle-032,short_wait_tail,76,35,33,7,1,33,43,0,0,3,76,not_reviewed
+r-b0ed1d11f4d683/puzzle-033,GPT-6 Luna,1,puzzle-033,long_wait_tail,144,31,103,10,0,103,41,0,0,1,144,not_reviewed
+r-b0ed1d11f4d683/puzzle-034,GPT-6 Luna,1,puzzle-034,long_wait_tail,74,11,63,0,0,63,11,0,0,1,74,not_reviewed
+r-b0ed1d11f4d683/puzzle-035,GPT-6 Luna,1,puzzle-035,long_wait_tail,168,9,159,0,0,159,9,159,159,0,10,not_reviewed
+r-b0ed1d11f4d683/puzzle-036,GPT-6 Luna,1,puzzle-036,short_wait_tail,168,138,7,23,0,7,161,0,0,1,168,not_reviewed
+r-b0ed1d11f4d683/puzzle-037,GPT-6 Luna,1,puzzle-037,short_wait_tail,130,62,45,23,0,45,85,0,0,1,130,not_reviewed
+r-b0ed1d11f4d683/puzzle-038,GPT-6 Luna,1,puzzle-038,long_wait_tail,136,16,120,0,0,120,16,0,0,1,136,not_reviewed
+r-b0ed1d11f4d683/puzzle-039,GPT-6 Luna,1,puzzle-039,long_wait_tail,234,12,222,0,0,222,12,0,0,1,234,not_reviewed
+r-b0ed1d11f4d683/puzzle-040,GPT-6 Luna,1,puzzle-040,long_wait_tail,170,3,167,0,0,167,3,0,0,1,170,not_reviewed
+r-b0ed1d11f4d683/puzzle-041,GPT-6 Luna,1,puzzle-041,wait_only,64,0,64,0,0,64,0,0,0,1,64,unavailable
+r-b0ed1d11f4d683/puzzle-042,GPT-6 Luna,1,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-b0ed1d11f4d683/puzzle-043,GPT-6 Luna,1,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-b0ed1d11f4d683/puzzle-044,GPT-6 Luna,1,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-b0ed1d11f4d683/puzzle-045,GPT-6 Luna,1,puzzle-045,long_wait_tail,160,10,150,0,0,150,10,0,0,1,160,not_reviewed
+r-b0ed1d11f4d683/puzzle-046,GPT-6 Luna,1,puzzle-046,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-b0ed1d11f4d683/puzzle-047,GPT-6 Luna,1,puzzle-047,wait_only,94,0,94,0,0,94,0,15,15,1,94,not_reviewed
+r-b0ed1d11f4d683/puzzle-048,GPT-6 Luna,1,puzzle-048,long_wait_tail,122,6,111,5,0,111,11,0,0,1,122,not_reviewed
+r-b0ed1d11f4d683/puzzle-049,GPT-6 Luna,1,puzzle-049,long_wait_tail,210,22,187,1,0,187,23,0,0,1,210,not_reviewed
+r-b0ed1d11f4d683/puzzle-050,GPT-6 Luna,1,puzzle-050,short_wait_tail,314,145,153,16,0,153,161,0,0,1,314,not_reviewed
+r-b0ed1d11f4d683/puzzle-051,GPT-6 Luna,1,puzzle-051,long_wait_tail,190,35,152,3,0,152,38,0,0,1,190,not_reviewed
+r-b0ed1d11f4d683/puzzle-052,GPT-6 Luna,1,puzzle-052,long_wait_tail,162,11,151,0,0,151,11,151,151,1,162,not_reviewed
+r-b0ed1d11f4d683/puzzle-053,GPT-6 Luna,1,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-b0ed1d11f4d683/puzzle-054,GPT-6 Luna,1,puzzle-054,long_wait_tail,154,2,152,0,0,152,2,0,0,1,154,not_reviewed
+r-b0ed1d11f4d683/puzzle-055,GPT-6 Luna,1,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,unavailable
+r-b0ed1d11f4d683/puzzle-056,GPT-6 Luna,1,puzzle-056,long_wait_tail,94,6,88,0,0,88,6,88,88,1,94,not_reviewed
+r-b0ed1d11f4d683/puzzle-057,GPT-6 Luna,1,puzzle-057,wait_only,204,0,204,0,0,204,0,204,204,1,204,reported_obstacle
+r-b0ed1d11f4d683/puzzle-058,GPT-6 Luna,1,puzzle-058,long_wait_tail,48,21,25,0,2,25,23,25,25,1,48,not_reviewed
+r-b0ed1d11f4d683/puzzle-059,GPT-6 Luna,1,puzzle-059,long_wait_tail,102,36,64,1,1,64,38,64,64,2,102,not_reviewed
+r-b0ed1d11f4d683/puzzle-060,GPT-6 Luna,1,puzzle-060,long_wait_tail,128,8,120,0,0,120,8,120,120,1,128,not_reviewed
+r-b0ed1d11f4d683/puzzle-061,GPT-6 Luna,1,puzzle-061,long_wait_tail,84,8,75,1,0,75,9,0,0,1,84,not_reviewed
+r-b0ed1d11f4d683/puzzle-062,GPT-6 Luna,1,puzzle-062,long_wait_tail,152,14,138,0,0,138,14,0,0,1,152,not_reviewed
+r-b0ed1d11f4d683/puzzle-063,GPT-6 Luna,1,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,not_reviewed
+r-b0ed1d11f4d683/puzzle-064,GPT-6 Luna,1,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-b0ed1d11f4d683/puzzle-065,GPT-6 Luna,1,puzzle-065,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-b0ed1d11f4d683/puzzle-066,GPT-6 Luna,1,puzzle-066,long_wait_tail,206,19,186,0,1,186,20,0,0,1,206,not_reviewed
+r-b0ed1d11f4d683/puzzle-067,GPT-6 Luna,1,puzzle-067,wait_only,114,0,114,0,0,114,0,0,0,1,114,not_reviewed
+r-b0ed1d11f4d683/puzzle-068,GPT-6 Luna,1,puzzle-068,long_wait_tail,92,9,82,0,1,82,10,0,0,1,92,not_reviewed
+r-b0ed1d11f4d683/puzzle-069,GPT-6 Luna,1,puzzle-069,long_wait_tail,202,38,164,0,0,164,38,0,0,1,202,not_reviewed
+r-b0ed1d11f4d683/puzzle-070,GPT-6 Luna,1,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-b0ed1d11f4d683/puzzle-071,GPT-6 Luna,1,puzzle-071,long_wait_tail,270,24,245,0,1,245,25,0,0,1,270,not_reviewed
+r-b0ed1d11f4d683/puzzle-072,GPT-6 Luna,1,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-b0ed1d11f4d683/puzzle-073,GPT-6 Luna,1,puzzle-073,long_wait_tail,138,25,113,0,0,113,25,0,0,1,138,not_reviewed
+r-b0ed1d11f4d683/puzzle-074,GPT-6 Luna,1,puzzle-074,long_wait_tail,132,18,110,4,0,110,22,0,0,1,132,not_reviewed
+r-b0ed1d11f4d683/puzzle-075,GPT-6 Luna,1,puzzle-075,long_wait_tail,182,4,178,0,0,178,4,0,0,1,182,not_reviewed
+r-496be18e2731bb/puzzle-005,GPT-6.2 Sol,1,puzzle-005,long_wait_tail,74,33,41,0,0,41,33,0,0,0,32,not_reviewed
+r-496be18e2731bb/puzzle-006,GPT-6.2 Sol,1,puzzle-006,short_wait_tail,150,135,14,0,1,14,136,0,0,0,117,not_reviewed
+r-496be18e2731bb/puzzle-010,GPT-6.2 Sol,1,puzzle-010,long_wait_tail,250,77,172,1,0,172,78,0,0,1,250,not_reviewed
+r-496be18e2731bb/puzzle-011,GPT-6.2 Sol,1,puzzle-011,long_wait_tail,234,8,226,0,0,226,8,0,0,0,7,not_reviewed
+r-496be18e2731bb/puzzle-016,GPT-6.2 Sol,1,puzzle-016,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-496be18e2731bb/puzzle-024,GPT-6.2 Sol,1,puzzle-024,long_wait_tail,248,73,165,10,0,165,83,0,0,1,248,unavailable
+r-496be18e2731bb/puzzle-026,GPT-6.2 Sol,1,puzzle-026,long_wait_tail,194,7,187,0,0,187,7,0,0,1,194,not_reviewed
+r-496be18e2731bb/puzzle-027,GPT-6.2 Sol,1,puzzle-027,long_wait_tail,430,7,423,0,0,423,7,0,0,1,430,not_reviewed
+r-496be18e2731bb/puzzle-028,GPT-6.2 Sol,1,puzzle-028,long_wait_tail,186,7,179,0,0,179,7,0,0,1,186,not_reviewed
+r-496be18e2731bb/puzzle-030,GPT-6.2 Sol,1,puzzle-030,long_wait_tail,66,4,62,0,0,62,4,0,0,1,66,not_reviewed
+r-496be18e2731bb/puzzle-037,GPT-6.2 Sol,1,puzzle-037,wait_only,130,0,130,0,0,130,0,0,0,1,130,not_reviewed
+r-496be18e2731bb/puzzle-038,GPT-6.2 Sol,1,puzzle-038,wait_only,136,0,136,0,0,136,0,0,0,1,136,not_reviewed
+r-496be18e2731bb/puzzle-039,GPT-6.2 Sol,1,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-496be18e2731bb/puzzle-040,GPT-6.2 Sol,1,puzzle-040,long_wait_tail,170,15,155,0,0,155,15,0,0,0,1,not_reviewed
+r-496be18e2731bb/puzzle-042,GPT-6.2 Sol,1,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-496be18e2731bb/puzzle-043,GPT-6.2 Sol,1,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-496be18e2731bb/puzzle-044,GPT-6.2 Sol,1,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-496be18e2731bb/puzzle-045,GPT-6.2 Sol,1,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-496be18e2731bb/puzzle-047,GPT-6.2 Sol,1,puzzle-047,long_wait_tail,94,15,79,0,0,76,18,1,0,1,94,not_reviewed
+r-496be18e2731bb/puzzle-048,GPT-6.2 Sol,1,puzzle-048,long_wait_tail,122,48,74,0,0,74,48,0,0,2,122,not_reviewed
+r-496be18e2731bb/puzzle-049,GPT-6.2 Sol,1,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,unavailable
+r-496be18e2731bb/puzzle-052,GPT-6.2 Sol,1,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-496be18e2731bb/puzzle-053,GPT-6.2 Sol,1,puzzle-053,long_wait_tail,164,65,99,0,0,99,65,0,0,1,164,not_reviewed
+r-496be18e2731bb/puzzle-054,GPT-6.2 Sol,1,puzzle-054,short_wait_tail,154,78,76,0,0,76,78,0,0,1,154,not_reviewed
+r-496be18e2731bb/puzzle-055,GPT-6.2 Sol,1,puzzle-055,long_wait_tail,376,34,341,0,1,324,52,17,0,0,51,not_reviewed
+r-496be18e2731bb/puzzle-056,GPT-6.2 Sol,1,puzzle-056,long_wait_tail,94,8,86,0,0,86,8,86,86,1,94,not_reviewed
+r-496be18e2731bb/puzzle-057,GPT-6.2 Sol,1,puzzle-057,long_wait_tail,204,76,128,0,0,128,76,128,128,1,204,not_reviewed
+r-496be18e2731bb/puzzle-058,GPT-6.2 Sol,1,puzzle-058,long_wait_tail,48,2,46,0,0,46,2,0,0,1,48,not_reviewed
+r-496be18e2731bb/puzzle-059,GPT-6.2 Sol,1,puzzle-059,long_wait_tail,102,6,96,0,0,96,6,0,0,2,102,not_reviewed
+r-496be18e2731bb/puzzle-060,GPT-6.2 Sol,1,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-496be18e2731bb/puzzle-061,GPT-6.2 Sol,1,puzzle-061,wait_only,84,0,84,0,0,84,0,0,0,1,84,unavailable
+r-496be18e2731bb/puzzle-062,GPT-6.2 Sol,1,puzzle-062,long_wait_tail,152,4,147,1,0,147,5,0,0,2,152,not_reviewed
+r-496be18e2731bb/puzzle-063,GPT-6.2 Sol,1,puzzle-063,long_wait_tail,228,67,160,0,1,159,69,0,0,1,228,not_reviewed
+r-496be18e2731bb/puzzle-064,GPT-6.2 Sol,1,puzzle-064,short_wait_tail,160,143,16,0,1,15,145,16,15,1,160,not_reviewed
+r-496be18e2731bb/puzzle-066,GPT-6.2 Sol,1,puzzle-066,wait_only,206,0,206,0,0,206,0,0,0,1,206,not_reviewed
+r-496be18e2731bb/puzzle-067,GPT-6.2 Sol,1,puzzle-067,short_wait_tail,114,89,25,0,0,25,89,0,0,0,57,not_reviewed
+r-496be18e2731bb/puzzle-068,GPT-6.2 Sol,1,puzzle-068,long_wait_tail,92,4,88,0,0,88,4,0,0,1,92,not_reviewed
+r-496be18e2731bb/puzzle-069,GPT-6.2 Sol,1,puzzle-069,long_wait_tail,202,2,200,0,0,200,2,200,200,1,202,not_reviewed
+r-496be18e2731bb/puzzle-070,GPT-6.2 Sol,1,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-496be18e2731bb/puzzle-071,GPT-6.2 Sol,1,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-496be18e2731bb/puzzle-072,GPT-6.2 Sol,1,puzzle-072,long_wait_tail,132,28,104,0,0,104,28,0,0,13,132,not_reviewed
+r-496be18e2731bb/puzzle-073,GPT-6.2 Sol,1,puzzle-073,long_wait_tail,138,6,132,0,0,132,6,132,132,1,138,not_reviewed
+r-496be18e2731bb/puzzle-075,GPT-6.2 Sol,1,puzzle-075,long_wait_tail,182,45,137,0,0,137,45,0,0,0,43,not_reviewed
+r-04391fe9cf26b9/puzzle-010,GPT-6.1 Terra,1,puzzle-010,long_wait_tail,250,50,194,6,0,194,56,0,0,2,250,not_reviewed
+r-04391fe9cf26b9/puzzle-011,GPT-6.1 Terra,1,puzzle-011,long_wait_tail,234,6,228,0,0,228,6,0,0,0,5,not_reviewed
+r-04391fe9cf26b9/puzzle-015,GPT-6.1 Terra,1,puzzle-015,wait_only,72,0,72,0,0,72,0,72,72,1,72,not_reviewed
+r-04391fe9cf26b9/puzzle-016,GPT-6.1 Terra,1,puzzle-016,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-04391fe9cf26b9/puzzle-017,GPT-6.1 Terra,1,puzzle-017,wait_only,40,0,40,0,0,40,0,0,0,1,40,not_reviewed
+r-04391fe9cf26b9/puzzle-018,GPT-6.1 Terra,1,puzzle-018,long_wait_tail,242,14,228,0,0,228,14,0,0,1,242,not_reviewed
+r-04391fe9cf26b9/puzzle-019,GPT-6.1 Terra,1,puzzle-019,wait_only,154,0,154,0,0,154,0,0,0,1,154,not_reviewed
+r-04391fe9cf26b9/puzzle-020,GPT-6.1 Terra,1,puzzle-020,wait_only,208,0,208,0,0,208,0,0,0,1,208,not_reviewed
+r-04391fe9cf26b9/puzzle-022,GPT-6.1 Terra,1,puzzle-022,wait_only,158,0,158,0,0,158,0,0,0,1,158,not_reviewed
+r-04391fe9cf26b9/puzzle-023,GPT-6.1 Terra,1,puzzle-023,wait_only,146,0,146,0,0,146,0,0,0,1,146,not_reviewed
+r-04391fe9cf26b9/puzzle-024,GPT-6.1 Terra,1,puzzle-024,short_wait_tail,248,178,61,6,3,61,187,0,0,0,184,not_reviewed
+r-04391fe9cf26b9/puzzle-025,GPT-6.1 Terra,1,puzzle-025,wait_only,276,0,276,0,0,276,0,0,0,1,276,unavailable
+r-04391fe9cf26b9/puzzle-026,GPT-6.1 Terra,1,puzzle-026,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-04391fe9cf26b9/puzzle-027,GPT-6.1 Terra,1,puzzle-027,wait_only,430,0,430,0,0,430,0,0,0,1,430,not_reviewed
+r-04391fe9cf26b9/puzzle-028,GPT-6.1 Terra,1,puzzle-028,wait_only,186,0,186,0,0,186,0,0,0,1,186,not_reviewed
+r-04391fe9cf26b9/puzzle-029,GPT-6.1 Terra,1,puzzle-029,short_wait_tail,58,31,27,0,0,27,31,0,0,1,58,not_reviewed
+r-04391fe9cf26b9/puzzle-030,GPT-6.1 Terra,1,puzzle-030,wait_only,66,0,66,0,0,66,0,0,0,1,66,not_reviewed
+r-04391fe9cf26b9/puzzle-031,GPT-6.1 Terra,1,puzzle-031,wait_only,54,0,54,0,0,54,0,0,0,1,54,not_reviewed
+r-04391fe9cf26b9/puzzle-032,GPT-6.1 Terra,1,puzzle-032,wait_only,76,0,76,0,0,76,0,0,0,1,76,not_reviewed
+r-04391fe9cf26b9/puzzle-034,GPT-6.1 Terra,1,puzzle-034,wait_only,74,0,74,0,0,74,0,0,0,2,74,not_reviewed
+r-04391fe9cf26b9/puzzle-035,GPT-6.1 Terra,1,puzzle-035,wait_only,168,0,168,0,0,168,0,168,168,0,10,not_reviewed
+r-04391fe9cf26b9/puzzle-036,GPT-6.1 Terra,1,puzzle-036,wait_only,168,0,168,0,0,168,0,0,0,1,168,not_reviewed
+r-04391fe9cf26b9/puzzle-037,GPT-6.1 Terra,1,puzzle-037,wait_only,130,0,130,0,0,130,0,0,0,1,130,not_reviewed
+r-04391fe9cf26b9/puzzle-038,GPT-6.1 Terra,1,puzzle-038,wait_only,136,0,136,0,0,136,0,0,0,1,136,not_reviewed
+r-04391fe9cf26b9/puzzle-039,GPT-6.1 Terra,1,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-04391fe9cf26b9/puzzle-040,GPT-6.1 Terra,1,puzzle-040,wait_only,170,0,170,0,0,170,0,0,0,1,170,not_reviewed
+r-04391fe9cf26b9/puzzle-041,GPT-6.1 Terra,1,puzzle-041,wait_only,64,0,64,0,0,64,0,0,0,1,64,not_reviewed
+r-04391fe9cf26b9/puzzle-042,GPT-6.1 Terra,1,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-04391fe9cf26b9/puzzle-043,GPT-6.1 Terra,1,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-04391fe9cf26b9/puzzle-044,GPT-6.1 Terra,1,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-04391fe9cf26b9/puzzle-045,GPT-6.1 Terra,1,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-04391fe9cf26b9/puzzle-046,GPT-6.1 Terra,1,puzzle-046,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-04391fe9cf26b9/puzzle-047,GPT-6.1 Terra,1,puzzle-047,wait_only,94,0,94,0,0,94,0,15,15,1,94,not_reviewed
+r-04391fe9cf26b9/puzzle-048,GPT-6.1 Terra,1,puzzle-048,wait_only,122,0,122,0,0,122,0,0,0,1,122,unavailable
+r-04391fe9cf26b9/puzzle-049,GPT-6.1 Terra,1,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,not_reviewed
+r-04391fe9cf26b9/puzzle-050,GPT-6.1 Terra,1,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-04391fe9cf26b9/puzzle-051,GPT-6.1 Terra,1,puzzle-051,wait_only,190,0,190,0,0,190,0,0,0,1,190,not_reviewed
+r-04391fe9cf26b9/puzzle-052,GPT-6.1 Terra,1,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-04391fe9cf26b9/puzzle-053,GPT-6.1 Terra,1,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-04391fe9cf26b9/puzzle-054,GPT-6.1 Terra,1,puzzle-054,wait_only,154,0,154,0,0,154,0,0,0,1,154,not_reviewed
+r-04391fe9cf26b9/puzzle-055,GPT-6.1 Terra,1,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,not_reviewed
+r-04391fe9cf26b9/puzzle-056,GPT-6.1 Terra,1,puzzle-056,wait_only,94,0,94,0,0,94,0,0,0,1,94,not_reviewed
+r-04391fe9cf26b9/puzzle-057,GPT-6.1 Terra,1,puzzle-057,wait_only,204,0,204,0,0,204,0,204,204,1,204,not_reviewed
+r-04391fe9cf26b9/puzzle-058,GPT-6.1 Terra,1,puzzle-058,wait_only,48,0,48,0,0,48,0,0,0,1,48,not_reviewed
+r-04391fe9cf26b9/puzzle-059,GPT-6.1 Terra,1,puzzle-059,long_wait_tail,102,6,96,0,0,96,6,0,0,2,102,not_reviewed
+r-04391fe9cf26b9/puzzle-060,GPT-6.1 Terra,1,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-04391fe9cf26b9/puzzle-061,GPT-6.1 Terra,1,puzzle-061,long_wait_tail,84,26,48,10,0,48,36,0,0,1,84,not_reviewed
+r-04391fe9cf26b9/puzzle-062,GPT-6.1 Terra,1,puzzle-062,wait_only,152,0,152,0,0,152,0,0,0,2,152,not_reviewed
+r-04391fe9cf26b9/puzzle-063,GPT-6.1 Terra,1,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,not_reviewed
+r-04391fe9cf26b9/puzzle-064,GPT-6.1 Terra,1,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-04391fe9cf26b9/puzzle-065,GPT-6.1 Terra,1,puzzle-065,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-04391fe9cf26b9/puzzle-066,GPT-6.1 Terra,1,puzzle-066,wait_only,206,0,206,0,0,206,0,0,0,1,206,not_reviewed
+r-04391fe9cf26b9/puzzle-067,GPT-6.1 Terra,1,puzzle-067,wait_only,114,0,114,0,0,114,0,0,0,1,114,not_reviewed
+r-04391fe9cf26b9/puzzle-068,GPT-6.1 Terra,1,puzzle-068,wait_only,92,0,92,0,0,92,0,0,0,1,92,not_reviewed
+r-04391fe9cf26b9/puzzle-069,GPT-6.1 Terra,1,puzzle-069,long_wait_tail,202,9,193,0,0,193,9,0,0,1,202,not_reviewed
+r-04391fe9cf26b9/puzzle-070,GPT-6.1 Terra,1,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-04391fe9cf26b9/puzzle-071,GPT-6.1 Terra,1,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-04391fe9cf26b9/puzzle-072,GPT-6.1 Terra,1,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-04391fe9cf26b9/puzzle-073,GPT-6.1 Terra,1,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-04391fe9cf26b9/puzzle-074,GPT-6.1 Terra,1,puzzle-074,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-04391fe9cf26b9/puzzle-075,GPT-6.1 Terra,1,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,unavailable
+r-252050b3d99ea0/puzzle-010,Claude Haiku 5.5,1,puzzle-010,long_wait_tail,250,14,235,0,1,235,15,0,0,0,14,not_reviewed
+r-252050b3d99ea0/puzzle-011,Claude Haiku 5.5,1,puzzle-011,long_wait_tail,234,8,225,0,1,225,9,0,0,1,234,not_reviewed
+r-252050b3d99ea0/puzzle-014,Claude Haiku 5.5,1,puzzle-014,wait_only,298,0,298,0,0,298,0,0,0,1,298,not_reviewed
+r-252050b3d99ea0/puzzle-016,Claude Haiku 5.5,1,puzzle-016,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-252050b3d99ea0/puzzle-020,Claude Haiku 5.5,1,puzzle-020,wait_only,208,0,208,0,0,208,0,0,0,1,208,reported_obstacle
+r-252050b3d99ea0/puzzle-021,Claude Haiku 5.5,1,puzzle-021,long_wait_tail,214,41,173,0,0,171,43,0,0,1,214,reported_obstacle
+r-252050b3d99ea0/puzzle-022,Claude Haiku 5.5,1,puzzle-022,wait_only,158,0,158,0,0,158,0,0,0,1,158,not_reviewed
+r-252050b3d99ea0/puzzle-023,Claude Haiku 5.5,1,puzzle-023,long_wait_tail,146,22,124,0,0,124,22,0,0,1,146,not_reviewed
+r-252050b3d99ea0/puzzle-024,Claude Haiku 5.5,1,puzzle-024,long_wait_tail,248,20,228,0,0,228,20,0,0,0,19,not_reviewed
+r-252050b3d99ea0/puzzle-025,Claude Haiku 5.5,1,puzzle-025,wait_only,276,0,276,0,0,276,0,0,0,1,276,not_reviewed
+r-252050b3d99ea0/puzzle-026,Claude Haiku 5.5,1,puzzle-026,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-252050b3d99ea0/puzzle-027,Claude Haiku 5.5,1,puzzle-027,wait_only,430,0,430,0,0,430,0,0,0,1,430,not_reviewed
+r-252050b3d99ea0/puzzle-028,Claude Haiku 5.5,1,puzzle-028,wait_only,186,0,186,0,0,186,0,0,0,1,186,not_reviewed
+r-252050b3d99ea0/puzzle-029,Claude Haiku 5.5,1,puzzle-029,long_wait_tail,58,12,46,0,0,45,13,0,0,1,58,not_reviewed
+r-252050b3d99ea0/puzzle-030,Claude Haiku 5.5,1,puzzle-030,long_wait_tail,66,17,48,0,1,48,18,0,0,0,17,not_reviewed
+r-252050b3d99ea0/puzzle-032,Claude Haiku 5.5,1,puzzle-032,long_wait_tail,76,14,62,0,0,62,14,0,0,3,76,not_reviewed
+r-252050b3d99ea0/puzzle-034,Claude Haiku 5.5,1,puzzle-034,wait_only,74,0,74,0,0,74,0,0,0,2,74,not_reviewed
+r-252050b3d99ea0/puzzle-035,Claude Haiku 5.5,1,puzzle-035,wait_only,168,0,168,0,0,168,0,168,168,0,10,not_reviewed
+r-252050b3d99ea0/puzzle-036,Claude Haiku 5.5,1,puzzle-036,wait_only,168,0,168,0,0,168,0,0,0,1,168,not_reviewed
+r-252050b3d99ea0/puzzle-037,Claude Haiku 5.5,1,puzzle-037,wait_only,130,0,130,0,0,130,0,0,0,1,130,not_reviewed
+r-252050b3d99ea0/puzzle-038,Claude Haiku 5.5,1,puzzle-038,wait_only,136,0,136,0,0,136,0,0,0,1,136,not_reviewed
+r-252050b3d99ea0/puzzle-039,Claude Haiku 5.5,1,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,reported_obstacle
+r-252050b3d99ea0/puzzle-040,Claude Haiku 5.5,1,puzzle-040,wait_only,170,0,170,0,0,170,0,0,0,1,170,not_reviewed
+r-252050b3d99ea0/puzzle-041,Claude Haiku 5.5,1,puzzle-041,wait_only,64,0,64,0,0,64,0,0,0,1,64,not_reviewed
+r-252050b3d99ea0/puzzle-042,Claude Haiku 5.5,1,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-252050b3d99ea0/puzzle-043,Claude Haiku 5.5,1,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-252050b3d99ea0/puzzle-044,Claude Haiku 5.5,1,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-252050b3d99ea0/puzzle-045,Claude Haiku 5.5,1,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-252050b3d99ea0/puzzle-046,Claude Haiku 5.5,1,puzzle-046,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-252050b3d99ea0/puzzle-047,Claude Haiku 5.5,1,puzzle-047,wait_only,94,0,94,0,0,94,0,15,15,1,94,not_reviewed
+r-252050b3d99ea0/puzzle-048,Claude Haiku 5.5,1,puzzle-048,wait_only,122,0,122,0,0,122,0,0,0,1,122,not_reviewed
+r-252050b3d99ea0/puzzle-049,Claude Haiku 5.5,1,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,not_reviewed
+r-252050b3d99ea0/puzzle-050,Claude Haiku 5.5,1,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-252050b3d99ea0/puzzle-051,Claude Haiku 5.5,1,puzzle-051,wait_only,190,0,190,0,0,190,0,0,0,1,190,not_reviewed
+r-252050b3d99ea0/puzzle-052,Claude Haiku 5.5,1,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-252050b3d99ea0/puzzle-053,Claude Haiku 5.5,1,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-252050b3d99ea0/puzzle-054,Claude Haiku 5.5,1,puzzle-054,wait_only,154,0,154,0,0,154,0,0,0,1,154,not_reviewed
+r-252050b3d99ea0/puzzle-055,Claude Haiku 5.5,1,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,not_reviewed
+r-252050b3d99ea0/puzzle-056,Claude Haiku 5.5,1,puzzle-056,long_wait_tail,94,16,78,0,0,78,16,0,0,1,94,not_reviewed
+r-252050b3d99ea0/puzzle-057,Claude Haiku 5.5,1,puzzle-057,long_wait_tail,204,60,144,0,0,144,60,0,0,1,204,not_reviewed
+r-252050b3d99ea0/puzzle-058,Claude Haiku 5.5,1,puzzle-058,long_wait_tail,48,2,46,0,0,46,2,0,0,1,48,not_reviewed
+r-252050b3d99ea0/puzzle-059,Claude Haiku 5.5,1,puzzle-059,wait_only,102,0,102,0,0,102,0,0,0,2,102,not_reviewed
+r-252050b3d99ea0/puzzle-060,Claude Haiku 5.5,1,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-252050b3d99ea0/puzzle-061,Claude Haiku 5.5,1,puzzle-061,wait_only,84,0,84,0,0,84,0,0,0,1,84,not_reviewed
+r-252050b3d99ea0/puzzle-062,Claude Haiku 5.5,1,puzzle-062,long_wait_tail,152,23,129,0,0,129,23,0,0,2,152,not_reviewed
+r-252050b3d99ea0/puzzle-063,Claude Haiku 5.5,1,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,not_reviewed
+r-252050b3d99ea0/puzzle-064,Claude Haiku 5.5,1,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-252050b3d99ea0/puzzle-066,Claude Haiku 5.5,1,puzzle-066,long_wait_tail,206,20,186,0,0,186,20,0,0,0,18,not_reviewed
+r-252050b3d99ea0/puzzle-067,Claude Haiku 5.5,1,puzzle-067,wait_only,114,0,114,0,0,114,0,0,0,1,114,not_reviewed
+r-252050b3d99ea0/puzzle-068,Claude Haiku 5.5,1,puzzle-068,wait_only,92,0,92,0,0,92,0,0,0,1,92,not_reviewed
+r-252050b3d99ea0/puzzle-069,Claude Haiku 5.5,1,puzzle-069,long_wait_tail,202,9,193,0,0,193,9,0,0,1,202,not_reviewed
+r-252050b3d99ea0/puzzle-070,Claude Haiku 5.5,1,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-252050b3d99ea0/puzzle-071,Claude Haiku 5.5,1,puzzle-071,long_wait_tail,270,22,248,0,0,216,54,0,0,1,270,not_reviewed
+r-252050b3d99ea0/puzzle-072,Claude Haiku 5.5,1,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-252050b3d99ea0/puzzle-073,Claude Haiku 5.5,1,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-252050b3d99ea0/puzzle-074,Claude Haiku 5.5,1,puzzle-074,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-252050b3d99ea0/puzzle-075,Claude Haiku 5.5,1,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-8934c5cc3dc2ae/puzzle-010,Claude Haiku 5.5,2,puzzle-010,long_wait_tail,250,23,225,0,2,225,25,0,0,1,250,not_reviewed
+r-8934c5cc3dc2ae/puzzle-011,Claude Haiku 5.5,2,puzzle-011,long_wait_tail,234,6,228,0,0,228,6,0,0,0,5,not_reviewed
+r-8934c5cc3dc2ae/puzzle-014,Claude Haiku 5.5,2,puzzle-014,wait_only,298,0,298,0,0,298,0,0,0,1,298,not_reviewed
+r-8934c5cc3dc2ae/puzzle-016,Claude Haiku 5.5,2,puzzle-016,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-8934c5cc3dc2ae/puzzle-018,Claude Haiku 5.5,2,puzzle-018,long_wait_tail,242,16,226,0,0,226,16,0,0,1,242,not_reviewed
+r-8934c5cc3dc2ae/puzzle-019,Claude Haiku 5.5,2,puzzle-019,wait_only,154,0,154,0,0,154,0,0,0,1,154,not_reviewed
+r-8934c5cc3dc2ae/puzzle-020,Claude Haiku 5.5,2,puzzle-020,wait_only,208,0,208,0,0,208,0,0,0,1,208,not_reviewed
+r-8934c5cc3dc2ae/puzzle-021,Claude Haiku 5.5,2,puzzle-021,wait_only,214,0,214,0,0,214,0,0,0,1,214,not_reviewed
+r-8934c5cc3dc2ae/puzzle-022,Claude Haiku 5.5,2,puzzle-022,wait_only,158,0,158,0,0,158,0,0,0,1,158,not_reviewed
+r-8934c5cc3dc2ae/puzzle-023,Claude Haiku 5.5,2,puzzle-023,wait_only,146,0,146,0,0,146,0,0,0,1,146,not_reviewed
+r-8934c5cc3dc2ae/puzzle-024,Claude Haiku 5.5,2,puzzle-024,long_wait_tail,248,8,240,0,0,240,8,0,0,0,7,not_reviewed
+r-8934c5cc3dc2ae/puzzle-025,Claude Haiku 5.5,2,puzzle-025,wait_only,276,0,276,0,0,276,0,0,0,1,276,not_reviewed
+r-8934c5cc3dc2ae/puzzle-026,Claude Haiku 5.5,2,puzzle-026,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-8934c5cc3dc2ae/puzzle-027,Claude Haiku 5.5,2,puzzle-027,long_wait_tail,430,18,412,0,0,412,18,0,0,0,17,not_reviewed
+r-8934c5cc3dc2ae/puzzle-028,Claude Haiku 5.5,2,puzzle-028,wait_only,186,0,186,0,0,186,0,0,0,1,186,not_reviewed
+r-8934c5cc3dc2ae/puzzle-029,Claude Haiku 5.5,2,puzzle-029,long_wait_tail,58,10,48,0,0,47,11,0,0,1,58,not_reviewed
+r-8934c5cc3dc2ae/puzzle-030,Claude Haiku 5.5,2,puzzle-030,long_wait_tail,66,10,56,0,0,56,10,0,0,0,6,not_reviewed
+r-8934c5cc3dc2ae/puzzle-032,Claude Haiku 5.5,2,puzzle-032,long_wait_tail,76,17,59,0,0,59,17,0,0,3,76,not_reviewed
+r-8934c5cc3dc2ae/puzzle-033,Claude Haiku 5.5,2,puzzle-033,long_wait_tail,144,47,97,0,0,97,47,0,0,1,144,not_reviewed
+r-8934c5cc3dc2ae/puzzle-034,Claude Haiku 5.5,2,puzzle-034,wait_only,74,0,74,0,0,74,0,0,0,2,74,not_reviewed
+r-8934c5cc3dc2ae/puzzle-035,Claude Haiku 5.5,2,puzzle-035,wait_only,168,0,168,0,0,168,0,168,168,0,10,not_reviewed
+r-8934c5cc3dc2ae/puzzle-036,Claude Haiku 5.5,2,puzzle-036,wait_only,168,0,168,0,0,168,0,0,0,1,168,not_reviewed
+r-8934c5cc3dc2ae/puzzle-037,Claude Haiku 5.5,2,puzzle-037,long_wait_tail,130,24,106,0,0,106,24,0,0,0,13,not_reviewed
+r-8934c5cc3dc2ae/puzzle-038,Claude Haiku 5.5,2,puzzle-038,wait_only,136,0,136,0,0,136,0,0,0,1,136,not_reviewed
+r-8934c5cc3dc2ae/puzzle-039,Claude Haiku 5.5,2,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-8934c5cc3dc2ae/puzzle-040,Claude Haiku 5.5,2,puzzle-040,wait_only,170,0,170,0,0,170,0,0,0,1,170,not_reviewed
+r-8934c5cc3dc2ae/puzzle-041,Claude Haiku 5.5,2,puzzle-041,wait_only,64,0,64,0,0,64,0,0,0,1,64,not_reviewed
+r-8934c5cc3dc2ae/puzzle-042,Claude Haiku 5.5,2,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-8934c5cc3dc2ae/puzzle-043,Claude Haiku 5.5,2,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-8934c5cc3dc2ae/puzzle-044,Claude Haiku 5.5,2,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-8934c5cc3dc2ae/puzzle-045,Claude Haiku 5.5,2,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-8934c5cc3dc2ae/puzzle-046,Claude Haiku 5.5,2,puzzle-046,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-8934c5cc3dc2ae/puzzle-047,Claude Haiku 5.5,2,puzzle-047,wait_only,94,0,94,0,0,94,0,15,15,1,94,not_reviewed
+r-8934c5cc3dc2ae/puzzle-048,Claude Haiku 5.5,2,puzzle-048,wait_only,122,0,122,0,0,122,0,0,0,1,122,not_reviewed
+r-8934c5cc3dc2ae/puzzle-049,Claude Haiku 5.5,2,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,not_reviewed
+r-8934c5cc3dc2ae/puzzle-050,Claude Haiku 5.5,2,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-8934c5cc3dc2ae/puzzle-051,Claude Haiku 5.5,2,puzzle-051,wait_only,190,0,190,0,0,190,0,0,0,1,190,not_reviewed
+r-8934c5cc3dc2ae/puzzle-052,Claude Haiku 5.5,2,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-8934c5cc3dc2ae/puzzle-053,Claude Haiku 5.5,2,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-8934c5cc3dc2ae/puzzle-054,Claude Haiku 5.5,2,puzzle-054,wait_only,154,0,154,0,0,154,0,0,0,1,154,not_reviewed
+r-8934c5cc3dc2ae/puzzle-055,Claude Haiku 5.5,2,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,not_reviewed
+r-8934c5cc3dc2ae/puzzle-056,Claude Haiku 5.5,2,puzzle-056,wait_only,94,0,94,0,0,94,0,0,0,1,94,not_reviewed
+r-8934c5cc3dc2ae/puzzle-057,Claude Haiku 5.5,2,puzzle-057,wait_only,204,0,204,0,0,204,0,204,204,1,204,not_reviewed
+r-8934c5cc3dc2ae/puzzle-058,Claude Haiku 5.5,2,puzzle-058,wait_only,48,0,48,0,0,48,0,0,0,1,48,not_reviewed
+r-8934c5cc3dc2ae/puzzle-059,Claude Haiku 5.5,2,puzzle-059,wait_only,102,0,102,0,0,102,0,0,0,2,102,not_reviewed
+r-8934c5cc3dc2ae/puzzle-060,Claude Haiku 5.5,2,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-8934c5cc3dc2ae/puzzle-061,Claude Haiku 5.5,2,puzzle-061,wait_only,84,0,84,0,0,84,0,0,0,1,84,not_reviewed
+r-8934c5cc3dc2ae/puzzle-062,Claude Haiku 5.5,2,puzzle-062,wait_only,152,0,152,0,0,152,0,0,0,2,152,not_reviewed
+r-8934c5cc3dc2ae/puzzle-063,Claude Haiku 5.5,2,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,unresolved_plan
+r-8934c5cc3dc2ae/puzzle-064,Claude Haiku 5.5,2,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-8934c5cc3dc2ae/puzzle-066,Claude Haiku 5.5,2,puzzle-066,long_wait_tail,206,23,183,0,0,183,23,0,0,0,18,not_reviewed
+r-8934c5cc3dc2ae/puzzle-067,Claude Haiku 5.5,2,puzzle-067,long_wait_tail,114,13,100,0,1,100,14,0,0,1,114,not_reviewed
+r-8934c5cc3dc2ae/puzzle-068,Claude Haiku 5.5,2,puzzle-068,wait_only,92,0,92,0,0,92,0,0,0,1,92,not_reviewed
+r-8934c5cc3dc2ae/puzzle-069,Claude Haiku 5.5,2,puzzle-069,long_wait_tail,202,15,187,0,0,187,15,0,0,1,202,not_reviewed
+r-8934c5cc3dc2ae/puzzle-070,Claude Haiku 5.5,2,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-8934c5cc3dc2ae/puzzle-071,Claude Haiku 5.5,2,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,reported_obstacle
+r-8934c5cc3dc2ae/puzzle-072,Claude Haiku 5.5,2,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-8934c5cc3dc2ae/puzzle-073,Claude Haiku 5.5,2,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,reported_obstacle
+r-8934c5cc3dc2ae/puzzle-074,Claude Haiku 5.5,2,puzzle-074,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-8934c5cc3dc2ae/puzzle-075,Claude Haiku 5.5,2,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-951ac0dcfc6109/puzzle-007,Claude Haiku 5.5,3,puzzle-007,long_wait_tail,54,4,49,0,1,49,5,0,0,1,54,not_reviewed
+r-951ac0dcfc6109/puzzle-010,Claude Haiku 5.5,3,puzzle-010,long_wait_tail,250,15,234,0,1,234,16,0,0,0,15,not_reviewed
+r-951ac0dcfc6109/puzzle-011,Claude Haiku 5.5,3,puzzle-011,long_wait_tail,234,7,227,0,0,227,7,0,0,0,5,not_reviewed
+r-951ac0dcfc6109/puzzle-014,Claude Haiku 5.5,3,puzzle-014,wait_only,298,0,298,0,0,298,0,0,0,1,298,not_reviewed
+r-951ac0dcfc6109/puzzle-016,Claude Haiku 5.5,3,puzzle-016,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-951ac0dcfc6109/puzzle-021,Claude Haiku 5.5,3,puzzle-021,long_wait_tail,214,27,187,0,0,178,36,0,0,1,214,not_reviewed
+r-951ac0dcfc6109/puzzle-022,Claude Haiku 5.5,3,puzzle-022,wait_only,158,0,158,0,0,158,0,0,0,1,158,not_reviewed
+r-951ac0dcfc6109/puzzle-023,Claude Haiku 5.5,3,puzzle-023,long_wait_tail,146,23,123,0,0,123,23,0,0,1,146,not_reviewed
+r-951ac0dcfc6109/puzzle-024,Claude Haiku 5.5,3,puzzle-024,wait_only,248,0,248,0,0,248,0,0,0,1,248,not_reviewed
+r-951ac0dcfc6109/puzzle-025,Claude Haiku 5.5,3,puzzle-025,wait_only,276,0,276,0,0,276,0,0,0,1,276,not_reviewed
+r-951ac0dcfc6109/puzzle-026,Claude Haiku 5.5,3,puzzle-026,long_wait_tail,194,7,187,0,0,179,15,0,0,1,194,not_reviewed
+r-951ac0dcfc6109/puzzle-027,Claude Haiku 5.5,3,puzzle-027,long_wait_tail,430,4,426,0,0,426,4,0,0,1,430,not_reviewed
+r-951ac0dcfc6109/puzzle-028,Claude Haiku 5.5,3,puzzle-028,long_wait_tail,186,16,170,0,0,138,48,0,0,1,186,reported_obstacle
+r-951ac0dcfc6109/puzzle-029,Claude Haiku 5.5,3,puzzle-029,long_wait_tail,58,10,48,0,0,47,11,0,0,1,58,unresolved_plan
+r-951ac0dcfc6109/puzzle-030,Claude Haiku 5.5,3,puzzle-030,long_wait_tail,66,10,56,0,0,56,10,0,0,0,7,not_reviewed
+r-951ac0dcfc6109/puzzle-031,Claude Haiku 5.5,3,puzzle-031,short_wait_tail,54,32,22,0,0,22,32,0,0,1,54,not_reviewed
+r-951ac0dcfc6109/puzzle-032,Claude Haiku 5.5,3,puzzle-032,long_wait_tail,76,24,51,0,1,51,25,0,0,3,76,not_reviewed
+r-951ac0dcfc6109/puzzle-033,Claude Haiku 5.5,3,puzzle-033,long_wait_tail,144,18,126,0,0,126,18,0,0,1,144,not_reviewed
+r-951ac0dcfc6109/puzzle-034,Claude Haiku 5.5,3,puzzle-034,wait_only,74,0,74,0,0,74,0,0,0,2,74,not_reviewed
+r-951ac0dcfc6109/puzzle-035,Claude Haiku 5.5,3,puzzle-035,wait_only,168,0,168,0,0,168,0,168,168,0,10,not_reviewed
+r-951ac0dcfc6109/puzzle-036,Claude Haiku 5.5,3,puzzle-036,wait_only,168,0,168,0,0,168,0,0,0,1,168,not_reviewed
+r-951ac0dcfc6109/puzzle-037,Claude Haiku 5.5,3,puzzle-037,wait_only,130,0,130,0,0,130,0,0,0,1,130,not_reviewed
+r-951ac0dcfc6109/puzzle-038,Claude Haiku 5.5,3,puzzle-038,wait_only,136,0,136,0,0,136,0,0,0,1,136,not_reviewed
+r-951ac0dcfc6109/puzzle-039,Claude Haiku 5.5,3,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-951ac0dcfc6109/puzzle-040,Claude Haiku 5.5,3,puzzle-040,wait_only,170,0,170,0,0,170,0,0,0,1,170,not_reviewed
+r-951ac0dcfc6109/puzzle-041,Claude Haiku 5.5,3,puzzle-041,wait_only,64,0,64,0,0,64,0,0,0,1,64,not_reviewed
+r-951ac0dcfc6109/puzzle-042,Claude Haiku 5.5,3,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-951ac0dcfc6109/puzzle-043,Claude Haiku 5.5,3,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-951ac0dcfc6109/puzzle-044,Claude Haiku 5.5,3,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-951ac0dcfc6109/puzzle-045,Claude Haiku 5.5,3,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-951ac0dcfc6109/puzzle-046,Claude Haiku 5.5,3,puzzle-046,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-951ac0dcfc6109/puzzle-047,Claude Haiku 5.5,3,puzzle-047,wait_only,94,0,94,0,0,94,0,15,15,1,94,not_reviewed
+r-951ac0dcfc6109/puzzle-048,Claude Haiku 5.5,3,puzzle-048,wait_only,122,0,122,0,0,122,0,0,0,1,122,not_reviewed
+r-951ac0dcfc6109/puzzle-049,Claude Haiku 5.5,3,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,not_reviewed
+r-951ac0dcfc6109/puzzle-050,Claude Haiku 5.5,3,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-951ac0dcfc6109/puzzle-051,Claude Haiku 5.5,3,puzzle-051,wait_only,190,0,190,0,0,190,0,0,0,1,190,not_reviewed
+r-951ac0dcfc6109/puzzle-052,Claude Haiku 5.5,3,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-951ac0dcfc6109/puzzle-053,Claude Haiku 5.5,3,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-951ac0dcfc6109/puzzle-054,Claude Haiku 5.5,3,puzzle-054,wait_only,154,0,154,0,0,154,0,0,0,1,154,not_reviewed
+r-951ac0dcfc6109/puzzle-055,Claude Haiku 5.5,3,puzzle-055,long_wait_tail,376,6,370,0,0,274,102,370,274,1,376,not_reviewed
+r-951ac0dcfc6109/puzzle-056,Claude Haiku 5.5,3,puzzle-056,long_wait_tail,94,8,86,0,0,86,8,86,86,1,94,not_reviewed
+r-951ac0dcfc6109/puzzle-057,Claude Haiku 5.5,3,puzzle-057,wait_only,204,0,204,0,0,204,0,204,204,1,204,not_reviewed
+r-951ac0dcfc6109/puzzle-058,Claude Haiku 5.5,3,puzzle-058,long_wait_tail,48,2,46,0,0,46,2,0,0,1,48,not_reviewed
+r-951ac0dcfc6109/puzzle-059,Claude Haiku 5.5,3,puzzle-059,wait_only,102,0,102,0,0,102,0,0,0,2,102,not_reviewed
+r-951ac0dcfc6109/puzzle-060,Claude Haiku 5.5,3,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-951ac0dcfc6109/puzzle-061,Claude Haiku 5.5,3,puzzle-061,long_wait_tail,84,6,78,0,0,78,6,0,0,1,84,not_reviewed
+r-951ac0dcfc6109/puzzle-062,Claude Haiku 5.5,3,puzzle-062,wait_only,152,0,152,0,0,152,0,0,0,2,152,not_reviewed
+r-951ac0dcfc6109/puzzle-063,Claude Haiku 5.5,3,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,not_reviewed
+r-951ac0dcfc6109/puzzle-064,Claude Haiku 5.5,3,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-951ac0dcfc6109/puzzle-065,Claude Haiku 5.5,3,puzzle-065,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-951ac0dcfc6109/puzzle-066,Claude Haiku 5.5,3,puzzle-066,long_wait_tail,206,24,182,0,0,182,24,0,0,0,18,not_reviewed
+r-951ac0dcfc6109/puzzle-067,Claude Haiku 5.5,3,puzzle-067,long_wait_tail,114,32,82,0,0,82,32,0,0,1,114,not_reviewed
+r-951ac0dcfc6109/puzzle-068,Claude Haiku 5.5,3,puzzle-068,long_wait_tail,92,2,90,0,0,90,2,0,0,0,1,not_reviewed
+r-951ac0dcfc6109/puzzle-069,Claude Haiku 5.5,3,puzzle-069,wait_only,202,0,202,0,0,202,0,0,0,1,202,not_reviewed
+r-951ac0dcfc6109/puzzle-070,Claude Haiku 5.5,3,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-951ac0dcfc6109/puzzle-071,Claude Haiku 5.5,3,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,unavailable
+r-951ac0dcfc6109/puzzle-072,Claude Haiku 5.5,3,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-951ac0dcfc6109/puzzle-073,Claude Haiku 5.5,3,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-951ac0dcfc6109/puzzle-074,Claude Haiku 5.5,3,puzzle-074,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-951ac0dcfc6109/puzzle-075,Claude Haiku 5.5,3,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-d4b36efe2b0ea5/puzzle-010,Claude Opus 5.5,1,puzzle-010,long_wait_tail,250,45,204,1,0,204,46,0,0,0,45,not_reviewed
+r-d4b36efe2b0ea5/puzzle-011,Claude Opus 5.5,1,puzzle-011,long_wait_tail,234,6,227,1,0,227,7,0,0,1,234,reported_obstacle
+r-d4b36efe2b0ea5/puzzle-016,Claude Opus 5.5,1,puzzle-016,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-d4b36efe2b0ea5/puzzle-022,Claude Opus 5.5,1,puzzle-022,wait_only,158,0,158,0,0,158,0,0,0,1,158,not_reviewed
+r-d4b36efe2b0ea5/puzzle-025,Claude Opus 5.5,1,puzzle-025,wait_only,276,0,276,0,0,276,0,0,0,1,276,not_reviewed
+r-d4b36efe2b0ea5/puzzle-027,Claude Opus 5.5,1,puzzle-027,wait_only,430,0,430,0,0,430,0,0,0,1,430,not_reviewed
+r-d4b36efe2b0ea5/puzzle-028,Claude Opus 5.5,1,puzzle-028,wait_only,186,0,186,0,0,186,0,0,0,1,186,not_reviewed
+r-d4b36efe2b0ea5/puzzle-029,Claude Opus 5.5,1,puzzle-029,long_wait_tail,58,8,50,0,0,50,8,0,0,1,58,not_reviewed
+r-d4b36efe2b0ea5/puzzle-030,Claude Opus 5.5,1,puzzle-030,wait_only,66,0,66,0,0,66,0,0,0,1,66,not_reviewed
+r-d4b36efe2b0ea5/puzzle-034,Claude Opus 5.5,1,puzzle-034,wait_only,74,0,74,0,0,74,0,0,0,2,74,not_reviewed
+r-d4b36efe2b0ea5/puzzle-036,Claude Opus 5.5,1,puzzle-036,wait_only,168,0,168,0,0,168,0,0,0,1,168,not_reviewed
+r-d4b36efe2b0ea5/puzzle-037,Claude Opus 5.5,1,puzzle-037,wait_only,130,0,130,0,0,130,0,0,0,1,130,not_reviewed
+r-d4b36efe2b0ea5/puzzle-038,Claude Opus 5.5,1,puzzle-038,wait_only,136,0,136,0,0,136,0,0,0,1,136,not_reviewed
+r-d4b36efe2b0ea5/puzzle-039,Claude Opus 5.5,1,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-d4b36efe2b0ea5/puzzle-040,Claude Opus 5.5,1,puzzle-040,wait_only,170,0,170,0,0,170,0,0,0,1,170,reported_obstacle
+r-d4b36efe2b0ea5/puzzle-042,Claude Opus 5.5,1,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-d4b36efe2b0ea5/puzzle-043,Claude Opus 5.5,1,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-d4b36efe2b0ea5/puzzle-044,Claude Opus 5.5,1,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-d4b36efe2b0ea5/puzzle-045,Claude Opus 5.5,1,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-d4b36efe2b0ea5/puzzle-049,Claude Opus 5.5,1,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,not_reviewed
+r-d4b36efe2b0ea5/puzzle-050,Claude Opus 5.5,1,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-d4b36efe2b0ea5/puzzle-053,Claude Opus 5.5,1,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-d4b36efe2b0ea5/puzzle-054,Claude Opus 5.5,1,puzzle-054,long_wait_tail,154,6,148,0,0,148,6,0,0,1,154,not_reviewed
+r-d4b36efe2b0ea5/puzzle-055,Claude Opus 5.5,1,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,not_reviewed
+r-d4b36efe2b0ea5/puzzle-056,Claude Opus 5.5,1,puzzle-056,wait_only,94,0,94,0,0,94,0,0,0,1,94,not_reviewed
+r-d4b36efe2b0ea5/puzzle-057,Claude Opus 5.5,1,puzzle-057,long_wait_tail,204,16,188,0,0,188,16,188,188,1,204,not_reviewed
+r-d4b36efe2b0ea5/puzzle-058,Claude Opus 5.5,1,puzzle-058,wait_only,48,0,48,0,0,48,0,0,0,1,48,not_reviewed
+r-d4b36efe2b0ea5/puzzle-059,Claude Opus 5.5,1,puzzle-059,wait_only,102,0,102,0,0,102,0,0,0,2,102,not_reviewed
+r-d4b36efe2b0ea5/puzzle-060,Claude Opus 5.5,1,puzzle-060,short_wait_tail,128,72,56,0,0,56,72,56,56,1,128,not_reviewed
+r-d4b36efe2b0ea5/puzzle-061,Claude Opus 5.5,1,puzzle-061,wait_only,84,0,84,0,0,84,0,0,0,1,84,not_reviewed
+r-d4b36efe2b0ea5/puzzle-062,Claude Opus 5.5,1,puzzle-062,long_wait_tail,152,25,127,0,0,127,25,0,0,2,152,not_reviewed
+r-d4b36efe2b0ea5/puzzle-063,Claude Opus 5.5,1,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,not_reviewed
+r-d4b36efe2b0ea5/puzzle-064,Claude Opus 5.5,1,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-d4b36efe2b0ea5/puzzle-069,Claude Opus 5.5,1,puzzle-069,long_wait_tail,202,47,155,0,0,155,47,0,0,19,202,reported_obstacle
+r-d4b36efe2b0ea5/puzzle-071,Claude Opus 5.5,1,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-d4b36efe2b0ea5/puzzle-072,Claude Opus 5.5,1,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-d4b36efe2b0ea5/puzzle-073,Claude Opus 5.5,1,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-d4b36efe2b0ea5/puzzle-075,Claude Opus 5.5,1,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-4b2a31afd7c2f5/puzzle-011,Claude Opus 5.5,2,puzzle-011,short_wait_tail,234,130,102,1,1,102,132,102,102,0,133,not_reviewed
+r-4b2a31afd7c2f5/puzzle-016,Claude Opus 5.5,2,puzzle-016,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-4b2a31afd7c2f5/puzzle-039,Claude Opus 5.5,2,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,reported_obstacle
+r-4b2a31afd7c2f5/puzzle-042,Claude Opus 5.5,2,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-4b2a31afd7c2f5/puzzle-044,Claude Opus 5.5,2,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,reported_obstacle
+r-4b2a31afd7c2f5/puzzle-045,Claude Opus 5.5,2,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-4b2a31afd7c2f5/puzzle-053,Claude Opus 5.5,2,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-4b2a31afd7c2f5/puzzle-055,Claude Opus 5.5,2,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,reported_obstacle
+r-4b2a31afd7c2f5/puzzle-056,Claude Opus 5.5,2,puzzle-056,wait_only,94,0,94,0,0,94,0,0,0,1,94,not_reviewed
+r-4b2a31afd7c2f5/puzzle-057,Claude Opus 5.5,2,puzzle-057,wait_only,204,0,204,0,0,204,0,204,204,1,204,not_reviewed
+r-4b2a31afd7c2f5/puzzle-058,Claude Opus 5.5,2,puzzle-058,wait_only,48,0,48,0,0,48,0,0,0,1,48,not_reviewed
+r-4b2a31afd7c2f5/puzzle-059,Claude Opus 5.5,2,puzzle-059,wait_only,102,0,102,0,0,102,0,0,0,2,102,not_reviewed
+r-4b2a31afd7c2f5/puzzle-060,Claude Opus 5.5,2,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-4b2a31afd7c2f5/puzzle-061,Claude Opus 5.5,2,puzzle-061,wait_only,84,0,84,0,0,84,0,0,0,1,84,not_reviewed
+r-4b2a31afd7c2f5/puzzle-062,Claude Opus 5.5,2,puzzle-062,short_wait_tail,152,31,120,0,1,56,96,0,0,1,152,not_reviewed
+r-4b2a31afd7c2f5/puzzle-063,Claude Opus 5.5,2,puzzle-063,long_wait_tail,228,41,186,1,0,122,106,122,122,1,228,not_reviewed
+r-4b2a31afd7c2f5/puzzle-064,Claude Opus 5.5,2,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-4b2a31afd7c2f5/puzzle-066,Claude Opus 5.5,2,puzzle-066,long_wait_tail,206,20,184,2,0,184,22,0,0,1,206,not_reviewed
+r-4b2a31afd7c2f5/puzzle-067,Claude Opus 5.5,2,puzzle-067,wait_only,114,0,114,0,0,114,0,0,0,1,114,not_reviewed
+r-4b2a31afd7c2f5/puzzle-069,Claude Opus 5.5,2,puzzle-069,wait_only,202,0,202,0,0,202,0,0,0,1,202,not_reviewed
+r-4b2a31afd7c2f5/puzzle-071,Claude Opus 5.5,2,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-4b2a31afd7c2f5/puzzle-072,Claude Opus 5.5,2,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-4b2a31afd7c2f5/puzzle-073,Claude Opus 5.5,2,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-4b2a31afd7c2f5/puzzle-075,Claude Opus 5.5,2,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-440f37edbf1c46/puzzle-011,Claude Opus 5.5,3,puzzle-011,long_wait_tail,234,27,205,1,1,205,29,205,205,0,36,not_reviewed
+r-440f37edbf1c46/puzzle-039,Claude Opus 5.5,3,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-440f37edbf1c46/puzzle-044,Claude Opus 5.5,3,puzzle-044,long_wait_tail,102,12,90,0,0,90,12,0,0,0,10,reported_obstacle
+r-440f37edbf1c46/puzzle-045,Claude Opus 5.5,3,puzzle-045,long_wait_tail,160,4,156,0,0,156,4,0,0,0,3,not_reviewed
+r-440f37edbf1c46/puzzle-050,Claude Opus 5.5,3,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-440f37edbf1c46/puzzle-053,Claude Opus 5.5,3,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-440f37edbf1c46/puzzle-055,Claude Opus 5.5,3,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,not_reviewed
+r-440f37edbf1c46/puzzle-056,Claude Opus 5.5,3,puzzle-056,long_wait_tail,94,9,85,0,0,85,9,85,85,1,94,reported_obstacle
+r-440f37edbf1c46/puzzle-057,Claude Opus 5.5,3,puzzle-057,wait_only,204,0,204,0,0,204,0,204,204,1,204,not_reviewed
+r-440f37edbf1c46/puzzle-061,Claude Opus 5.5,3,puzzle-061,wait_only,84,0,84,0,0,84,0,0,0,1,84,not_reviewed
+r-440f37edbf1c46/puzzle-062,Claude Opus 5.5,3,puzzle-062,long_wait_tail,152,66,85,1,0,85,67,2,2,2,152,not_reviewed
+r-440f37edbf1c46/puzzle-064,Claude Opus 5.5,3,puzzle-064,short_wait_tail,160,120,40,0,0,39,121,40,39,1,160,not_reviewed
+r-440f37edbf1c46/puzzle-066,Claude Opus 5.5,3,puzzle-066,short_wait_tail,206,138,68,0,0,68,138,0,0,1,206,not_reviewed
+r-440f37edbf1c46/puzzle-067,Claude Opus 5.5,3,puzzle-067,long_wait_tail,114,40,74,0,0,74,40,0,0,1,114,reported_obstacle
+r-440f37edbf1c46/puzzle-068,Claude Opus 5.5,3,puzzle-068,wait_only,92,0,92,0,0,92,0,0,0,1,92,not_reviewed
+r-440f37edbf1c46/puzzle-069,Claude Opus 5.5,3,puzzle-069,wait_only,202,0,202,0,0,202,0,0,0,1,202,not_reviewed
+r-440f37edbf1c46/puzzle-070,Claude Opus 5.5,3,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-440f37edbf1c46/puzzle-071,Claude Opus 5.5,3,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-440f37edbf1c46/puzzle-072,Claude Opus 5.5,3,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-440f37edbf1c46/puzzle-073,Claude Opus 5.5,3,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-440f37edbf1c46/puzzle-075,Claude Opus 5.5,3,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-66762868d389ed/puzzle-010,Claude Sonnet 5.5,1,puzzle-010,long_wait_tail,250,75,174,1,0,173,77,0,0,0,76,reported_obstacle
+r-66762868d389ed/puzzle-011,Claude Sonnet 5.5,1,puzzle-011,long_wait_tail,234,15,218,1,0,202,32,19,19,1,234,not_reviewed
+r-66762868d389ed/puzzle-020,Claude Sonnet 5.5,1,puzzle-020,long_wait_tail,208,11,197,0,0,197,11,0,0,0,10,not_reviewed
+r-66762868d389ed/puzzle-021,Claude Sonnet 5.5,1,puzzle-021,long_wait_tail,214,20,194,0,0,193,21,0,0,1,214,not_reviewed
+r-66762868d389ed/puzzle-022,Claude Sonnet 5.5,1,puzzle-022,long_wait_tail,158,8,150,0,0,126,32,0,0,1,158,not_reviewed
+r-66762868d389ed/puzzle-023,Claude Sonnet 5.5,1,puzzle-023,long_wait_tail,146,8,138,0,0,138,8,0,0,1,146,not_reviewed
+r-66762868d389ed/puzzle-026,Claude Sonnet 5.5,1,puzzle-026,long_wait_tail,194,24,169,1,0,169,25,0,0,1,194,not_reviewed
+r-66762868d389ed/puzzle-027,Claude Sonnet 5.5,1,puzzle-027,long_wait_tail,430,18,410,0,2,298,132,0,0,1,430,not_reviewed
+r-66762868d389ed/puzzle-029,Claude Sonnet 5.5,1,puzzle-029,long_wait_tail,58,8,50,0,0,50,8,0,0,1,58,not_reviewed
+r-66762868d389ed/puzzle-036,Claude Sonnet 5.5,1,puzzle-036,long_wait_tail,168,13,154,1,0,122,46,0,0,1,168,not_reviewed
+r-66762868d389ed/puzzle-037,Claude Sonnet 5.5,1,puzzle-037,wait_only,130,0,130,0,0,130,0,0,0,1,130,not_reviewed
+r-66762868d389ed/puzzle-038,Claude Sonnet 5.5,1,puzzle-038,long_wait_tail,136,2,134,0,0,102,34,0,0,1,136,not_reviewed
+r-66762868d389ed/puzzle-039,Claude Sonnet 5.5,1,puzzle-039,long_wait_tail,234,11,223,0,0,191,43,0,0,1,234,not_reviewed
+r-66762868d389ed/puzzle-040,Claude Sonnet 5.5,1,puzzle-040,wait_only,170,0,170,0,0,170,0,0,0,1,170,not_reviewed
+r-66762868d389ed/puzzle-041,Claude Sonnet 5.5,1,puzzle-041,wait_only,64,0,64,0,0,64,0,0,0,1,64,not_reviewed
+r-66762868d389ed/puzzle-042,Claude Sonnet 5.5,1,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-66762868d389ed/puzzle-043,Claude Sonnet 5.5,1,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-66762868d389ed/puzzle-044,Claude Sonnet 5.5,1,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-66762868d389ed/puzzle-045,Claude Sonnet 5.5,1,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-66762868d389ed/puzzle-046,Claude Sonnet 5.5,1,puzzle-046,long_wait_tail,162,3,158,1,0,158,4,0,0,1,162,not_reviewed
+r-66762868d389ed/puzzle-047,Claude Sonnet 5.5,1,puzzle-047,short_wait_tail,94,17,77,0,0,44,50,1,0,1,94,not_reviewed
+r-66762868d389ed/puzzle-048,Claude Sonnet 5.5,1,puzzle-048,long_wait_tail,122,2,120,0,0,88,34,0,0,1,122,not_reviewed
+r-66762868d389ed/puzzle-049,Claude Sonnet 5.5,1,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,reported_obstacle
+r-66762868d389ed/puzzle-050,Claude Sonnet 5.5,1,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-66762868d389ed/puzzle-051,Claude Sonnet 5.5,1,puzzle-051,wait_only,190,0,190,0,0,190,0,0,0,1,190,not_reviewed
+r-66762868d389ed/puzzle-052,Claude Sonnet 5.5,1,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-66762868d389ed/puzzle-053,Claude Sonnet 5.5,1,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-66762868d389ed/puzzle-055,Claude Sonnet 5.5,1,puzzle-055,long_wait_tail,376,25,344,7,0,327,49,17,0,1,376,not_reviewed
+r-66762868d389ed/puzzle-056,Claude Sonnet 5.5,1,puzzle-056,long_wait_tail,94,6,88,0,0,56,38,56,56,1,94,not_reviewed
+r-66762868d389ed/puzzle-057,Claude Sonnet 5.5,1,puzzle-057,long_wait_tail,204,4,200,0,0,168,36,200,168,1,204,not_reviewed
+r-66762868d389ed/puzzle-058,Claude Sonnet 5.5,1,puzzle-058,short_wait_tail,48,2,46,0,0,14,34,0,0,1,48,not_reviewed
+r-66762868d389ed/puzzle-059,Claude Sonnet 5.5,1,puzzle-059,long_wait_tail,102,10,92,0,0,60,42,60,60,2,102,not_reviewed
+r-66762868d389ed/puzzle-060,Claude Sonnet 5.5,1,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-66762868d389ed/puzzle-061,Claude Sonnet 5.5,1,puzzle-061,short_wait_tail,84,17,66,1,0,34,50,0,0,1,84,reported_obstacle
+r-66762868d389ed/puzzle-062,Claude Sonnet 5.5,1,puzzle-062,long_wait_tail,152,31,121,0,0,121,31,0,0,2,152,not_reviewed
+r-66762868d389ed/puzzle-063,Claude Sonnet 5.5,1,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,not_reviewed
+r-66762868d389ed/puzzle-064,Claude Sonnet 5.5,1,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-66762868d389ed/puzzle-065,Claude Sonnet 5.5,1,puzzle-065,short_wait_tail,102,44,58,0,0,26,76,0,0,1,102,not_reviewed
+r-66762868d389ed/puzzle-066,Claude Sonnet 5.5,1,puzzle-066,wait_only,206,0,206,0,0,206,0,0,0,1,206,not_reviewed
+r-66762868d389ed/puzzle-067,Claude Sonnet 5.5,1,puzzle-067,long_wait_tail,114,4,110,0,0,78,36,0,0,1,114,not_reviewed
+r-66762868d389ed/puzzle-068,Claude Sonnet 5.5,1,puzzle-068,long_wait_tail,92,2,90,0,0,58,34,0,0,0,33,not_reviewed
+r-66762868d389ed/puzzle-069,Claude Sonnet 5.5,1,puzzle-069,long_wait_tail,202,44,158,0,0,158,44,0,0,1,202,not_reviewed
+r-66762868d389ed/puzzle-070,Claude Sonnet 5.5,1,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-66762868d389ed/puzzle-071,Claude Sonnet 5.5,1,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-66762868d389ed/puzzle-072,Claude Sonnet 5.5,1,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-66762868d389ed/puzzle-073,Claude Sonnet 5.5,1,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-66762868d389ed/puzzle-074,Claude Sonnet 5.5,1,puzzle-074,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-66762868d389ed/puzzle-075,Claude Sonnet 5.5,1,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-cafcdc2565377c/puzzle-010,Claude Sonnet 5.5,2,puzzle-010,long_wait_tail,250,14,235,1,0,235,15,0,0,0,14,not_reviewed
+r-cafcdc2565377c/puzzle-011,Claude Sonnet 5.5,2,puzzle-011,long_wait_tail,234,6,227,1,0,227,7,0,0,1,234,not_reviewed
+r-cafcdc2565377c/puzzle-014,Claude Sonnet 5.5,2,puzzle-014,wait_only,298,0,298,0,0,298,0,0,0,1,298,not_reviewed
+r-cafcdc2565377c/puzzle-016,Claude Sonnet 5.5,2,puzzle-016,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-cafcdc2565377c/puzzle-022,Claude Sonnet 5.5,2,puzzle-022,long_wait_tail,158,8,150,0,0,150,8,0,0,1,158,not_reviewed
+r-cafcdc2565377c/puzzle-023,Claude Sonnet 5.5,2,puzzle-023,long_wait_tail,146,5,141,0,0,141,5,0,0,1,146,not_reviewed
+r-cafcdc2565377c/puzzle-024,Claude Sonnet 5.5,2,puzzle-024,wait_only,248,0,248,0,0,248,0,0,0,1,248,not_reviewed
+r-cafcdc2565377c/puzzle-025,Claude Sonnet 5.5,2,puzzle-025,wait_only,276,0,276,0,0,276,0,0,0,1,276,not_reviewed
+r-cafcdc2565377c/puzzle-026,Claude Sonnet 5.5,2,puzzle-026,long_wait_tail,194,7,187,0,0,187,7,0,0,1,194,not_reviewed
+r-cafcdc2565377c/puzzle-027,Claude Sonnet 5.5,2,puzzle-027,wait_only,430,0,430,0,0,430,0,0,0,1,430,not_reviewed
+r-cafcdc2565377c/puzzle-028,Claude Sonnet 5.5,2,puzzle-028,wait_only,186,0,186,0,0,186,0,0,0,1,186,not_reviewed
+r-cafcdc2565377c/puzzle-029,Claude Sonnet 5.5,2,puzzle-029,long_wait_tail,58,8,50,0,0,50,8,0,0,1,58,not_reviewed
+r-cafcdc2565377c/puzzle-030,Claude Sonnet 5.5,2,puzzle-030,wait_only,66,0,66,0,0,66,0,0,0,1,66,not_reviewed
+r-cafcdc2565377c/puzzle-031,Claude Sonnet 5.5,2,puzzle-031,wait_only,54,0,54,0,0,54,0,0,0,1,54,not_reviewed
+r-cafcdc2565377c/puzzle-032,Claude Sonnet 5.5,2,puzzle-032,wait_only,76,0,76,0,0,76,0,0,0,1,76,not_reviewed
+r-cafcdc2565377c/puzzle-033,Claude Sonnet 5.5,2,puzzle-033,long_wait_tail,144,7,137,0,0,137,7,0,0,1,144,not_reviewed
+r-cafcdc2565377c/puzzle-034,Claude Sonnet 5.5,2,puzzle-034,wait_only,74,0,74,0,0,74,0,0,0,2,74,not_reviewed
+r-cafcdc2565377c/puzzle-035,Claude Sonnet 5.5,2,puzzle-035,wait_only,168,0,168,0,0,168,0,168,168,0,10,not_reviewed
+r-cafcdc2565377c/puzzle-036,Claude Sonnet 5.5,2,puzzle-036,wait_only,168,0,168,0,0,168,0,0,0,1,168,not_reviewed
+r-cafcdc2565377c/puzzle-037,Claude Sonnet 5.5,2,puzzle-037,long_wait_tail,130,14,116,0,0,116,14,0,0,0,13,not_reviewed
+r-cafcdc2565377c/puzzle-038,Claude Sonnet 5.5,2,puzzle-038,long_wait_tail,136,2,134,0,0,134,2,0,0,1,136,not_reviewed
+r-cafcdc2565377c/puzzle-039,Claude Sonnet 5.5,2,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-cafcdc2565377c/puzzle-040,Claude Sonnet 5.5,2,puzzle-040,wait_only,170,0,170,0,0,170,0,0,0,1,170,not_reviewed
+r-cafcdc2565377c/puzzle-041,Claude Sonnet 5.5,2,puzzle-041,long_wait_tail,64,18,46,0,0,46,18,0,0,3,64,not_reviewed
+r-cafcdc2565377c/puzzle-042,Claude Sonnet 5.5,2,puzzle-042,long_wait_tail,194,2,191,1,0,191,3,0,0,1,194,not_reviewed
+r-cafcdc2565377c/puzzle-043,Claude Sonnet 5.5,2,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-cafcdc2565377c/puzzle-044,Claude Sonnet 5.5,2,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-cafcdc2565377c/puzzle-045,Claude Sonnet 5.5,2,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,unavailable
+r-cafcdc2565377c/puzzle-046,Claude Sonnet 5.5,2,puzzle-046,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-cafcdc2565377c/puzzle-048,Claude Sonnet 5.5,2,puzzle-048,wait_only,122,0,122,0,0,122,0,0,0,1,122,not_reviewed
+r-cafcdc2565377c/puzzle-049,Claude Sonnet 5.5,2,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,not_reviewed
+r-cafcdc2565377c/puzzle-050,Claude Sonnet 5.5,2,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-cafcdc2565377c/puzzle-052,Claude Sonnet 5.5,2,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-cafcdc2565377c/puzzle-053,Claude Sonnet 5.5,2,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-cafcdc2565377c/puzzle-054,Claude Sonnet 5.5,2,puzzle-054,long_wait_tail,154,23,131,0,0,131,23,0,0,1,154,not_reviewed
+r-cafcdc2565377c/puzzle-055,Claude Sonnet 5.5,2,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,not_reviewed
+r-cafcdc2565377c/puzzle-056,Claude Sonnet 5.5,2,puzzle-056,wait_only,94,0,94,0,0,94,0,0,0,1,94,not_reviewed
+r-cafcdc2565377c/puzzle-057,Claude Sonnet 5.5,2,puzzle-057,long_wait_tail,204,3,201,0,0,201,3,201,201,1,204,reported_obstacle
+r-cafcdc2565377c/puzzle-058,Claude Sonnet 5.5,2,puzzle-058,wait_only,48,0,48,0,0,48,0,0,0,1,48,not_reviewed
+r-cafcdc2565377c/puzzle-059,Claude Sonnet 5.5,2,puzzle-059,wait_only,102,0,102,0,0,102,0,0,0,2,102,not_reviewed
+r-cafcdc2565377c/puzzle-060,Claude Sonnet 5.5,2,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-cafcdc2565377c/puzzle-061,Claude Sonnet 5.5,2,puzzle-061,wait_only,84,0,84,0,0,84,0,0,0,1,84,not_reviewed
+r-cafcdc2565377c/puzzle-062,Claude Sonnet 5.5,2,puzzle-062,long_wait_tail,152,69,82,1,0,82,70,4,4,2,152,mechanic_wait
+r-cafcdc2565377c/puzzle-063,Claude Sonnet 5.5,2,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,not_reviewed
+r-cafcdc2565377c/puzzle-064,Claude Sonnet 5.5,2,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-cafcdc2565377c/puzzle-066,Claude Sonnet 5.5,2,puzzle-066,wait_only,206,0,206,0,0,206,0,0,0,1,206,not_reviewed
+r-cafcdc2565377c/puzzle-067,Claude Sonnet 5.5,2,puzzle-067,wait_only,114,0,114,0,0,114,0,0,0,1,114,not_reviewed
+r-cafcdc2565377c/puzzle-068,Claude Sonnet 5.5,2,puzzle-068,long_wait_tail,92,3,89,0,0,89,3,0,0,0,1,not_reviewed
+r-cafcdc2565377c/puzzle-069,Claude Sonnet 5.5,2,puzzle-069,long_wait_tail,202,26,176,0,0,176,26,176,176,1,202,not_reviewed
+r-cafcdc2565377c/puzzle-070,Claude Sonnet 5.5,2,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-cafcdc2565377c/puzzle-071,Claude Sonnet 5.5,2,puzzle-071,long_wait_tail,270,16,253,1,0,253,17,0,0,1,270,not_reviewed
+r-cafcdc2565377c/puzzle-072,Claude Sonnet 5.5,2,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-cafcdc2565377c/puzzle-073,Claude Sonnet 5.5,2,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-cafcdc2565377c/puzzle-074,Claude Sonnet 5.5,2,puzzle-074,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-cafcdc2565377c/puzzle-075,Claude Sonnet 5.5,2,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-9948592f78e541/puzzle-010,Claude Sonnet 5.5,3,puzzle-010,long_wait_tail,250,96,151,1,2,151,99,0,0,1,250,not_reviewed
+r-9948592f78e541/puzzle-011,Claude Sonnet 5.5,3,puzzle-011,long_wait_tail,234,6,227,1,0,227,7,0,0,1,234,not_reviewed
+r-9948592f78e541/puzzle-022,Claude Sonnet 5.5,3,puzzle-022,wait_only,158,0,158,0,0,158,0,0,0,1,158,not_reviewed
+r-9948592f78e541/puzzle-023,Claude Sonnet 5.5,3,puzzle-023,long_wait_tail,146,7,139,0,0,139,7,0,0,1,146,not_reviewed
+r-9948592f78e541/puzzle-024,Claude Sonnet 5.5,3,puzzle-024,wait_only,248,0,248,0,0,248,0,0,0,1,248,not_reviewed
+r-9948592f78e541/puzzle-025,Claude Sonnet 5.5,3,puzzle-025,long_wait_tail,276,8,268,0,0,212,64,0,0,1,276,not_reviewed
+r-9948592f78e541/puzzle-026,Claude Sonnet 5.5,3,puzzle-026,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-9948592f78e541/puzzle-027,Claude Sonnet 5.5,3,puzzle-027,wait_only,430,0,430,0,0,430,0,0,0,1,430,not_reviewed
+r-9948592f78e541/puzzle-028,Claude Sonnet 5.5,3,puzzle-028,wait_only,186,0,186,0,0,186,0,0,0,1,186,budget_drain_only
+r-9948592f78e541/puzzle-029,Claude Sonnet 5.5,3,puzzle-029,long_wait_tail,58,8,50,0,0,50,8,0,0,1,58,not_reviewed
+r-9948592f78e541/puzzle-030,Claude Sonnet 5.5,3,puzzle-030,wait_only,66,0,66,0,0,66,0,0,0,1,66,not_reviewed
+r-9948592f78e541/puzzle-031,Claude Sonnet 5.5,3,puzzle-031,wait_only,54,0,54,0,0,54,0,0,0,1,54,budget_drain_only
+r-9948592f78e541/puzzle-033,Claude Sonnet 5.5,3,puzzle-033,long_wait_tail,144,14,130,0,0,130,14,0,0,1,144,not_reviewed
+r-9948592f78e541/puzzle-034,Claude Sonnet 5.5,3,puzzle-034,wait_only,74,0,74,0,0,74,0,0,0,2,74,not_reviewed
+r-9948592f78e541/puzzle-035,Claude Sonnet 5.5,3,puzzle-035,wait_only,168,0,168,0,0,168,0,168,168,0,10,not_reviewed
+r-9948592f78e541/puzzle-036,Claude Sonnet 5.5,3,puzzle-036,wait_only,168,0,168,0,0,168,0,0,0,1,168,not_reviewed
+r-9948592f78e541/puzzle-037,Claude Sonnet 5.5,3,puzzle-037,long_wait_tail,130,49,79,1,1,79,51,0,0,1,130,not_reviewed
+r-9948592f78e541/puzzle-038,Claude Sonnet 5.5,3,puzzle-038,wait_only,136,0,136,0,0,136,0,0,0,1,136,not_reviewed
+r-9948592f78e541/puzzle-039,Claude Sonnet 5.5,3,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-9948592f78e541/puzzle-040,Claude Sonnet 5.5,3,puzzle-040,long_wait_tail,170,6,164,0,0,164,6,0,0,0,5,not_reviewed
+r-9948592f78e541/puzzle-041,Claude Sonnet 5.5,3,puzzle-041,long_wait_tail,64,14,50,0,0,50,14,0,0,1,64,not_reviewed
+r-9948592f78e541/puzzle-042,Claude Sonnet 5.5,3,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-9948592f78e541/puzzle-043,Claude Sonnet 5.5,3,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-9948592f78e541/puzzle-044,Claude Sonnet 5.5,3,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-9948592f78e541/puzzle-045,Claude Sonnet 5.5,3,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-9948592f78e541/puzzle-046,Claude Sonnet 5.5,3,puzzle-046,long_wait_tail,162,2,159,1,0,159,3,0,0,1,162,not_reviewed
+r-9948592f78e541/puzzle-047,Claude Sonnet 5.5,3,puzzle-047,wait_only,94,0,94,0,0,94,0,15,15,1,94,not_reviewed
+r-9948592f78e541/puzzle-048,Claude Sonnet 5.5,3,puzzle-048,wait_only,122,0,122,0,0,122,0,0,0,1,122,not_reviewed
+r-9948592f78e541/puzzle-049,Claude Sonnet 5.5,3,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,not_reviewed
+r-9948592f78e541/puzzle-050,Claude Sonnet 5.5,3,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-9948592f78e541/puzzle-051,Claude Sonnet 5.5,3,puzzle-051,wait_only,190,0,190,0,0,190,0,0,0,1,190,not_reviewed
+r-9948592f78e541/puzzle-052,Claude Sonnet 5.5,3,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-9948592f78e541/puzzle-053,Claude Sonnet 5.5,3,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-9948592f78e541/puzzle-054,Claude Sonnet 5.5,3,puzzle-054,wait_only,154,0,154,0,0,154,0,0,0,1,154,not_reviewed
+r-9948592f78e541/puzzle-055,Claude Sonnet 5.5,3,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,not_reviewed
+r-9948592f78e541/puzzle-056,Claude Sonnet 5.5,3,puzzle-056,wait_only,94,0,94,0,0,94,0,0,0,1,94,not_reviewed
+r-9948592f78e541/puzzle-057,Claude Sonnet 5.5,3,puzzle-057,wait_only,204,0,204,0,0,204,0,204,204,1,204,not_reviewed
+r-9948592f78e541/puzzle-058,Claude Sonnet 5.5,3,puzzle-058,wait_only,48,0,48,0,0,48,0,0,0,1,48,not_reviewed
+r-9948592f78e541/puzzle-059,Claude Sonnet 5.5,3,puzzle-059,wait_only,102,0,102,0,0,102,0,0,0,2,102,not_reviewed
+r-9948592f78e541/puzzle-060,Claude Sonnet 5.5,3,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,reported_obstacle
+r-9948592f78e541/puzzle-061,Claude Sonnet 5.5,3,puzzle-061,wait_only,84,0,84,0,0,84,0,0,0,1,84,not_reviewed
+r-9948592f78e541/puzzle-062,Claude Sonnet 5.5,3,puzzle-062,wait_only,152,0,152,0,0,152,0,0,0,2,152,not_reviewed
+r-9948592f78e541/puzzle-063,Claude Sonnet 5.5,3,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,not_reviewed
+r-9948592f78e541/puzzle-064,Claude Sonnet 5.5,3,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-9948592f78e541/puzzle-066,Claude Sonnet 5.5,3,puzzle-066,wait_only,206,0,206,0,0,206,0,0,0,1,206,not_reviewed
+r-9948592f78e541/puzzle-067,Claude Sonnet 5.5,3,puzzle-067,wait_only,114,0,114,0,0,114,0,0,0,1,114,not_reviewed
+r-9948592f78e541/puzzle-068,Claude Sonnet 5.5,3,puzzle-068,wait_only,92,0,92,0,0,92,0,0,0,1,92,not_reviewed
+r-9948592f78e541/puzzle-069,Claude Sonnet 5.5,3,puzzle-069,wait_only,202,0,202,0,0,202,0,0,0,1,202,not_reviewed
+r-9948592f78e541/puzzle-070,Claude Sonnet 5.5,3,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-9948592f78e541/puzzle-071,Claude Sonnet 5.5,3,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-9948592f78e541/puzzle-072,Claude Sonnet 5.5,3,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-9948592f78e541/puzzle-073,Claude Sonnet 5.5,3,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-9948592f78e541/puzzle-074,Claude Sonnet 5.5,3,puzzle-074,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-9948592f78e541/puzzle-075,Claude Sonnet 5.5,3,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-2c4dcd9333ba07/puzzle-010,Gemini 4 Hydrogen,1,puzzle-010,short_wait_tail,250,224,22,3,1,22,228,0,0,2,250,not_reviewed
+r-2c4dcd9333ba07/puzzle-011,Gemini 4 Hydrogen,1,puzzle-011,short_wait_tail,234,190,43,1,0,43,191,43,43,0,192,not_reviewed
+r-2c4dcd9333ba07/puzzle-015,Gemini 4 Hydrogen,1,puzzle-015,non_wait_finish,72,72,0,0,0,0,72,0,0,1,72,not_reviewed
+r-2c4dcd9333ba07/puzzle-022,Gemini 4 Hydrogen,1,puzzle-022,long_wait_tail,158,65,93,0,0,93,65,0,0,1,158,not_reviewed
+r-2c4dcd9333ba07/puzzle-024,Gemini 4 Hydrogen,1,puzzle-024,short_wait_tail,248,130,113,4,1,112,136,1,0,2,248,not_reviewed
+r-2c4dcd9333ba07/puzzle-025,Gemini 4 Hydrogen,1,puzzle-025,long_wait_tail,276,8,268,0,0,268,8,0,0,1,276,not_reviewed
+r-2c4dcd9333ba07/puzzle-027,Gemini 4 Hydrogen,1,puzzle-027,long_wait_tail,430,24,406,0,0,382,48,0,0,0,47,not_reviewed
+r-2c4dcd9333ba07/puzzle-030,Gemini 4 Hydrogen,1,puzzle-030,long_wait_tail,66,7,59,0,0,59,7,0,0,0,6,not_reviewed
+r-2c4dcd9333ba07/puzzle-034,Gemini 4 Hydrogen,1,puzzle-034,long_wait_tail,74,4,70,0,0,70,4,0,0,2,74,not_reviewed
+r-2c4dcd9333ba07/puzzle-036,Gemini 4 Hydrogen,1,puzzle-036,long_wait_tail,168,4,164,0,0,164,4,0,0,0,2,not_reviewed
+r-2c4dcd9333ba07/puzzle-037,Gemini 4 Hydrogen,1,puzzle-037,long_wait_tail,130,56,73,0,1,73,57,0,0,1,130,unavailable
+r-2c4dcd9333ba07/puzzle-038,Gemini 4 Hydrogen,1,puzzle-038,short_wait_tail,136,92,44,0,0,44,92,44,44,1,136,not_reviewed
+r-2c4dcd9333ba07/puzzle-039,Gemini 4 Hydrogen,1,puzzle-039,long_wait_tail,234,13,221,0,0,221,13,0,0,1,234,not_reviewed
+r-2c4dcd9333ba07/puzzle-040,Gemini 4 Hydrogen,1,puzzle-040,long_wait_tail,170,6,164,0,0,164,6,0,0,0,5,not_reviewed
+r-2c4dcd9333ba07/puzzle-041,Gemini 4 Hydrogen,1,puzzle-041,short_wait_tail,64,48,16,0,0,16,48,0,0,2,64,not_reviewed
+r-2c4dcd9333ba07/puzzle-042,Gemini 4 Hydrogen,1,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-2c4dcd9333ba07/puzzle-043,Gemini 4 Hydrogen,1,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-2c4dcd9333ba07/puzzle-044,Gemini 4 Hydrogen,1,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-2c4dcd9333ba07/puzzle-045,Gemini 4 Hydrogen,1,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-2c4dcd9333ba07/puzzle-046,Gemini 4 Hydrogen,1,puzzle-046,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-2c4dcd9333ba07/puzzle-053,Gemini 4 Hydrogen,1,puzzle-053,short_wait_tail,164,96,68,0,0,68,96,0,0,1,164,not_reviewed
+r-2c4dcd9333ba07/puzzle-054,Gemini 4 Hydrogen,1,puzzle-054,long_wait_tail,154,64,90,0,0,90,64,0,0,1,154,not_reviewed
+r-2c4dcd9333ba07/puzzle-055,Gemini 4 Hydrogen,1,puzzle-055,long_wait_tail,376,162,214,0,0,214,162,0,0,0,161,unavailable
+r-2c4dcd9333ba07/puzzle-056,Gemini 4 Hydrogen,1,puzzle-056,long_wait_tail,94,11,83,0,0,83,11,83,83,1,94,unavailable
+r-2c4dcd9333ba07/puzzle-057,Gemini 4 Hydrogen,1,puzzle-057,long_wait_tail,204,49,155,0,0,155,49,155,155,1,204,not_reviewed
+r-2c4dcd9333ba07/puzzle-058,Gemini 4 Hydrogen,1,puzzle-058,long_wait_tail,48,21,27,0,0,27,21,0,0,1,48,not_reviewed
+r-2c4dcd9333ba07/puzzle-059,Gemini 4 Hydrogen,1,puzzle-059,long_wait_tail,102,8,94,0,0,94,8,94,94,2,102,not_reviewed
+r-2c4dcd9333ba07/puzzle-060,Gemini 4 Hydrogen,1,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-2c4dcd9333ba07/puzzle-061,Gemini 4 Hydrogen,1,puzzle-061,long_wait_tail,84,12,71,0,1,71,13,0,0,1,84,not_reviewed
+r-2c4dcd9333ba07/puzzle-062,Gemini 4 Hydrogen,1,puzzle-062,short_wait_tail,152,142,8,0,2,8,144,2,2,2,152,not_reviewed
+r-2c4dcd9333ba07/puzzle-063,Gemini 4 Hydrogen,1,puzzle-063,long_wait_tail,228,40,188,0,0,188,40,0,0,1,228,not_reviewed
+r-2c4dcd9333ba07/puzzle-064,Gemini 4 Hydrogen,1,puzzle-064,long_wait_tail,160,54,106,0,0,105,55,1,0,1,160,not_reviewed
+r-2c4dcd9333ba07/puzzle-066,Gemini 4 Hydrogen,1,puzzle-066,long_wait_tail,206,19,187,0,0,187,19,0,0,1,206,not_reviewed
+r-2c4dcd9333ba07/puzzle-067,Gemini 4 Hydrogen,1,puzzle-067,wait_only,114,0,114,0,0,114,0,0,0,1,114,not_reviewed
+r-2c4dcd9333ba07/puzzle-068,Gemini 4 Hydrogen,1,puzzle-068,short_wait_tail,92,57,34,1,0,34,58,0,0,16,92,not_reviewed
+r-2c4dcd9333ba07/puzzle-069,Gemini 4 Hydrogen,1,puzzle-069,short_wait_tail,202,139,63,0,0,63,139,0,0,1,202,not_reviewed
+r-2c4dcd9333ba07/puzzle-070,Gemini 4 Hydrogen,1,puzzle-070,long_wait_tail,176,27,149,0,0,149,27,0,0,0,26,not_reviewed
+r-2c4dcd9333ba07/puzzle-071,Gemini 4 Hydrogen,1,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-2c4dcd9333ba07/puzzle-072,Gemini 4 Hydrogen,1,puzzle-072,long_wait_tail,132,17,115,0,0,115,17,0,0,0,16,not_reviewed
+r-2c4dcd9333ba07/puzzle-073,Gemini 4 Hydrogen,1,puzzle-073,long_wait_tail,138,8,130,0,0,130,8,130,130,1,138,not_reviewed
+r-2c4dcd9333ba07/puzzle-075,Gemini 4 Hydrogen,1,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-05fa721c86f1e3/puzzle-010,Gemini 4 Hydrogen,2,puzzle-010,short_wait_tail,250,158,88,1,3,88,162,0,0,1,250,not_reviewed
+r-05fa721c86f1e3/puzzle-011,Gemini 4 Hydrogen,2,puzzle-011,long_wait_tail,234,24,209,0,1,209,25,209,209,0,26,not_reviewed
+r-05fa721c86f1e3/puzzle-015,Gemini 4 Hydrogen,2,puzzle-015,non_wait_finish,72,72,0,0,0,0,72,0,0,1,72,not_reviewed
+r-05fa721c86f1e3/puzzle-023,Gemini 4 Hydrogen,2,puzzle-023,long_wait_tail,146,11,134,0,1,134,12,0,0,1,146,not_reviewed
+r-05fa721c86f1e3/puzzle-024,Gemini 4 Hydrogen,2,puzzle-024,long_wait_tail,248,110,137,0,1,137,111,0,0,0,110,not_reviewed
+r-05fa721c86f1e3/puzzle-025,Gemini 4 Hydrogen,2,puzzle-025,long_wait_tail,276,12,264,0,0,264,12,0,0,1,276,not_reviewed
+r-05fa721c86f1e3/puzzle-027,Gemini 4 Hydrogen,2,puzzle-027,long_wait_tail,430,6,424,0,0,424,6,0,0,1,430,not_reviewed
+r-05fa721c86f1e3/puzzle-030,Gemini 4 Hydrogen,2,puzzle-030,long_wait_tail,66,8,58,0,0,58,8,0,0,0,7,not_reviewed
+r-05fa721c86f1e3/puzzle-035,Gemini 4 Hydrogen,2,puzzle-035,long_wait_tail,168,11,157,0,0,157,11,157,157,0,10,not_reviewed
+r-05fa721c86f1e3/puzzle-037,Gemini 4 Hydrogen,2,puzzle-037,long_wait_tail,130,16,114,0,0,114,16,0,0,0,13,not_reviewed
+r-05fa721c86f1e3/puzzle-038,Gemini 4 Hydrogen,2,puzzle-038,long_wait_tail,136,9,127,0,0,127,9,0,0,0,8,not_reviewed
+r-05fa721c86f1e3/puzzle-039,Gemini 4 Hydrogen,2,puzzle-039,long_wait_tail,234,11,223,0,0,223,11,0,0,1,234,not_reviewed
+r-05fa721c86f1e3/puzzle-040,Gemini 4 Hydrogen,2,puzzle-040,long_wait_tail,170,7,163,0,0,163,7,0,0,0,6,not_reviewed
+r-05fa721c86f1e3/puzzle-042,Gemini 4 Hydrogen,2,puzzle-042,long_wait_tail,194,2,192,0,0,192,2,0,0,0,1,not_reviewed
+r-05fa721c86f1e3/puzzle-043,Gemini 4 Hydrogen,2,puzzle-043,long_wait_tail,224,2,222,0,0,222,2,0,0,1,224,not_reviewed
+r-05fa721c86f1e3/puzzle-044,Gemini 4 Hydrogen,2,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-05fa721c86f1e3/puzzle-045,Gemini 4 Hydrogen,2,puzzle-045,long_wait_tail,160,15,145,0,0,145,15,0,0,1,160,not_reviewed
+r-05fa721c86f1e3/puzzle-052,Gemini 4 Hydrogen,2,puzzle-052,long_wait_tail,162,34,128,0,0,128,34,128,128,1,162,unavailable
+r-05fa721c86f1e3/puzzle-053,Gemini 4 Hydrogen,2,puzzle-053,long_wait_tail,164,4,160,0,0,160,4,0,0,0,3,not_reviewed
+r-05fa721c86f1e3/puzzle-054,Gemini 4 Hydrogen,2,puzzle-054,long_wait_tail,154,26,128,0,0,128,26,0,0,1,154,not_reviewed
+r-05fa721c86f1e3/puzzle-055,Gemini 4 Hydrogen,2,puzzle-055,long_wait_tail,376,39,337,0,0,337,39,0,0,1,376,not_reviewed
+r-05fa721c86f1e3/puzzle-056,Gemini 4 Hydrogen,2,puzzle-056,long_wait_tail,94,23,71,0,0,71,23,71,71,1,94,not_reviewed
+r-05fa721c86f1e3/puzzle-057,Gemini 4 Hydrogen,2,puzzle-057,long_wait_tail,204,8,196,0,0,196,8,196,196,1,204,unavailable
+r-05fa721c86f1e3/puzzle-058,Gemini 4 Hydrogen,2,puzzle-058,short_wait_tail,48,24,24,0,0,24,24,0,0,1,48,not_reviewed
+r-05fa721c86f1e3/puzzle-060,Gemini 4 Hydrogen,2,puzzle-060,long_wait_tail,128,7,121,0,0,121,7,0,0,0,5,not_reviewed
+r-05fa721c86f1e3/puzzle-061,Gemini 4 Hydrogen,2,puzzle-061,long_wait_tail,84,20,64,0,0,64,20,0,0,1,84,not_reviewed
+r-05fa721c86f1e3/puzzle-062,Gemini 4 Hydrogen,2,puzzle-062,short_wait_tail,152,80,71,0,1,71,81,0,0,2,152,not_reviewed
+r-05fa721c86f1e3/puzzle-063,Gemini 4 Hydrogen,2,puzzle-063,long_wait_tail,228,15,213,0,0,213,15,0,0,1,228,not_reviewed
+r-05fa721c86f1e3/puzzle-064,Gemini 4 Hydrogen,2,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-05fa721c86f1e3/puzzle-066,Gemini 4 Hydrogen,2,puzzle-066,long_wait_tail,206,11,195,0,0,195,11,0,0,1,206,not_reviewed
+r-05fa721c86f1e3/puzzle-067,Gemini 4 Hydrogen,2,puzzle-067,long_wait_tail,114,20,94,0,0,94,20,0,0,11,114,not_reviewed
+r-05fa721c86f1e3/puzzle-068,Gemini 4 Hydrogen,2,puzzle-068,short_wait_tail,92,51,41,0,0,41,51,0,0,12,92,not_reviewed
+r-05fa721c86f1e3/puzzle-069,Gemini 4 Hydrogen,2,puzzle-069,long_wait_tail,202,2,200,0,0,200,2,200,200,1,202,not_reviewed
+r-05fa721c86f1e3/puzzle-070,Gemini 4 Hydrogen,2,puzzle-070,short_wait_tail,176,31,145,0,0,57,119,0,0,0,118,not_reviewed
+r-05fa721c86f1e3/puzzle-071,Gemini 4 Hydrogen,2,puzzle-071,long_wait_tail,270,16,254,0,0,254,16,0,0,1,270,not_reviewed
+r-05fa721c86f1e3/puzzle-072,Gemini 4 Hydrogen,2,puzzle-072,long_wait_tail,132,28,104,0,0,104,28,0,0,0,27,not_reviewed
+r-05fa721c86f1e3/puzzle-073,Gemini 4 Hydrogen,2,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-05fa721c86f1e3/puzzle-074,Gemini 4 Hydrogen,2,puzzle-074,short_wait_tail,132,87,45,0,0,45,87,0,0,1,132,not_reviewed
+r-05fa721c86f1e3/puzzle-075,Gemini 4 Hydrogen,2,puzzle-075,long_wait_tail,182,16,166,0,0,166,16,0,0,0,15,unavailable
+r-d0cc9d37311f2b/puzzle-010,Gemini 4 Hydrogen,3,puzzle-010,short_wait_tail,250,140,108,1,1,108,142,0,0,0,141,not_reviewed
+r-d0cc9d37311f2b/puzzle-011,Gemini 4 Hydrogen,3,puzzle-011,long_wait_tail,234,54,179,0,1,179,55,179,179,0,57,not_reviewed
+r-d0cc9d37311f2b/puzzle-024,Gemini 4 Hydrogen,3,puzzle-024,short_wait_tail,248,130,117,0,1,117,131,117,117,2,248,not_reviewed
+r-d0cc9d37311f2b/puzzle-026,Gemini 4 Hydrogen,3,puzzle-026,short_wait_tail,194,154,37,3,0,37,157,0,0,0,153,not_reviewed
+r-d0cc9d37311f2b/puzzle-027,Gemini 4 Hydrogen,3,puzzle-027,long_wait_tail,430,7,423,0,0,423,7,0,0,1,430,not_reviewed
+r-d0cc9d37311f2b/puzzle-028,Gemini 4 Hydrogen,3,puzzle-028,long_wait_tail,186,7,179,0,0,179,7,0,0,1,186,not_reviewed
+r-d0cc9d37311f2b/puzzle-029,Gemini 4 Hydrogen,3,puzzle-029,long_wait_tail,58,24,34,0,0,34,24,0,0,1,58,not_reviewed
+r-d0cc9d37311f2b/puzzle-030,Gemini 4 Hydrogen,3,puzzle-030,long_wait_tail,66,7,59,0,0,59,7,0,0,0,6,not_reviewed
+r-d0cc9d37311f2b/puzzle-036,Gemini 4 Hydrogen,3,puzzle-036,short_wait_tail,168,124,44,0,0,44,124,0,0,2,168,not_reviewed
+r-d0cc9d37311f2b/puzzle-037,Gemini 4 Hydrogen,3,puzzle-037,long_wait_tail,130,14,116,0,0,116,14,0,0,0,13,not_reviewed
+r-d0cc9d37311f2b/puzzle-038,Gemini 4 Hydrogen,3,puzzle-038,long_wait_tail,136,10,126,0,0,126,10,0,0,0,9,not_reviewed
+r-d0cc9d37311f2b/puzzle-039,Gemini 4 Hydrogen,3,puzzle-039,long_wait_tail,234,14,220,0,0,220,14,0,0,1,234,not_reviewed
+r-d0cc9d37311f2b/puzzle-040,Gemini 4 Hydrogen,3,puzzle-040,long_wait_tail,170,6,164,0,0,164,6,0,0,0,5,not_reviewed
+r-d0cc9d37311f2b/puzzle-042,Gemini 4 Hydrogen,3,puzzle-042,long_wait_tail,194,3,191,0,0,191,3,0,0,0,2,not_reviewed
+r-d0cc9d37311f2b/puzzle-043,Gemini 4 Hydrogen,3,puzzle-043,long_wait_tail,224,2,222,0,0,222,2,0,0,1,224,not_reviewed
+r-d0cc9d37311f2b/puzzle-044,Gemini 4 Hydrogen,3,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-d0cc9d37311f2b/puzzle-045,Gemini 4 Hydrogen,3,puzzle-045,long_wait_tail,160,15,145,0,0,145,15,0,0,1,160,unavailable
+r-d0cc9d37311f2b/puzzle-050,Gemini 4 Hydrogen,3,puzzle-050,short_wait_tail,314,277,36,0,1,36,278,0,0,0,274,not_reviewed
+r-d0cc9d37311f2b/puzzle-051,Gemini 4 Hydrogen,3,puzzle-051,short_wait_tail,190,132,58,0,0,58,132,58,58,1,190,not_reviewed
+r-d0cc9d37311f2b/puzzle-053,Gemini 4 Hydrogen,3,puzzle-053,long_wait_tail,164,11,152,0,1,151,13,0,0,0,12,not_reviewed
+r-d0cc9d37311f2b/puzzle-055,Gemini 4 Hydrogen,3,puzzle-055,long_wait_tail,376,97,278,0,1,270,106,8,0,1,376,not_reviewed
+r-d0cc9d37311f2b/puzzle-056,Gemini 4 Hydrogen,3,puzzle-056,long_wait_tail,94,8,86,0,0,86,8,86,86,1,94,not_reviewed
+r-d0cc9d37311f2b/puzzle-057,Gemini 4 Hydrogen,3,puzzle-057,long_wait_tail,204,69,135,0,0,135,69,0,0,1,204,not_reviewed
+r-d0cc9d37311f2b/puzzle-060,Gemini 4 Hydrogen,3,puzzle-060,long_wait_tail,128,9,119,0,0,119,9,0,0,1,128,not_reviewed
+r-d0cc9d37311f2b/puzzle-061,Gemini 4 Hydrogen,3,puzzle-061,long_wait_tail,84,15,68,0,1,68,16,0,0,1,84,not_reviewed
+r-d0cc9d37311f2b/puzzle-062,Gemini 4 Hydrogen,3,puzzle-062,long_wait_tail,152,39,112,0,1,112,40,0,0,2,152,not_reviewed
+r-d0cc9d37311f2b/puzzle-063,Gemini 4 Hydrogen,3,puzzle-063,long_wait_tail,228,15,213,0,0,213,15,0,0,1,228,not_reviewed
+r-d0cc9d37311f2b/puzzle-064,Gemini 4 Hydrogen,3,puzzle-064,long_wait_tail,160,8,152,0,0,152,8,152,152,0,3,unavailable
+r-d0cc9d37311f2b/puzzle-065,Gemini 4 Hydrogen,3,puzzle-065,short_wait_tail,102,66,33,3,0,33,69,0,0,126,102,not_reviewed
+r-d0cc9d37311f2b/puzzle-066,Gemini 4 Hydrogen,3,puzzle-066,long_wait_tail,206,24,182,0,0,182,24,0,0,1,206,unavailable
+r-d0cc9d37311f2b/puzzle-067,Gemini 4 Hydrogen,3,puzzle-067,long_wait_tail,114,18,96,0,0,96,18,0,0,11,114,not_reviewed
+r-d0cc9d37311f2b/puzzle-068,Gemini 4 Hydrogen,3,puzzle-068,short_wait_tail,92,51,41,0,0,41,51,0,0,11,92,not_reviewed
+r-d0cc9d37311f2b/puzzle-069,Gemini 4 Hydrogen,3,puzzle-069,long_wait_tail,202,17,185,0,0,185,17,0,0,1,202,not_reviewed
+r-d0cc9d37311f2b/puzzle-070,Gemini 4 Hydrogen,3,puzzle-070,short_wait_tail,176,106,69,0,1,69,107,0,0,2,176,not_reviewed
+r-d0cc9d37311f2b/puzzle-071,Gemini 4 Hydrogen,3,puzzle-071,long_wait_tail,270,68,202,0,0,202,68,0,0,0,67,not_reviewed
+r-d0cc9d37311f2b/puzzle-072,Gemini 4 Hydrogen,3,puzzle-072,long_wait_tail,132,17,115,0,0,115,17,0,0,0,16,not_reviewed
+r-d0cc9d37311f2b/puzzle-073,Gemini 4 Hydrogen,3,puzzle-073,long_wait_tail,138,12,126,0,0,126,12,126,126,1,138,not_reviewed
+r-d0cc9d37311f2b/puzzle-074,Gemini 4 Hydrogen,3,puzzle-074,long_wait_tail,132,31,101,0,0,101,31,0,0,126,132,not_reviewed
+r-d0cc9d37311f2b/puzzle-075,Gemini 4 Hydrogen,3,puzzle-075,long_wait_tail,182,44,138,0,0,138,44,0,0,0,43,not_reviewed
+r-f41c9c1ead1a29/puzzle-005,GPT-6 Luna,2,puzzle-005,long_wait_tail,74,13,61,0,0,61,13,0,0,1,74,not_reviewed
+r-f41c9c1ead1a29/puzzle-006,GPT-6 Luna,2,puzzle-006,long_wait_tail,150,22,128,0,0,128,22,0,0,1,150,not_reviewed
+r-f41c9c1ead1a29/puzzle-007,GPT-6 Luna,2,puzzle-007,long_wait_tail,54,25,29,0,0,29,25,0,0,1,54,not_reviewed
+r-f41c9c1ead1a29/puzzle-010,GPT-6 Luna,2,puzzle-010,long_wait_tail,250,15,234,0,1,234,16,0,0,1,250,not_reviewed
+r-f41c9c1ead1a29/puzzle-011,GPT-6 Luna,2,puzzle-011,long_wait_tail,234,22,211,0,1,211,23,0,0,0,22,not_reviewed
+r-f41c9c1ead1a29/puzzle-013,GPT-6 Luna,2,puzzle-013,short_wait_tail,64,53,10,0,1,10,54,0,0,0,50,not_reviewed
+r-f41c9c1ead1a29/puzzle-014,GPT-6 Luna,2,puzzle-014,long_wait_tail,298,1,297,0,0,297,1,0,0,1,298,not_reviewed
+r-f41c9c1ead1a29/puzzle-015,GPT-6 Luna,2,puzzle-015,long_wait_tail,72,23,49,0,0,49,23,49,49,0,22,not_reviewed
+r-f41c9c1ead1a29/puzzle-016,GPT-6 Luna,2,puzzle-016,long_wait_tail,132,8,124,0,0,124,8,0,0,1,132,not_reviewed
+r-f41c9c1ead1a29/puzzle-017,GPT-6 Luna,2,puzzle-017,long_wait_tail,40,12,28,0,0,28,12,0,0,0,11,not_reviewed
+r-f41c9c1ead1a29/puzzle-018,GPT-6 Luna,2,puzzle-018,long_wait_tail,242,67,174,0,1,174,68,0,0,1,242,not_reviewed
+r-f41c9c1ead1a29/puzzle-019,GPT-6 Luna,2,puzzle-019,long_wait_tail,154,47,106,0,1,106,48,0,0,1,154,not_reviewed
+r-f41c9c1ead1a29/puzzle-020,GPT-6 Luna,2,puzzle-020,wait_only,208,0,208,0,0,208,0,0,0,1,208,not_reviewed
+r-f41c9c1ead1a29/puzzle-021,GPT-6 Luna,2,puzzle-021,long_wait_tail,214,12,202,0,0,202,12,0,0,1,214,not_reviewed
+r-f41c9c1ead1a29/puzzle-022,GPT-6 Luna,2,puzzle-022,wait_only,158,0,158,0,0,158,0,0,0,1,158,not_reviewed
+r-f41c9c1ead1a29/puzzle-023,GPT-6 Luna,2,puzzle-023,wait_only,146,0,146,0,0,146,0,0,0,1,146,not_reviewed
+r-f41c9c1ead1a29/puzzle-024,GPT-6 Luna,2,puzzle-024,wait_only,248,0,248,0,0,248,0,0,0,1,248,not_reviewed
+r-f41c9c1ead1a29/puzzle-025,GPT-6 Luna,2,puzzle-025,long_wait_tail,276,4,272,0,0,272,4,0,0,1,276,not_reviewed
+r-f41c9c1ead1a29/puzzle-026,GPT-6 Luna,2,puzzle-026,long_wait_tail,194,50,143,0,1,143,51,0,0,1,194,not_reviewed
+r-f41c9c1ead1a29/puzzle-027,GPT-6 Luna,2,puzzle-027,long_wait_tail,430,17,412,0,1,412,18,0,0,0,17,not_reviewed
+r-f41c9c1ead1a29/puzzle-028,GPT-6 Luna,2,puzzle-028,wait_only,186,0,186,0,0,186,0,0,0,1,186,not_reviewed
+r-f41c9c1ead1a29/puzzle-029,GPT-6 Luna,2,puzzle-029,non_wait_finish,58,58,0,0,0,0,58,0,0,1,58,not_reviewed
+r-f41c9c1ead1a29/puzzle-030,GPT-6 Luna,2,puzzle-030,long_wait_tail,66,8,58,0,0,58,8,0,0,1,66,not_reviewed
+r-f41c9c1ead1a29/puzzle-031,GPT-6 Luna,2,puzzle-031,long_wait_tail,54,5,49,0,0,49,5,0,0,1,54,not_reviewed
+r-f41c9c1ead1a29/puzzle-032,GPT-6 Luna,2,puzzle-032,long_wait_tail,76,6,70,0,0,70,6,0,0,0,5,not_reviewed
+r-f41c9c1ead1a29/puzzle-033,GPT-6 Luna,2,puzzle-033,long_wait_tail,144,30,112,2,0,112,32,0,0,1,144,not_reviewed
+r-f41c9c1ead1a29/puzzle-034,GPT-6 Luna,2,puzzle-034,long_wait_tail,74,2,72,0,0,72,2,0,0,2,74,not_reviewed
+r-f41c9c1ead1a29/puzzle-035,GPT-6 Luna,2,puzzle-035,wait_only,168,0,168,0,0,168,0,168,168,0,10,not_reviewed
+r-f41c9c1ead1a29/puzzle-036,GPT-6 Luna,2,puzzle-036,long_wait_tail,168,2,166,0,0,166,2,0,0,0,1,not_reviewed
+r-f41c9c1ead1a29/puzzle-037,GPT-6 Luna,2,puzzle-037,long_wait_tail,130,32,98,0,0,98,32,0,0,1,130,not_reviewed
+r-f41c9c1ead1a29/puzzle-038,GPT-6 Luna,2,puzzle-038,wait_only,136,0,136,0,0,136,0,0,0,1,136,not_reviewed
+r-f41c9c1ead1a29/puzzle-039,GPT-6 Luna,2,puzzle-039,long_wait_tail,234,7,227,0,0,227,7,0,0,1,234,reported_obstacle
+r-f41c9c1ead1a29/puzzle-040,GPT-6 Luna,2,puzzle-040,long_wait_tail,170,2,168,0,0,168,2,0,0,1,170,not_reviewed
+r-f41c9c1ead1a29/puzzle-041,GPT-6 Luna,2,puzzle-041,short_wait_tail,64,36,28,0,0,28,36,0,0,3,64,not_reviewed
+r-f41c9c1ead1a29/puzzle-042,GPT-6 Luna,2,puzzle-042,long_wait_tail,194,18,174,2,0,174,20,0,0,1,194,not_reviewed
+r-f41c9c1ead1a29/puzzle-043,GPT-6 Luna,2,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-f41c9c1ead1a29/puzzle-044,GPT-6 Luna,2,puzzle-044,long_wait_tail,102,10,92,0,0,92,10,0,0,1,102,not_reviewed
+r-f41c9c1ead1a29/puzzle-045,GPT-6 Luna,2,puzzle-045,long_wait_tail,160,3,157,0,0,157,3,0,0,1,160,not_reviewed
+r-f41c9c1ead1a29/puzzle-046,GPT-6 Luna,2,puzzle-046,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-f41c9c1ead1a29/puzzle-047,GPT-6 Luna,2,puzzle-047,long_wait_tail,94,15,79,0,0,75,19,4,0,1,94,not_reviewed
+r-f41c9c1ead1a29/puzzle-048,GPT-6 Luna,2,puzzle-048,short_wait_tail,122,92,22,7,1,22,100,0,0,1,122,not_reviewed
+r-f41c9c1ead1a29/puzzle-049,GPT-6 Luna,2,puzzle-049,long_wait_tail,210,26,183,1,0,183,27,0,0,1,210,not_reviewed
+r-f41c9c1ead1a29/puzzle-050,GPT-6 Luna,2,puzzle-050,long_wait_tail,314,120,192,1,1,192,122,0,0,1,314,not_reviewed
+r-f41c9c1ead1a29/puzzle-051,GPT-6 Luna,2,puzzle-051,long_wait_tail,190,81,109,0,0,109,81,0,0,1,190,not_reviewed
+r-f41c9c1ead1a29/puzzle-052,GPT-6 Luna,2,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-f41c9c1ead1a29/puzzle-053,GPT-6 Luna,2,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-f41c9c1ead1a29/puzzle-054,GPT-6 Luna,2,puzzle-054,long_wait_tail,154,2,152,0,0,152,2,0,0,1,154,not_reviewed
+r-f41c9c1ead1a29/puzzle-055,GPT-6 Luna,2,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,not_reviewed
+r-f41c9c1ead1a29/puzzle-056,GPT-6 Luna,2,puzzle-056,long_wait_tail,94,16,78,0,0,78,16,0,0,0,14,not_reviewed
+r-f41c9c1ead1a29/puzzle-057,GPT-6 Luna,2,puzzle-057,long_wait_tail,204,18,186,0,0,186,18,186,186,1,204,not_reviewed
+r-f41c9c1ead1a29/puzzle-058,GPT-6 Luna,2,puzzle-058,long_wait_tail,48,12,36,0,0,36,12,36,36,1,48,not_reviewed
+r-f41c9c1ead1a29/puzzle-059,GPT-6 Luna,2,puzzle-059,wait_only,102,0,102,0,0,102,0,0,0,2,102,not_reviewed
+r-f41c9c1ead1a29/puzzle-060,GPT-6 Luna,2,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-f41c9c1ead1a29/puzzle-061,GPT-6 Luna,2,puzzle-061,long_wait_tail,84,9,75,0,0,75,9,0,0,1,84,not_reviewed
+r-f41c9c1ead1a29/puzzle-062,GPT-6 Luna,2,puzzle-062,wait_only,152,0,152,0,0,152,0,0,0,2,152,not_reviewed
+r-f41c9c1ead1a29/puzzle-063,GPT-6 Luna,2,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,not_reviewed
+r-f41c9c1ead1a29/puzzle-064,GPT-6 Luna,2,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-f41c9c1ead1a29/puzzle-065,GPT-6 Luna,2,puzzle-065,long_wait_tail,102,16,86,0,0,86,16,0,0,1,102,not_reviewed
+r-f41c9c1ead1a29/puzzle-066,GPT-6 Luna,2,puzzle-066,long_wait_tail,206,21,185,0,0,185,21,0,0,1,206,not_reviewed
+r-f41c9c1ead1a29/puzzle-067,GPT-6 Luna,2,puzzle-067,wait_only,114,0,114,0,0,114,0,0,0,1,114,unavailable
+r-f41c9c1ead1a29/puzzle-068,GPT-6 Luna,2,puzzle-068,long_wait_tail,92,27,64,0,1,64,28,0,0,0,26,not_reviewed
+r-f41c9c1ead1a29/puzzle-069,GPT-6 Luna,2,puzzle-069,wait_only,202,0,202,0,0,202,0,0,0,1,202,not_reviewed
+r-f41c9c1ead1a29/puzzle-070,GPT-6 Luna,2,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-f41c9c1ead1a29/puzzle-071,GPT-6 Luna,2,puzzle-071,long_wait_tail,270,26,243,0,1,243,27,0,0,1,270,not_reviewed
+r-f41c9c1ead1a29/puzzle-072,GPT-6 Luna,2,puzzle-072,long_wait_tail,132,6,126,0,0,126,6,0,0,0,5,not_reviewed
+r-f41c9c1ead1a29/puzzle-073,GPT-6 Luna,2,puzzle-073,long_wait_tail,138,6,132,0,0,132,6,132,132,1,138,not_reviewed
+r-f41c9c1ead1a29/puzzle-074,GPT-6 Luna,2,puzzle-074,short_wait_tail,132,69,62,0,1,62,70,0,0,1,132,not_reviewed
+r-f41c9c1ead1a29/puzzle-075,GPT-6 Luna,2,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,reported_obstacle
+r-43f231b0bf84c1/puzzle-004,GPT-6 Luna,3,puzzle-004,long_wait_tail,110,24,83,3,0,83,27,0,0,1,110,not_reviewed
+r-43f231b0bf84c1/puzzle-005,GPT-6 Luna,3,puzzle-005,wait_only,74,0,74,0,0,74,0,0,0,1,74,not_reviewed
+r-43f231b0bf84c1/puzzle-006,GPT-6 Luna,3,puzzle-006,long_wait_tail,150,20,130,0,0,130,20,0,0,1,150,not_reviewed
+r-43f231b0bf84c1/puzzle-007,GPT-6 Luna,3,puzzle-007,wait_only,54,0,54,0,0,54,0,0,0,1,54,not_reviewed
+r-43f231b0bf84c1/puzzle-010,GPT-6 Luna,3,puzzle-010,long_wait_tail,250,83,165,1,1,165,85,0,0,0,84,not_reviewed
+r-43f231b0bf84c1/puzzle-011,GPT-6 Luna,3,puzzle-011,long_wait_tail,234,47,169,18,0,169,65,0,0,1,234,not_reviewed
+r-43f231b0bf84c1/puzzle-013,GPT-6 Luna,3,puzzle-013,short_wait_tail,64,43,21,0,0,21,43,0,0,1,64,not_reviewed
+r-43f231b0bf84c1/puzzle-014,GPT-6 Luna,3,puzzle-014,long_wait_tail,298,47,251,0,0,251,47,0,0,1,298,not_reviewed
+r-43f231b0bf84c1/puzzle-015,GPT-6 Luna,3,puzzle-015,short_wait_tail,72,51,21,0,0,21,51,21,21,1,72,not_reviewed
+r-43f231b0bf84c1/puzzle-016,GPT-6 Luna,3,puzzle-016,long_wait_tail,132,4,128,0,0,128,4,0,0,1,132,not_reviewed
+r-43f231b0bf84c1/puzzle-017,GPT-6 Luna,3,puzzle-017,wait_only,40,0,40,0,0,40,0,0,0,1,40,not_reviewed
+r-43f231b0bf84c1/puzzle-018,GPT-6 Luna,3,puzzle-018,long_wait_tail,242,8,234,0,0,234,8,0,0,1,242,not_reviewed
+r-43f231b0bf84c1/puzzle-020,GPT-6 Luna,3,puzzle-020,long_wait_tail,208,16,192,0,0,192,16,0,0,0,15,not_reviewed
+r-43f231b0bf84c1/puzzle-022,GPT-6 Luna,3,puzzle-022,long_wait_tail,158,74,83,0,1,83,75,0,0,1,158,not_reviewed
+r-43f231b0bf84c1/puzzle-023,GPT-6 Luna,3,puzzle-023,long_wait_tail,146,6,140,0,0,140,6,0,0,1,146,reported_obstacle
+r-43f231b0bf84c1/puzzle-024,GPT-6 Luna,3,puzzle-024,long_wait_tail,248,5,243,0,0,243,5,0,0,1,248,not_reviewed
+r-43f231b0bf84c1/puzzle-025,GPT-6 Luna,3,puzzle-025,long_wait_tail,276,21,254,0,1,254,22,0,0,1,276,not_reviewed
+r-43f231b0bf84c1/puzzle-026,GPT-6 Luna,3,puzzle-026,long_wait_tail,194,5,189,0,0,189,5,0,0,1,194,not_reviewed
+r-43f231b0bf84c1/puzzle-027,GPT-6 Luna,3,puzzle-027,wait_only,430,0,430,0,0,430,0,0,0,1,430,not_reviewed
+r-43f231b0bf84c1/puzzle-028,GPT-6 Luna,3,puzzle-028,long_wait_tail,186,6,180,0,0,180,6,0,0,1,186,not_reviewed
+r-43f231b0bf84c1/puzzle-029,GPT-6 Luna,3,puzzle-029,long_wait_tail,58,8,50,0,0,50,8,0,0,1,58,not_reviewed
+r-43f231b0bf84c1/puzzle-030,GPT-6 Luna,3,puzzle-030,short_wait_tail,66,10,56,0,0,6,60,0,0,0,56,not_reviewed
+r-43f231b0bf84c1/puzzle-031,GPT-6 Luna,3,puzzle-031,short_wait_tail,54,35,18,0,1,18,36,0,0,1,54,not_reviewed
+r-43f231b0bf84c1/puzzle-034,GPT-6 Luna,3,puzzle-034,long_wait_tail,74,3,71,0,0,71,3,0,0,2,74,not_reviewed
+r-43f231b0bf84c1/puzzle-035,GPT-6 Luna,3,puzzle-035,long_wait_tail,168,9,159,0,0,159,9,159,159,0,10,not_reviewed
+r-43f231b0bf84c1/puzzle-036,GPT-6 Luna,3,puzzle-036,short_wait_tail,168,130,36,2,0,36,132,0,0,1,168,not_reviewed
+r-43f231b0bf84c1/puzzle-037,GPT-6 Luna,3,puzzle-037,short_wait_tail,130,68,47,14,1,47,83,0,0,1,130,not_reviewed
+r-43f231b0bf84c1/puzzle-038,GPT-6 Luna,3,puzzle-038,short_wait_tail,136,40,96,0,0,62,74,96,62,1,136,not_reviewed
+r-43f231b0bf84c1/puzzle-039,GPT-6 Luna,3,puzzle-039,long_wait_tail,234,20,214,0,0,214,20,0,0,1,234,not_reviewed
+r-43f231b0bf84c1/puzzle-040,GPT-6 Luna,3,puzzle-040,long_wait_tail,170,38,126,6,0,126,44,0,0,1,170,not_reviewed
+r-43f231b0bf84c1/puzzle-041,GPT-6 Luna,3,puzzle-041,short_wait_tail,64,52,12,0,0,12,52,0,0,0,44,not_reviewed
+r-43f231b0bf84c1/puzzle-042,GPT-6 Luna,3,puzzle-042,long_wait_tail,194,70,123,0,1,123,71,0,0,1,194,not_reviewed
+r-43f231b0bf84c1/puzzle-043,GPT-6 Luna,3,puzzle-043,long_wait_tail,224,38,186,0,0,185,39,1,0,1,224,not_reviewed
+r-43f231b0bf84c1/puzzle-044,GPT-6 Luna,3,puzzle-044,long_wait_tail,102,10,92,0,0,92,10,0,0,1,102,not_reviewed
+r-43f231b0bf84c1/puzzle-045,GPT-6 Luna,3,puzzle-045,long_wait_tail,160,33,127,0,0,127,33,0,0,1,160,not_reviewed
+r-43f231b0bf84c1/puzzle-046,GPT-6 Luna,3,puzzle-046,long_wait_tail,162,28,132,0,2,132,30,0,0,1,162,not_reviewed
+r-43f231b0bf84c1/puzzle-047,GPT-6 Luna,3,puzzle-047,wait_only,94,0,94,0,0,94,0,15,15,1,94,not_reviewed
+r-43f231b0bf84c1/puzzle-048,GPT-6 Luna,3,puzzle-048,long_wait_tail,122,41,81,0,0,81,41,0,0,1,122,not_reviewed
+r-43f231b0bf84c1/puzzle-049,GPT-6 Luna,3,puzzle-049,long_wait_tail,210,43,166,0,1,166,44,0,0,1,210,not_reviewed
+r-43f231b0bf84c1/puzzle-050,GPT-6 Luna,3,puzzle-050,short_wait_tail,314,257,49,8,0,49,265,0,0,1,314,not_reviewed
+r-43f231b0bf84c1/puzzle-051,GPT-6 Luna,3,puzzle-051,long_wait_tail,190,38,152,0,0,152,38,0,0,1,190,not_reviewed
+r-43f231b0bf84c1/puzzle-052,GPT-6 Luna,3,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-43f231b0bf84c1/puzzle-053,GPT-6 Luna,3,puzzle-053,long_wait_tail,164,19,143,2,0,143,21,0,0,1,164,not_reviewed
+r-43f231b0bf84c1/puzzle-054,GPT-6 Luna,3,puzzle-054,long_wait_tail,154,7,147,0,0,147,7,0,0,1,154,not_reviewed
+r-43f231b0bf84c1/puzzle-055,GPT-6 Luna,3,puzzle-055,long_wait_tail,376,5,366,5,0,366,10,366,366,1,376,reported_obstacle
+r-43f231b0bf84c1/puzzle-056,GPT-6 Luna,3,puzzle-056,long_wait_tail,94,15,78,1,0,78,16,0,0,1,94,not_reviewed
+r-43f231b0bf84c1/puzzle-057,GPT-6 Luna,3,puzzle-057,long_wait_tail,204,11,193,0,0,193,11,193,193,1,204,not_reviewed
+r-43f231b0bf84c1/puzzle-058,GPT-6 Luna,3,puzzle-058,long_wait_tail,48,14,33,1,0,33,15,0,0,1,48,not_reviewed
+r-43f231b0bf84c1/puzzle-059,GPT-6 Luna,3,puzzle-059,long_wait_tail,102,23,79,0,0,79,23,0,0,2,102,not_reviewed
+r-43f231b0bf84c1/puzzle-060,GPT-6 Luna,3,puzzle-060,long_wait_tail,128,19,101,8,0,101,27,0,0,1,128,not_reviewed
+r-43f231b0bf84c1/puzzle-061,GPT-6 Luna,3,puzzle-061,long_wait_tail,84,9,74,1,0,74,10,0,0,1,84,reported_obstacle
+r-43f231b0bf84c1/puzzle-062,GPT-6 Luna,3,puzzle-062,long_wait_tail,152,37,112,0,3,112,40,2,2,2,152,not_reviewed
+r-43f231b0bf84c1/puzzle-063,GPT-6 Luna,3,puzzle-063,long_wait_tail,228,75,147,6,0,147,81,0,0,1,228,not_reviewed
+r-43f231b0bf84c1/puzzle-064,GPT-6 Luna,3,puzzle-064,short_wait_tail,160,116,27,17,0,18,142,9,0,1,160,not_reviewed
+r-43f231b0bf84c1/puzzle-065,GPT-6 Luna,3,puzzle-065,short_wait_tail,102,101,1,0,0,1,101,0,0,1,102,not_reviewed
+r-43f231b0bf84c1/puzzle-066,GPT-6 Luna,3,puzzle-066,short_wait_tail,206,94,100,12,0,100,106,0,0,1,206,not_reviewed
+r-43f231b0bf84c1/puzzle-067,GPT-6 Luna,3,puzzle-067,long_wait_tail,114,6,107,0,1,107,7,0,0,1,114,not_reviewed
+r-43f231b0bf84c1/puzzle-068,GPT-6 Luna,3,puzzle-068,long_wait_tail,92,13,78,0,1,78,14,0,0,1,92,not_reviewed
+r-43f231b0bf84c1/puzzle-069,GPT-6 Luna,3,puzzle-069,long_wait_tail,202,30,172,0,0,172,30,0,0,1,202,not_reviewed
+r-43f231b0bf84c1/puzzle-070,GPT-6 Luna,3,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-43f231b0bf84c1/puzzle-071,GPT-6 Luna,3,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-43f231b0bf84c1/puzzle-072,GPT-6 Luna,3,puzzle-072,long_wait_tail,132,6,126,0,0,126,6,0,0,0,5,not_reviewed
+r-43f231b0bf84c1/puzzle-073,GPT-6 Luna,3,puzzle-073,long_wait_tail,138,19,118,0,1,118,20,118,118,1,138,not_reviewed
+r-43f231b0bf84c1/puzzle-074,GPT-6 Luna,3,puzzle-074,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-43f231b0bf84c1/puzzle-075,GPT-6 Luna,3,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-2837ab628b8a66/puzzle-010,GPT-6.2 Sol,2,puzzle-010,long_wait_tail,250,12,237,1,0,237,13,0,0,1,250,unavailable
+r-2837ab628b8a66/puzzle-011,GPT-6.2 Sol,2,puzzle-011,long_wait_tail,234,9,221,4,0,221,13,0,0,1,234,not_reviewed
+r-2837ab628b8a66/puzzle-016,GPT-6.2 Sol,2,puzzle-016,long_wait_tail,132,3,129,0,0,129,3,0,0,1,132,not_reviewed
+r-2837ab628b8a66/puzzle-024,GPT-6.2 Sol,2,puzzle-024,long_wait_tail,248,99,137,12,0,137,111,0,0,0,108,not_reviewed
+r-2837ab628b8a66/puzzle-027,GPT-6.2 Sol,2,puzzle-027,long_wait_tail,430,6,424,0,0,424,6,0,0,1,430,not_reviewed
+r-2837ab628b8a66/puzzle-030,GPT-6.2 Sol,2,puzzle-030,long_wait_tail,66,10,56,0,0,56,10,0,0,1,66,not_reviewed
+r-2837ab628b8a66/puzzle-037,GPT-6.2 Sol,2,puzzle-037,long_wait_tail,130,14,116,0,0,116,14,0,0,0,13,not_reviewed
+r-2837ab628b8a66/puzzle-038,GPT-6.2 Sol,2,puzzle-038,wait_only,136,0,136,0,0,136,0,0,0,1,136,not_reviewed
+r-2837ab628b8a66/puzzle-039,GPT-6.2 Sol,2,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-2837ab628b8a66/puzzle-040,GPT-6.2 Sol,2,puzzle-040,long_wait_tail,170,8,162,0,0,162,8,0,0,0,7,not_reviewed
+r-2837ab628b8a66/puzzle-042,GPT-6.2 Sol,2,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,unavailable
+r-2837ab628b8a66/puzzle-043,GPT-6.2 Sol,2,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,unavailable
+r-2837ab628b8a66/puzzle-044,GPT-6.2 Sol,2,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-2837ab628b8a66/puzzle-045,GPT-6.2 Sol,2,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-2837ab628b8a66/puzzle-048,GPT-6.2 Sol,2,puzzle-048,short_wait_tail,122,84,38,0,0,38,84,0,0,2,122,not_reviewed
+r-2837ab628b8a66/puzzle-049,GPT-6.2 Sol,2,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,not_reviewed
+r-2837ab628b8a66/puzzle-050,GPT-6.2 Sol,2,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-2837ab628b8a66/puzzle-052,GPT-6.2 Sol,2,puzzle-052,short_wait_tail,162,152,9,0,1,5,157,4,0,1,162,not_reviewed
+r-2837ab628b8a66/puzzle-053,GPT-6.2 Sol,2,puzzle-053,short_wait_tail,164,121,43,0,0,43,121,10,10,2,164,not_reviewed
+r-2837ab628b8a66/puzzle-055,GPT-6.2 Sol,2,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,not_reviewed
+r-2837ab628b8a66/puzzle-056,GPT-6.2 Sol,2,puzzle-056,long_wait_tail,94,8,86,0,0,86,8,86,86,1,94,not_reviewed
+r-2837ab628b8a66/puzzle-060,GPT-6.2 Sol,2,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-2837ab628b8a66/puzzle-061,GPT-6.2 Sol,2,puzzle-061,short_wait_tail,84,56,26,1,1,26,58,0,0,1,84,not_reviewed
+r-2837ab628b8a66/puzzle-062,GPT-6.2 Sol,2,puzzle-062,long_wait_tail,152,29,123,0,0,123,29,0,0,2,152,not_reviewed
+r-2837ab628b8a66/puzzle-063,GPT-6.2 Sol,2,puzzle-063,long_wait_tail,228,24,204,0,0,204,24,0,0,1,228,not_reviewed
+r-2837ab628b8a66/puzzle-064,GPT-6.2 Sol,2,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-2837ab628b8a66/puzzle-066,GPT-6.2 Sol,2,puzzle-066,short_wait_tail,206,173,33,0,0,33,173,0,0,1,206,not_reviewed
+r-2837ab628b8a66/puzzle-068,GPT-6.2 Sol,2,puzzle-068,short_wait_tail,92,51,41,0,0,41,51,0,0,12,92,not_reviewed
+r-2837ab628b8a66/puzzle-069,GPT-6.2 Sol,2,puzzle-069,wait_only,202,0,202,0,0,202,0,0,0,1,202,not_reviewed
+r-2837ab628b8a66/puzzle-071,GPT-6.2 Sol,2,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-2837ab628b8a66/puzzle-072,GPT-6.2 Sol,2,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-2837ab628b8a66/puzzle-073,GPT-6.2 Sol,2,puzzle-073,long_wait_tail,138,11,127,0,0,126,12,1,0,1,138,not_reviewed
+r-2837ab628b8a66/puzzle-075,GPT-6.2 Sol,2,puzzle-075,long_wait_tail,182,41,141,0,0,141,41,0,0,1,182,not_reviewed
+r-3d356248f8649c/puzzle-005,GPT-6.2 Sol,3,puzzle-005,long_wait_tail,74,33,41,0,0,41,33,0,0,0,32,not_reviewed
+r-3d356248f8649c/puzzle-010,GPT-6.2 Sol,3,puzzle-010,short_wait_tail,250,214,34,1,1,34,216,0,0,1,250,not_reviewed
+r-3d356248f8649c/puzzle-011,GPT-6.2 Sol,3,puzzle-011,short_wait_tail,234,211,22,0,1,22,212,22,22,0,214,not_reviewed
+r-3d356248f8649c/puzzle-016,GPT-6.2 Sol,3,puzzle-016,non_wait_finish,132,132,0,0,0,0,132,0,0,1,132,not_reviewed
+r-3d356248f8649c/puzzle-022,GPT-6.2 Sol,3,puzzle-022,short_wait_tail,158,117,3,38,0,3,155,0,0,2,158,not_reviewed
+r-3d356248f8649c/puzzle-024,GPT-6.2 Sol,3,puzzle-024,short_wait_tail,248,157,88,2,1,88,160,0,0,0,157,not_reviewed
+r-3d356248f8649c/puzzle-027,GPT-6.2 Sol,3,puzzle-027,long_wait_tail,430,6,424,0,0,424,6,0,0,1,430,not_reviewed
+r-3d356248f8649c/puzzle-030,GPT-6.2 Sol,3,puzzle-030,long_wait_tail,66,11,55,0,0,55,11,0,0,0,8,not_reviewed
+r-3d356248f8649c/puzzle-031,GPT-6.2 Sol,3,puzzle-031,long_wait_tail,54,6,48,0,0,48,6,0,0,1,54,not_reviewed
+r-3d356248f8649c/puzzle-035,GPT-6.2 Sol,3,puzzle-035,short_wait_tail,168,104,63,0,1,46,122,17,0,1,168,not_reviewed
+r-3d356248f8649c/puzzle-036,GPT-6.2 Sol,3,puzzle-036,long_wait_tail,168,22,146,0,0,146,22,0,0,0,21,unavailable
+r-3d356248f8649c/puzzle-037,GPT-6.2 Sol,3,puzzle-037,long_wait_tail,130,14,116,0,0,116,14,0,0,0,13,not_reviewed
+r-3d356248f8649c/puzzle-038,GPT-6.2 Sol,3,puzzle-038,long_wait_tail,136,9,127,0,0,127,9,0,0,0,8,not_reviewed
+r-3d356248f8649c/puzzle-039,GPT-6.2 Sol,3,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-3d356248f8649c/puzzle-040,GPT-6.2 Sol,3,puzzle-040,long_wait_tail,170,15,155,0,0,155,15,0,0,0,8,not_reviewed
+r-3d356248f8649c/puzzle-042,GPT-6.2 Sol,3,puzzle-042,long_wait_tail,194,2,192,0,0,192,2,0,0,0,1,not_reviewed
+r-3d356248f8649c/puzzle-043,GPT-6.2 Sol,3,puzzle-043,non_wait_finish,224,224,0,0,0,0,224,0,0,1,224,not_reviewed
+r-3d356248f8649c/puzzle-044,GPT-6.2 Sol,3,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-3d356248f8649c/puzzle-045,GPT-6.2 Sol,3,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-3d356248f8649c/puzzle-046,GPT-6.2 Sol,3,puzzle-046,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-3d356248f8649c/puzzle-048,GPT-6.2 Sol,3,puzzle-048,short_wait_tail,122,90,32,0,0,32,90,0,0,2,122,not_reviewed
+r-3d356248f8649c/puzzle-049,GPT-6.2 Sol,3,puzzle-049,long_wait_tail,210,18,192,0,0,192,18,0,0,0,17,not_reviewed
+r-3d356248f8649c/puzzle-053,GPT-6.2 Sol,3,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-3d356248f8649c/puzzle-054,GPT-6.2 Sol,3,puzzle-054,short_wait_tail,154,139,15,0,0,15,139,0,0,1,154,unavailable
+r-3d356248f8649c/puzzle-055,GPT-6.2 Sol,3,puzzle-055,long_wait_tail,376,32,344,0,0,328,48,16,0,1,376,not_reviewed
+r-3d356248f8649c/puzzle-056,GPT-6.2 Sol,3,puzzle-056,long_wait_tail,94,6,88,0,0,88,6,88,88,1,94,not_reviewed
+r-3d356248f8649c/puzzle-058,GPT-6.2 Sol,3,puzzle-058,short_wait_tail,48,28,18,2,0,18,30,0,0,1,48,not_reviewed
+r-3d356248f8649c/puzzle-059,GPT-6.2 Sol,3,puzzle-059,long_wait_tail,102,12,90,0,0,90,12,90,90,2,102,not_reviewed
+r-3d356248f8649c/puzzle-060,GPT-6.2 Sol,3,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-3d356248f8649c/puzzle-061,GPT-6.2 Sol,3,puzzle-061,long_wait_tail,84,6,78,0,0,78,6,0,0,1,84,not_reviewed
+r-3d356248f8649c/puzzle-062,GPT-6.2 Sol,3,puzzle-062,long_wait_tail,152,29,123,0,0,123,29,0,0,2,152,not_reviewed
+r-3d356248f8649c/puzzle-063,GPT-6.2 Sol,3,puzzle-063,long_wait_tail,228,22,206,0,0,206,22,0,0,1,228,not_reviewed
+r-3d356248f8649c/puzzle-064,GPT-6.2 Sol,3,puzzle-064,long_wait_tail,160,26,134,0,0,132,28,2,0,1,160,not_reviewed
+r-3d356248f8649c/puzzle-066,GPT-6.2 Sol,3,puzzle-066,wait_only,206,0,206,0,0,206,0,0,0,1,206,not_reviewed
+r-3d356248f8649c/puzzle-067,GPT-6.2 Sol,3,puzzle-067,long_wait_tail,114,6,108,0,0,108,6,0,0,1,114,not_reviewed
+r-3d356248f8649c/puzzle-068,GPT-6.2 Sol,3,puzzle-068,short_wait_tail,92,71,21,0,0,21,71,0,0,12,92,not_reviewed
+r-3d356248f8649c/puzzle-069,GPT-6.2 Sol,3,puzzle-069,long_wait_tail,202,23,179,0,0,179,23,0,0,1,202,not_reviewed
+r-3d356248f8649c/puzzle-070,GPT-6.2 Sol,3,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-3d356248f8649c/puzzle-071,GPT-6.2 Sol,3,puzzle-071,long_wait_tail,270,48,222,0,0,222,48,0,0,1,270,unavailable
+r-3d356248f8649c/puzzle-072,GPT-6.2 Sol,3,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-3d356248f8649c/puzzle-073,GPT-6.2 Sol,3,puzzle-073,long_wait_tail,138,6,132,0,0,132,6,132,132,1,138,not_reviewed
+r-3d356248f8649c/puzzle-075,GPT-6.2 Sol,3,puzzle-075,long_wait_tail,182,46,136,0,0,136,46,0,0,1,182,not_reviewed
+r-5c82e19cc8de0f/puzzle-010,GPT-6.1 Terra,2,puzzle-010,long_wait_tail,250,65,184,0,1,184,66,0,0,1,250,not_reviewed
+r-5c82e19cc8de0f/puzzle-011,GPT-6.1 Terra,2,puzzle-011,long_wait_tail,234,6,228,0,0,228,6,0,0,0,5,not_reviewed
+r-5c82e19cc8de0f/puzzle-013,GPT-6.1 Terra,2,puzzle-013,wait_only,64,0,64,0,0,64,0,0,0,1,64,not_reviewed
+r-5c82e19cc8de0f/puzzle-014,GPT-6.1 Terra,2,puzzle-014,long_wait_tail,298,85,213,0,0,213,85,0,0,1,298,not_reviewed
+r-5c82e19cc8de0f/puzzle-015,GPT-6.1 Terra,2,puzzle-015,wait_only,72,0,72,0,0,72,0,72,72,1,72,not_reviewed
+r-5c82e19cc8de0f/puzzle-017,GPT-6.1 Terra,2,puzzle-017,wait_only,40,0,40,0,0,40,0,0,0,1,40,not_reviewed
+r-5c82e19cc8de0f/puzzle-020,GPT-6.1 Terra,2,puzzle-020,wait_only,208,0,208,0,0,208,0,0,0,1,208,not_reviewed
+r-5c82e19cc8de0f/puzzle-022,GPT-6.1 Terra,2,puzzle-022,wait_only,158,0,158,0,0,158,0,0,0,1,158,not_reviewed
+r-5c82e19cc8de0f/puzzle-023,GPT-6.1 Terra,2,puzzle-023,long_wait_tail,146,5,141,0,0,141,5,0,0,1,146,not_reviewed
+r-5c82e19cc8de0f/puzzle-024,GPT-6.1 Terra,2,puzzle-024,wait_only,248,0,248,0,0,248,0,0,0,1,248,not_reviewed
+r-5c82e19cc8de0f/puzzle-025,GPT-6.1 Terra,2,puzzle-025,wait_only,276,0,276,0,0,276,0,0,0,1,276,not_reviewed
+r-5c82e19cc8de0f/puzzle-026,GPT-6.1 Terra,2,puzzle-026,long_wait_tail,194,7,187,0,0,187,7,0,0,1,194,not_reviewed
+r-5c82e19cc8de0f/puzzle-027,GPT-6.1 Terra,2,puzzle-027,wait_only,430,0,430,0,0,430,0,0,0,1,430,not_reviewed
+r-5c82e19cc8de0f/puzzle-028,GPT-6.1 Terra,2,puzzle-028,wait_only,186,0,186,0,0,186,0,0,0,1,186,unavailable
+r-5c82e19cc8de0f/puzzle-029,GPT-6.1 Terra,2,puzzle-029,wait_only,58,0,58,0,0,58,0,0,0,1,58,not_reviewed
+r-5c82e19cc8de0f/puzzle-030,GPT-6.1 Terra,2,puzzle-030,wait_only,66,0,66,0,0,66,0,0,0,1,66,not_reviewed
+r-5c82e19cc8de0f/puzzle-031,GPT-6.1 Terra,2,puzzle-031,wait_only,54,0,54,0,0,54,0,0,0,1,54,not_reviewed
+r-5c82e19cc8de0f/puzzle-032,GPT-6.1 Terra,2,puzzle-032,wait_only,76,0,76,0,0,76,0,0,0,1,76,not_reviewed
+r-5c82e19cc8de0f/puzzle-033,GPT-6.1 Terra,2,puzzle-033,wait_only,144,0,144,0,0,144,0,0,0,1,144,not_reviewed
+r-5c82e19cc8de0f/puzzle-034,GPT-6.1 Terra,2,puzzle-034,wait_only,74,0,74,0,0,74,0,0,0,2,74,not_reviewed
+r-5c82e19cc8de0f/puzzle-035,GPT-6.1 Terra,2,puzzle-035,wait_only,168,0,168,0,0,168,0,168,168,0,10,not_reviewed
+r-5c82e19cc8de0f/puzzle-036,GPT-6.1 Terra,2,puzzle-036,wait_only,168,0,168,0,0,168,0,0,0,1,168,not_reviewed
+r-5c82e19cc8de0f/puzzle-037,GPT-6.1 Terra,2,puzzle-037,wait_only,130,0,130,0,0,130,0,0,0,1,130,not_reviewed
+r-5c82e19cc8de0f/puzzle-038,GPT-6.1 Terra,2,puzzle-038,wait_only,136,0,136,0,0,136,0,0,0,1,136,unavailable
+r-5c82e19cc8de0f/puzzle-039,GPT-6.1 Terra,2,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-5c82e19cc8de0f/puzzle-040,GPT-6.1 Terra,2,puzzle-040,wait_only,170,0,170,0,0,170,0,0,0,1,170,not_reviewed
+r-5c82e19cc8de0f/puzzle-041,GPT-6.1 Terra,2,puzzle-041,wait_only,64,0,64,0,0,64,0,0,0,1,64,not_reviewed
+r-5c82e19cc8de0f/puzzle-042,GPT-6.1 Terra,2,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-5c82e19cc8de0f/puzzle-043,GPT-6.1 Terra,2,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,not_reviewed
+r-5c82e19cc8de0f/puzzle-044,GPT-6.1 Terra,2,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-5c82e19cc8de0f/puzzle-045,GPT-6.1 Terra,2,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-5c82e19cc8de0f/puzzle-046,GPT-6.1 Terra,2,puzzle-046,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-5c82e19cc8de0f/puzzle-047,GPT-6.1 Terra,2,puzzle-047,wait_only,94,0,94,0,0,94,0,15,15,1,94,not_reviewed
+r-5c82e19cc8de0f/puzzle-048,GPT-6.1 Terra,2,puzzle-048,wait_only,122,0,122,0,0,122,0,0,0,1,122,not_reviewed
+r-5c82e19cc8de0f/puzzle-049,GPT-6.1 Terra,2,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,not_reviewed
+r-5c82e19cc8de0f/puzzle-050,GPT-6.1 Terra,2,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-5c82e19cc8de0f/puzzle-051,GPT-6.1 Terra,2,puzzle-051,wait_only,190,0,190,0,0,190,0,0,0,1,190,not_reviewed
+r-5c82e19cc8de0f/puzzle-052,GPT-6.1 Terra,2,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-5c82e19cc8de0f/puzzle-053,GPT-6.1 Terra,2,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-5c82e19cc8de0f/puzzle-054,GPT-6.1 Terra,2,puzzle-054,wait_only,154,0,154,0,0,154,0,0,0,1,154,not_reviewed
+r-5c82e19cc8de0f/puzzle-055,GPT-6.1 Terra,2,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,not_reviewed
+r-5c82e19cc8de0f/puzzle-056,GPT-6.1 Terra,2,puzzle-056,wait_only,94,0,94,0,0,94,0,0,0,1,94,not_reviewed
+r-5c82e19cc8de0f/puzzle-057,GPT-6.1 Terra,2,puzzle-057,wait_only,204,0,204,0,0,204,0,204,204,1,204,not_reviewed
+r-5c82e19cc8de0f/puzzle-058,GPT-6.1 Terra,2,puzzle-058,long_wait_tail,48,2,46,0,0,46,2,0,0,1,48,unavailable
+r-5c82e19cc8de0f/puzzle-059,GPT-6.1 Terra,2,puzzle-059,wait_only,102,0,102,0,0,102,0,0,0,2,102,not_reviewed
+r-5c82e19cc8de0f/puzzle-060,GPT-6.1 Terra,2,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-5c82e19cc8de0f/puzzle-061,GPT-6.1 Terra,2,puzzle-061,short_wait_tail,84,58,11,15,0,11,73,0,0,1,84,not_reviewed
+r-5c82e19cc8de0f/puzzle-062,GPT-6.1 Terra,2,puzzle-062,wait_only,152,0,152,0,0,152,0,0,0,2,152,not_reviewed
+r-5c82e19cc8de0f/puzzle-063,GPT-6.1 Terra,2,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,not_reviewed
+r-5c82e19cc8de0f/puzzle-064,GPT-6.1 Terra,2,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-5c82e19cc8de0f/puzzle-065,GPT-6.1 Terra,2,puzzle-065,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-5c82e19cc8de0f/puzzle-066,GPT-6.1 Terra,2,puzzle-066,wait_only,206,0,206,0,0,206,0,0,0,1,206,not_reviewed
+r-5c82e19cc8de0f/puzzle-067,GPT-6.1 Terra,2,puzzle-067,wait_only,114,0,114,0,0,114,0,0,0,1,114,not_reviewed
+r-5c82e19cc8de0f/puzzle-068,GPT-6.1 Terra,2,puzzle-068,wait_only,92,0,92,0,0,92,0,0,0,1,92,not_reviewed
+r-5c82e19cc8de0f/puzzle-069,GPT-6.1 Terra,2,puzzle-069,wait_only,202,0,202,0,0,202,0,0,0,1,202,not_reviewed
+r-5c82e19cc8de0f/puzzle-070,GPT-6.1 Terra,2,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-5c82e19cc8de0f/puzzle-071,GPT-6.1 Terra,2,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-5c82e19cc8de0f/puzzle-072,GPT-6.1 Terra,2,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-5c82e19cc8de0f/puzzle-073,GPT-6.1 Terra,2,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-5c82e19cc8de0f/puzzle-074,GPT-6.1 Terra,2,puzzle-074,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-5c82e19cc8de0f/puzzle-075,GPT-6.1 Terra,2,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-010,GPT-6.1 Terra,3,puzzle-010,long_wait_tail,250,44,206,0,0,206,44,0,0,0,40,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-011,GPT-6.1 Terra,3,puzzle-011,long_wait_tail,234,8,226,0,0,226,8,0,0,0,5,unavailable
+r-8a39b7a3bf8d4e/puzzle-013,GPT-6.1 Terra,3,puzzle-013,non_wait_finish,64,63,0,0,1,0,64,0,0,1,64,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-016,GPT-6.1 Terra,3,puzzle-016,short_wait_tail,132,98,34,0,0,34,98,0,0,1,132,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-018,GPT-6.1 Terra,3,puzzle-018,long_wait_tail,242,42,200,0,0,200,42,0,0,1,242,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-019,GPT-6.1 Terra,3,puzzle-019,wait_only,154,0,154,0,0,154,0,0,0,1,154,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-022,GPT-6.1 Terra,3,puzzle-022,wait_only,158,0,158,0,0,158,0,0,0,1,158,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-023,GPT-6.1 Terra,3,puzzle-023,long_wait_tail,146,34,111,0,1,111,35,0,0,1,146,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-024,GPT-6.1 Terra,3,puzzle-024,long_wait_tail,248,23,225,0,0,225,23,0,0,0,21,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-025,GPT-6.1 Terra,3,puzzle-025,wait_only,276,0,276,0,0,276,0,0,0,1,276,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-026,GPT-6.1 Terra,3,puzzle-026,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-027,GPT-6.1 Terra,3,puzzle-027,wait_only,430,0,430,0,0,430,0,0,0,1,430,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-028,GPT-6.1 Terra,3,puzzle-028,wait_only,186,0,186,0,0,186,0,0,0,1,186,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-029,GPT-6.1 Terra,3,puzzle-029,long_wait_tail,58,18,40,0,0,40,18,0,0,1,58,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-030,GPT-6.1 Terra,3,puzzle-030,wait_only,66,0,66,0,0,66,0,0,0,1,66,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-031,GPT-6.1 Terra,3,puzzle-031,long_wait_tail,54,3,51,0,0,51,3,0,0,1,54,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-032,GPT-6.1 Terra,3,puzzle-032,long_wait_tail,76,25,51,0,0,51,25,0,0,0,20,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-033,GPT-6.1 Terra,3,puzzle-033,wait_only,144,0,144,0,0,144,0,0,0,1,144,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-034,GPT-6.1 Terra,3,puzzle-034,wait_only,74,0,74,0,0,74,0,0,0,2,74,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-035,GPT-6.1 Terra,3,puzzle-035,wait_only,168,0,168,0,0,168,0,168,168,0,10,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-036,GPT-6.1 Terra,3,puzzle-036,wait_only,168,0,168,0,0,168,0,0,0,1,168,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-037,GPT-6.1 Terra,3,puzzle-037,wait_only,130,0,130,0,0,130,0,0,0,1,130,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-038,GPT-6.1 Terra,3,puzzle-038,wait_only,136,0,136,0,0,136,0,0,0,1,136,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-039,GPT-6.1 Terra,3,puzzle-039,wait_only,234,0,234,0,0,234,0,0,0,1,234,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-040,GPT-6.1 Terra,3,puzzle-040,wait_only,170,0,170,0,0,170,0,0,0,1,170,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-041,GPT-6.1 Terra,3,puzzle-041,wait_only,64,0,64,0,0,64,0,0,0,1,64,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-042,GPT-6.1 Terra,3,puzzle-042,wait_only,194,0,194,0,0,194,0,0,0,1,194,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-043,GPT-6.1 Terra,3,puzzle-043,wait_only,224,0,224,0,0,224,0,0,0,1,224,unavailable
+r-8a39b7a3bf8d4e/puzzle-044,GPT-6.1 Terra,3,puzzle-044,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-045,GPT-6.1 Terra,3,puzzle-045,wait_only,160,0,160,0,0,160,0,0,0,1,160,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-046,GPT-6.1 Terra,3,puzzle-046,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-047,GPT-6.1 Terra,3,puzzle-047,wait_only,94,0,94,0,0,94,0,15,15,1,94,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-048,GPT-6.1 Terra,3,puzzle-048,wait_only,122,0,122,0,0,122,0,0,0,1,122,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-049,GPT-6.1 Terra,3,puzzle-049,wait_only,210,0,210,0,0,210,0,0,0,1,210,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-050,GPT-6.1 Terra,3,puzzle-050,wait_only,314,0,314,0,0,314,0,0,0,1,314,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-051,GPT-6.1 Terra,3,puzzle-051,wait_only,190,0,190,0,0,190,0,0,0,1,190,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-052,GPT-6.1 Terra,3,puzzle-052,wait_only,162,0,162,0,0,162,0,0,0,1,162,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-053,GPT-6.1 Terra,3,puzzle-053,wait_only,164,0,164,0,0,164,0,0,0,1,164,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-054,GPT-6.1 Terra,3,puzzle-054,wait_only,154,0,154,0,0,154,0,0,0,1,154,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-055,GPT-6.1 Terra,3,puzzle-055,wait_only,376,0,376,0,0,376,0,376,376,1,376,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-056,GPT-6.1 Terra,3,puzzle-056,wait_only,94,0,94,0,0,94,0,0,0,1,94,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-057,GPT-6.1 Terra,3,puzzle-057,wait_only,204,0,204,0,0,204,0,204,204,1,204,unavailable
+r-8a39b7a3bf8d4e/puzzle-058,GPT-6.1 Terra,3,puzzle-058,wait_only,48,0,48,0,0,48,0,0,0,1,48,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-059,GPT-6.1 Terra,3,puzzle-059,long_wait_tail,102,8,94,0,0,94,8,94,94,2,102,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-060,GPT-6.1 Terra,3,puzzle-060,wait_only,128,0,128,0,0,128,0,0,0,1,128,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-061,GPT-6.1 Terra,3,puzzle-061,long_wait_tail,84,14,70,0,0,70,14,0,0,1,84,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-062,GPT-6.1 Terra,3,puzzle-062,wait_only,152,0,152,0,0,152,0,0,0,2,152,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-063,GPT-6.1 Terra,3,puzzle-063,wait_only,228,0,228,0,0,228,0,0,0,1,228,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-064,GPT-6.1 Terra,3,puzzle-064,wait_only,160,0,160,0,0,160,0,160,160,1,160,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-065,GPT-6.1 Terra,3,puzzle-065,wait_only,102,0,102,0,0,102,0,0,0,1,102,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-066,GPT-6.1 Terra,3,puzzle-066,wait_only,206,0,206,0,0,206,0,0,0,1,206,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-067,GPT-6.1 Terra,3,puzzle-067,wait_only,114,0,114,0,0,114,0,0,0,1,114,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-068,GPT-6.1 Terra,3,puzzle-068,long_wait_tail,92,22,69,0,1,69,23,0,0,0,20,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-069,GPT-6.1 Terra,3,puzzle-069,long_wait_tail,202,9,193,0,0,193,9,0,0,1,202,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-070,GPT-6.1 Terra,3,puzzle-070,wait_only,176,0,176,0,0,176,0,0,0,1,176,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-071,GPT-6.1 Terra,3,puzzle-071,wait_only,270,0,270,0,0,270,0,0,0,1,270,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-072,GPT-6.1 Terra,3,puzzle-072,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-073,GPT-6.1 Terra,3,puzzle-073,wait_only,138,0,138,0,0,138,0,0,0,1,138,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-074,GPT-6.1 Terra,3,puzzle-074,wait_only,132,0,132,0,0,132,0,0,0,1,132,not_reviewed
+r-8a39b7a3bf8d4e/puzzle-075,GPT-6.1 Terra,3,puzzle-075,wait_only,182,0,182,0,0,182,0,0,0,1,182,not_reviewed

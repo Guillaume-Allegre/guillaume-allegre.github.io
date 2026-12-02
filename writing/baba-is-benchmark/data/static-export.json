@@ -1,0 +1,30 @@
+{
+  "schema": "baba-lab.static-export.v1",
+  "generated_at": "2026-11-22T00:42:14.678135+00:00",
+  "cohort_sha256": "f5174a84e844a8ee701ddca43be041f261e1d9bbd014eb23fa8d677f5f39a523",
+  "attempts": 1575,
+  "references": 75,
+  "commands": 211804,
+  "native_reexecuted_attempts": 229,
+  "snapshot_hash_checked_attempts": 1346,
+  "reference_native_reexecutions": 75,
+  "references_with_unused_suffix": [
+    {
+      "task": "puzzle-030",
+      "signature": "0486efb71b4d26fe6c7db7e6332a21256890567ffa5df458e3864c9aba50d6de",
+      "commands": 29,
+      "reference_moves_recorded": 33,
+      "trailing_reference_moves": 4,
+      "validation_method": "native_reexecution",
+      "won": true,
+      "verified": true
+    }
+  ],
+  "backend_required": false,
+  "inference_calls": 0,
+  "game_assets_included": false,
+  "verification": "Snapshot hashes and original saved verification records checked for all attempts; missing undo branches and all references independently re-executed in the native runtime.",
+  "replay_graphics": {
+    "mode": "schematic"
+  }
+}
