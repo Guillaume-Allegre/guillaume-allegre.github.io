@@ -22,9 +22,11 @@
   ],
   "backend_required": false,
   "inference_calls": 0,
-  "game_assets_included": false,
+  "game_assets_included": true,
   "verification": "Snapshot hashes and original saved verification records checked for all attempts; missing undo branches and all references independently re-executed in the native runtime.",
   "replay_graphics": {
-    "mode": "schematic"
+    "mode": "installed_sprites",
+    "catalogs": 75,
+    "manifest": "data/sprite-export.json"
   }
 }

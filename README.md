@@ -93,7 +93,8 @@ static hosting, including GitHub Pages; no Python/game server is needed by visit
 Files are fetched on demand. Replay data is gzip-compressed and decoded using the
 browser Compression Streams API. The rest of the website remains plain HTML/CSS.
 
-The public viewer draws recorded states with original schematic tiles and labels.
+The public viewer renders recorded states with installed Baba Is You sprites and
+uses schematic tiles and labels where artwork is unavailable.
 The files under `data/` are the benchmark's public evidence, including replay
 states, decision logs, reference solutions, and configurations.
 Video export records a canvas in the browser (MP4 where supported, otherwise WebM).
@@ -103,10 +104,9 @@ re-execution of discarded undo branches and references. See
 `writing/baba-is-benchmark/data/static-export.json` for counts and provenance.
 
 Serve the site root, then visit `/writing/baba-is-benchmark/`. To refresh the
-data, run `tools/export_static_report.py` and `tools/prepare_website_report.py`
-from the sibling Baba benchmark project in a clean staging checkout. Copy the
-refreshed evidence after review. Keep this site's schematic renderer and cover
-when refreshing the article. The installed-art export belongs in local storage.
+data, run `tools/export_static_report.py`, `tools/export_report_sprites.py`, and
+`tools/prepare_website_report.py` from the sibling Baba benchmark project in a
+clean staging checkout. Copy the refreshed evidence after review.
 
 ## Failure analysis
 

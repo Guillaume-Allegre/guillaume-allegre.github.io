@@ -11,7 +11,8 @@
   <link rel="canonical" href="https://guillaume-allegre.com/writing/baba-is-benchmark/">
   <meta property="og:title" content="Baba Is Benchmark — Guillaume Allegre">
   <meta property="og:image" content="https://guillaume-allegre.com/writing/baba-is-benchmark/cover.png">
-  <meta property="og:image:alt" content="Baba Is Benchmark. Seven agent configurations, 75 puzzles and 1,575 recorded attempts.">
+  <meta property="og:image:alt" content="The opening board of Where Do I Go? from a recorded Baba Is You attempt.">
+  <script src="sprite-renderer.js" defer></script>
   <script src="static-video.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -34,7 +35,7 @@
     </div>
     <div class="hero-visual">
       <div class="word-heading" aria-label="Baba is you"><span>BABA</span><span>IS</span><span>YOU</span></div>
-      <div class="hero-board"><img id="hero-fallback" src="cover.png" width="1200" height="750" alt="Baba Is Benchmark. Seven agent configurations, 75 puzzles and 1,575 recorded attempts."><canvas hidden id="hero-board" width="740" height="480" aria-label="Schematic of the recorded opening board of Where Do I Go?"></canvas><p hidden id="hero-loading">Loading the recorded board…</p></div>
+      <div class="hero-board"><img id="hero-fallback" src="cover.png" width="1200" height="750" alt="Opening board of Where Do I Go? from a recorded Baba Is You attempt"><canvas hidden id="hero-board" width="740" height="480" aria-label="Recorded opening board of Where Do I Go?"></canvas><p hidden id="hero-loading">Loading the recorded board…</p></div>
       <div class="hero-caption"><span class="caption-tag">A REAL ATTEMPT</span><span>Where Do I Go? · Opus 5.5 · repetition 1</span><a href="#explorer">Inspect replay</a></div>
     </div>
   </section>
@@ -156,7 +157,7 @@
   </div>
 
   <section id="explorer" class="explorer-section">
-    <div class="explorer-intro"><div><p class="eyebrow" data-copy-id="copy-110">Saved games and logs</p><h2 data-copy-id="copy-111">Replay explorer</h2></div><p data-copy-id="copy-112">Choose a configuration, repetition and puzzle. Scrub through the full command trace, inspect the corresponding log, and compare it with the reference solution. An outline marks controllable objects on each board.</p></div>
+    <div class="explorer-intro"><div><p class="eyebrow" data-copy-id="copy-110">Saved games and logs</p><h2 data-copy-id="copy-111">Replay explorer</h2></div><p data-copy-id="copy-112">Choose a configuration, repetition and puzzle. Scrub through the full command trace, inspect the corresponding log, and compare it with the reference solution.</p></div>
     <div class="explorer-controls"><label>Configuration<select id="model-select"></select></label><label>Repetition<select id="rep-select"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label><label>World<select id="explorer-world"><option value="">All worlds</option></select></label><label class="level-select-label">Puzzle<select id="level-select"></select></label></div>
     <div class="attempt-heading"><div><span id="attempt-world" class="eyebrow"></span><h3 id="attempt-title">Loading attempt…</h3></div><div id="attempt-result" class="result-badge"></div></div>
     <div class="attempt-metrics" id="attempt-metrics"></div><details class="reader-tags"><summary>Proposed teaching tags · reader annotation</summary><p id="learning-tags"></p></details>
@@ -198,7 +199,7 @@
   </div></div>
     <details><summary>Exact player instructions</summary><pre id="player-prompt"></pre></details><details><summary>Pinned configuration and fingerprints</summary><pre id="fingerprints"></pre></details>
     <div class="evidence-links"><a href="data/outcomes.csv" download>Download 1,575 outcomes (CSV)</a><a href="data/summary.json" download>Results & run register (JSON)</a><a href="data/cohort.json" download>Fixed cohort manifest</a><a href="data/audit.json" download>Artifact checks</a><a href="data/static-export.json" download>Static replay validation</a><a href="data/reference-moves.json" download>Recorded reference moves</a><a href="data/public-log-redactions.json" download>Public log redactions</a><a href="data/failure-analysis.json" download>Failure census and review (JSON)</a><a href="data/failure-classifications.csv" download>1,037 failure classifications (CSV)</a><a href="data/failure-audit.json" download>63-case review and codebook</a><a href="data/failure-analysis-method.py" download>Reproduce the failure census (Python)</a><a href="data/learning-analysis.json" download>Prompt audit, 369 notebook versions and recovery (JSON)</a><a href="data/learning-evidence.json" download>Checked experiments and notebook passages (JSON)</a><a href="data/level-concepts.json" download>75-level teaching map and reference checkpoints</a><a href="data/notebook-postcampaign.json" download>Three post-campaign notebook updates</a><a href="data/learning-analysis-method.py" download>Reproduce the learning audit (Python)</a></div>
-    <p class="source-note" data-copy-id="copy-139">Presentation inspired by Preference Model’s <a href="https://preferencemodel.com/blog/slay-the-spire/" target="_blank" rel="noreferrer">Slay the Spire benchmark</a>. This report uses our own Baba campaign records and independent analysis. <a href="https://www.hempuli.com/Baba/">Baba Is You</a> is the work of Hempuli. This independent benchmark draws its replay boards as schematic diagrams of recorded game states. Agents played from text observations.</p>
+    <p class="source-note" data-copy-id="copy-139">Presentation inspired by Preference Model’s <a href="https://preferencemodel.com/blog/slay-the-spire/" target="_blank" rel="noreferrer">Slay the Spire benchmark</a>. This report uses our own Baba campaign records and independent analysis. <a href="https://www.hempuli.com/Baba/">Baba Is You</a> is the work of Hempuli. This independent benchmark renders its recorded boards with sprites and palettes from the installed game. Agents played from text observations.</p>
   </section>
 </main>
 <footer class="page-width"><a class="brand" href="/">Guillaume Allegre</a><p>Inspect the evidence. Replay the decisions.</p><a href="#top">Back to the beginning</a></footer>

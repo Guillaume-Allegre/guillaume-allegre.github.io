@@ -1,0 +1,539 @@
+{
+  "schema": "baba-lab.sprite-export.v1",
+  "generated_at": "2026-11-22T02:24:02.129931+00:00",
+  "catalogs": 75,
+  "attempts": 1575,
+  "references": 75,
+  "game_code_included": false,
+  "game_sprite_assets_included": true,
+  "phases": 3,
+  "source": "Installed Baba Is You sprites, per-level palettes and style overrides; the same renderer inputs as offline replay videos.",
+  "evidence": "Presentation-only update. Original replay files, command hashes, outcomes, logs and notebooks are unchanged.",
+  "tasks": [
+    {
+      "task": "puzzle-001",
+      "styles": 14,
+      "images": 330,
+      "sha256": "acbff6fd60bd4c80b082f63a5c8441d853e26b5809c1485739e18db210396bc4",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-002",
+      "styles": 12,
+      "images": 453,
+      "sha256": "b24a0205fc38cf1608b6529479c8bac603efd004134afacbe2649065d6d1c42c",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-003",
+      "styles": 11,
+      "images": 342,
+      "sha256": "0ffbae8d2dcd425ab74f346b796109cd1cc4eac4792a27ed147f165ea7ff1acf",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-004",
+      "styles": 18,
+      "images": 624,
+      "sha256": "c02ab7f9428a340f568e964a9dc608decd1186139c7c755de266e514055f06e3",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-005",
+      "styles": 13,
+      "images": 219,
+      "sha256": "781172b2aa4527b891df999fa589e3b78999c198d1bb4e115090a0f653a6bf0d",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-006",
+      "styles": 17,
+      "images": 477,
+      "sha256": "9f131fcd58eab4dae0e811bac37c6f3168dbd5277c3aae6c9d260431a839a1d6",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-007",
+      "styles": 19,
+      "images": 669,
+      "sha256": "cc12b21dc731a13223b3fc99d63f791ae90b4bcefb665342d3ae972440ab5948",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-008",
+      "styles": 11,
+      "images": 444,
+      "sha256": "d350f26e154675c1ed67aa6117f926791f39038c0c2294f8695e8f866541e933",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-009",
+      "styles": 18,
+      "images": 492,
+      "sha256": "b4131bae884a30ff373bfd52b06f397b07c7b013fb4e3dbd7703ee3ddbb846c8",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-010",
+      "styles": 17,
+      "images": 342,
+      "sha256": "100d159d25a9cac5394aecff5360f937a1b92146b68686c21ccac37594df7795",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-011",
+      "styles": 20,
+      "images": 426,
+      "sha256": "ced83ba569e6a43042e6a9668a528e60f604bf2cab63380f6f73b436c62ffb80",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-012",
+      "styles": 2,
+      "images": 120,
+      "sha256": "2287ca17b7c43734ad4250d452a81c4a6d4cc7b86c5eedc1934ff69a9cb7435d",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-013",
+      "styles": 15,
+      "images": 471,
+      "sha256": "5804f2651e62fdb5e597175194479e955556ce86346258e9d6a1bd894eed1e9f",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-014",
+      "styles": 25,
+      "images": 453,
+      "sha256": "1d506e457e82bd945ae87a27516a7dd84902086e2c41444ac7132c995f1fbd03",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-015",
+      "styles": 15,
+      "images": 405,
+      "sha256": "bf660725f55ab2479fd91aa454da0c9ed3ccadfa42cabc7cbb079c3cd2a1dbd4",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-016",
+      "styles": 19,
+      "images": 504,
+      "sha256": "cab8673b3cc321944968fd6fb465ed64177fd436536bef6128f8a997b6cd8770",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-017",
+      "styles": 13,
+      "images": 462,
+      "sha256": "42a628f222284ccc34b5639047d9f49d287f8f9e1f3cf23588dee437faca5099",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-018",
+      "styles": 24,
+      "images": 540,
+      "sha256": "94e1ccf5e3e4101287becb8c3e194c69087620261d405906c073915df07faba5",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-019",
+      "styles": 21,
+      "images": 381,
+      "sha256": "5a750570d50f44b77786ac9fcdbe5e4001aae78bf5bf2f0abec6267caf806b40",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-020",
+      "styles": 16,
+      "images": 348,
+      "sha256": "2b642821fa787ca5c93a7aa5bba8a7ba4ca0146dc1675ff92efb029ec4815c6d",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-021",
+      "styles": 13,
+      "images": 324,
+      "sha256": "0f1fda63c0215cea48a9ca13186a246ca4ea98aa25f737c8b27412ef65e90b1a",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-022",
+      "styles": 21,
+      "images": 345,
+      "sha256": "059f80394b0479af7fec6ab99276d5dc16b2c3efd49411f86c2fc51f4bdc39f9",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-023",
+      "styles": 15,
+      "images": 609,
+      "sha256": "1c23682c7ff94ffaec06a8750ebfed5a0b72b3d72944b67802e18ab89a9c81f9",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-024",
+      "styles": 21,
+      "images": 396,
+      "sha256": "3f73f3460460a62d3b35834e4a8467a1708c2289e4efabe2d529456d1f24ffbf",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-025",
+      "styles": 20,
+      "images": 369,
+      "sha256": "e62391ec5d5a371c52bf34d069678db5d5249f76c15d22fae087e74fd8c1c97c",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-026",
+      "styles": 16,
+      "images": 357,
+      "sha256": "ffbe5e2e997fd4fffdb89013ffa6655588ffa787abb713c4d06e7992aa1465a8",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-027",
+      "styles": 18,
+      "images": 372,
+      "sha256": "6809a917e23ef10f560cfa55670a67066f21931ae32e6f83bd8eee76f0a3c108",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-028",
+      "styles": 16,
+      "images": 339,
+      "sha256": "fc0e73d4ba2ef4d399dcc7bc58e5560ea7668674947d83a98baa6e8156e3604b",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-029",
+      "styles": 15,
+      "images": 336,
+      "sha256": "6c03d15644e59c2a20cba4054a2f5b1d9cf7e53ea6057182609c6936f7401e18",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-030",
+      "styles": 16,
+      "images": 366,
+      "sha256": "c309ec30d86010ce4f1f4c9f72a20e12453522a1e0b922371f1427ddb520a1c8",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-031",
+      "styles": 18,
+      "images": 489,
+      "sha256": "7c0388e12ee6d9c9ecad211ab1b94c4b798d73dfe7a9af8917af054b504c825c",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-032",
+      "styles": 17,
+      "images": 483,
+      "sha256": "aaa25c44f1be7b236c27fdc46196d5ab52d87a740a65ab4ece2dba397a86c5df",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-033",
+      "styles": 13,
+      "images": 318,
+      "sha256": "47006d044cba55eec2d2c4d4e52694690ecf910a4174fb69c3f81a86402ce415",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-034",
+      "styles": 16,
+      "images": 708,
+      "sha256": "860da66af8f09bd5522501a899d4466aecaf657c775155cb60d88bfe848c537d",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-035",
+      "styles": 16,
+      "images": 606,
+      "sha256": "8eacfda9c6f2f9fdd743ba875fd152af18545df68a7ece5bb7628a63b513dc4c",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-036",
+      "styles": 18,
+      "images": 495,
+      "sha256": "bf53c98f41603b74722af931f055cbb42de919d0c03686a72e4b649ecb9be759",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-037",
+      "styles": 22,
+      "images": 633,
+      "sha256": "9467eef6b283a2342b4a8b6089a6603f23e8a2d14392fb6faa0b578902a07779",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-038",
+      "styles": 23,
+      "images": 621,
+      "sha256": "cd25ae0981955a20ce026fb3aea4ac9c2bb8e049a15e41ae4142cdd9b617e6c0",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-039",
+      "styles": 14,
+      "images": 531,
+      "sha256": "0d365db68985ad2d7c52c94f38fca506ace39795a76ee9cff26ae5036e547a30",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-040",
+      "styles": 16,
+      "images": 366,
+      "sha256": "c309ec30d86010ce4f1f4c9f72a20e12453522a1e0b922371f1427ddb520a1c8",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-041",
+      "styles": 18,
+      "images": 489,
+      "sha256": "7c0388e12ee6d9c9ecad211ab1b94c4b798d73dfe7a9af8917af054b504c825c",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-042",
+      "styles": 18,
+      "images": 495,
+      "sha256": "bf53c98f41603b74722af931f055cbb42de919d0c03686a72e4b649ecb9be759",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-043",
+      "styles": 24,
+      "images": 627,
+      "sha256": "1a9d23d53586d9f22d85134a5e6008c024a5197d936993f01861f4f593b3269d",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-044",
+      "styles": 13,
+      "images": 525,
+      "sha256": "41e03cc095c53c9267bb26d60f51b1ead6810fab304667dae752a2f9968c4382",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-045",
+      "styles": 22,
+      "images": 537,
+      "sha256": "2f8be0ea5f58fd16ca6ad9fcb56610a47a4e5b4f455508015e23e28b2278185d",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-046",
+      "styles": 18,
+      "images": 519,
+      "sha256": "03438c012a1e60bfa30f5a313449ef50437803120bcc395f324b736b32758b9b",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-047",
+      "styles": 22,
+      "images": 849,
+      "sha256": "e3bf92bfdb261b9be690d50f4963b9862094334823efe1286cf93bba1639a06f",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-048",
+      "styles": 21,
+      "images": 678,
+      "sha256": "ee0b6331f96ab19c763e6fe4cc73dbf2f0050aa5c9276fd763dacbb5a007cff1",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-049",
+      "styles": 25,
+      "images": 633,
+      "sha256": "35ddc4d30617586e2b47228a8f20cabca0c4b21ce4a5ccd15e12946dd66b2092",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-050",
+      "styles": 25,
+      "images": 678,
+      "sha256": "e123ec286c9a01b81b82fd8ca8b34a7ecf6b23f10a0f97b2267ece460b9aa2d5",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-051",
+      "styles": 23,
+      "images": 522,
+      "sha256": "3308e917577791cf5304cff4d0c8f709b2e3cc713b4f476b3810b82ade3d4474",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-052",
+      "styles": 18,
+      "images": 546,
+      "sha256": "9bf1bb21e99e9d1659ca5fe87af28495cd32aef3cb7d95d6a70f7e71a635695a",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-053",
+      "styles": 26,
+      "images": 876,
+      "sha256": "6b8c959603d90b80293e6ddf78768f26ab928ede18603957dc2d94dda92a42e1",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-054",
+      "styles": 15,
+      "images": 606,
+      "sha256": "3e332f46c164c117b024235245b4158a899aaca5a2fb341d1163170b21740b33",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-055",
+      "styles": 19,
+      "images": 696,
+      "sha256": "db77d7adc86d952a1f7fdfaffb3481a10dcc431f3ff066cc7df95d06534e17be",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-056",
+      "styles": 17,
+      "images": 483,
+      "sha256": "30f187414c5ef4c549a8c52866f1bf2af48a7bb2572e2ad9918c90398d5deac7",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-057",
+      "styles": 24,
+      "images": 588,
+      "sha256": "2297f79428809d8529a25f7cf702ae78b28852157585547e41339749a032ea57",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-058",
+      "styles": 26,
+      "images": 816,
+      "sha256": "69fcc7562b6f264f79e8094232f677918de57bd89f96457a4c1d2897c9e3b168",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-059",
+      "styles": 25,
+      "images": 534,
+      "sha256": "bd98ca85ad7802fb8c86c961a789599e16f0b55e3de1f7078c6daabca589fccf",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-060",
+      "styles": 17,
+      "images": 246,
+      "sha256": "006e51407dfba72ebd01b09e343555938f171f8b9f1f23363dd23d6ca725e806",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-061",
+      "styles": 21,
+      "images": 599,
+      "sha256": "5711cdac12f5a533b52b334d0f68fce3876cc56a0ff25f5fae787a53672a71e5",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-062",
+      "styles": 21,
+      "images": 438,
+      "sha256": "ff73c37b6767b345a486834fc92e73542f194af880dba9343b2ae3dd180bb1de",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-063",
+      "styles": 30,
+      "images": 471,
+      "sha256": "7bdc2d79998ff08208ddc422fdf2a82c1b147569e5807d7b18980b1e8b073125",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-064",
+      "styles": 27,
+      "images": 423,
+      "sha256": "0fb99536f0a28f2f8f7e5ff176e7dbfee075a667e2245f74ce32b8c408309e6f",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-065",
+      "styles": 13,
+      "images": 630,
+      "sha256": "84c9437ef6ef218ac2d0098590a79015b5629ab6e1f3482d1a02b03d18f4adae",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-066",
+      "styles": 22,
+      "images": 519,
+      "sha256": "dfbcaf5d083d412337c3e7a389d43d3fd72cbf5ccf843aaf5131e05bc76e7fc1",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-067",
+      "styles": 21,
+      "images": 507,
+      "sha256": "6e9d581fd945030acd8f7b64992f3bf8951f419384098a9e619f7d6f2dd13cf3",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-068",
+      "styles": 16,
+      "images": 342,
+      "sha256": "2fb65ff892bbdd0ba54420fe17eb89d16f66e0f08275b82b4bd16f62d1bf3193",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-069",
+      "styles": 19,
+      "images": 453,
+      "sha256": "af97d62d46f2bd3ba2afb15fb4ce71282ccfdc0e52390e67b6b03386df479e2a",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-070",
+      "styles": 26,
+      "images": 537,
+      "sha256": "07f54f015155f39fb11a645cd50d9c02345604f7c7a40d9972a656d81ddd8601",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-071",
+      "styles": 27,
+      "images": 849,
+      "sha256": "1b6a8f6a868e41ca0f9e5f7bd5e50beb153c05b5bf4e08d41df03da3fcac0a45",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-072",
+      "styles": 20,
+      "images": 675,
+      "sha256": "a02007fe4463bc86f11dbccd4b5351dd5d1e206ab1f58970e6dcc9580765b5ff",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-073",
+      "styles": 17,
+      "images": 483,
+      "sha256": "30f187414c5ef4c549a8c52866f1bf2af48a7bb2572e2ad9918c90398d5deac7",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-074",
+      "styles": 13,
+      "images": 630,
+      "sha256": "84c9437ef6ef218ac2d0098590a79015b5629ab6e1f3482d1a02b03d18f4adae",
+      "missing_sprites": []
+    },
+    {
+      "task": "puzzle-075",
+      "styles": 26,
+      "images": 843,
+      "sha256": "1b9efb1e73d904a68748d3bd7599da4c7da7de845cb2921e4984224aa347c495",
+      "missing_sprites": []
+    }
+  ]
+}

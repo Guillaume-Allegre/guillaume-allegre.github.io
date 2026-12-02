@@ -11,7 +11,8 @@ let data, runs, tasks, currentRun, currentTask, episode, playback, referencePlay
 let states=[],referenceStates=[],images={},referenceImages={},action=0,referenceAction=0;
 let loadSerial=0,referenceSerial=0,timer=null,referenceTimer=null,logNodes=[],selectedSeq=null;
 let concepts=new Map();
-const imageCache=new WeakMap();
+let installedSprites=false,heroReplay=null;
+const spriteCatalogCache=new Map(),imageCache=new WeakMap();
 const outcomeCache=new Map();
 const colors={baba:'#ededed',keke:'#d78b8b',flag:'#efcf57',wall:'#7a647d',rock:'#b9a18b',water:'#598bdb',lava:'#e66d41',skull:'#c96872',key:'#ead064',door:'#bf985b',love:'#e7a0bc',grass:'#548950',ice:'#8ac4d4',tile:'#282332',ghost:'#b3c1c3'};
 
@@ -128,9 +129,10 @@ function decodeFrames(p){
   return p.frames.map(f=>{for(const id of f.removed)entities.delete(id);for(const row of f.changed)entities.set(row[0],row);return {...f,entities:[...entities.values()]};});
 }
 async function loadImages(atlas){if(!atlas)return null;if(imageCache.has(atlas))return imageCache.get(atlas);const pending=(async()=>{const result={};await Promise.all(Object.entries(atlas).map(([key,src])=>new Promise(resolve=>{const img=new Image();img.onload=()=>{result[key]=img;resolve();};img.onerror=resolve;img.src=src;})));return result;})();imageCache.set(atlas,pending);return pending;}
-function viewport(frames,w,h){
+function viewport(frames,w,h,spriteCatalog){
   let minX=w,minY=h,maxX=0,maxY=0;
-  for(const f of frames)for(const e of f.entities){if(['edge','tile','grass','flower','foliage'].includes(e[1]))continue;minX=Math.min(minX,e[2]);maxX=Math.max(maxX,e[2]);minY=Math.min(minY,e[3]);maxY=Math.max(maxY,e[3]);}
+  const background=spriteCatalog?['edge']:['edge','tile','grass','flower','foliage'];
+  for(const f of frames)for(const e of f.entities){if(background.includes(e[1]))continue;minX=Math.min(minX,e[2]);maxX=Math.max(maxX,e[2]);minY=Math.min(minY,e[3]);maxY=Math.max(maxY,e[3]);}
   if(minX>maxX)return {x:0,y:0,w,h};
   return {x:Math.max(0,minX-1),y:Math.max(0,minY-1),w:Math.min(w,maxX+2)-Math.max(0,minX-1),h:Math.min(h,maxY+2)-Math.max(0,minY-1)};
 }
@@ -169,7 +171,11 @@ function drawTile(ctx,entity,x,y,cell){
     ctx.fill();
   }
 }
-function drawBoard(canvas,state,p,img){
+function drawBoard(canvas,state,p,img,phase=Math.floor(performance.now()*7/1000)%3){
+  if(p.spriteCatalog){
+    window.BabaReplaySprites.draw(canvas,state,p,img,phase,drawTile);
+    return;
+  }
   const ctx=canvas.getContext('2d'),v=p.viewport,w=canvas.width,h=canvas.height,pad=15;
   ctx.clearRect(0,0,w,h);ctx.fillStyle='#111218';ctx.fillRect(0,0,w,h);ctx.imageSmoothingEnabled=false;
   const cell=Math.min((w-2*pad)/v.w,(h-2*pad)/v.h),ox=(w-cell*v.w)/2,oy=(h-cell*v.h)/2;
@@ -181,7 +187,33 @@ function drawBoard(canvas,state,p,img){
 }
 async function getPlayback(run,task,reference=false){
   const p=await fetchJSON(staticDelivery?(reference?`data/references/${task}.json.gz`:`data/playback/${run.id}/${task}.json.gz`):'api/replay?'+new URLSearchParams({run:run.id,task,reference:reference?'1':'0'}));
-  return staticDelivery?{...p,atlas:null,art:'Schematic replay'}:p;
+  if(!staticDelivery)return p;
+  if(installedSprites&&window.BabaReplaySprites){
+    if(!spriteCatalogCache.has(task)){
+      spriteCatalogCache.set(task,fetchJSON(`data/sprites/${task}.json.gz`).catch(()=>{
+        spriteCatalogCache.delete(task);
+        return null;
+      }));
+    }
+    const spriteCatalog=await spriteCatalogCache.get(task);
+    if(spriteCatalog)return {...p,spriteCatalog,atlas:spriteCatalog.images,art:'Installed Baba Is You sprites'};
+  }
+  return {...p,atlas:null,art:'Schematic replay'};
+}
+function animateSprites(){
+  if(!installedSprites||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  setInterval(()=>{
+    if(document.hidden)return;
+    const views=[['replay-board',states[action],playback,images],['reference-board',referenceStates[referenceAction],referencePlayback,referenceImages]];
+    if(heroReplay)views.push(['hero-board',heroReplay.state,heroReplay.playback,heroReplay.images]);
+    for(const [id,state,p,img]of views){
+      if(!state||!p?.spriteCatalog)continue;
+      const canvas=$(id);
+      if(canvas.closest('[hidden]'))continue;
+      const box=canvas.getBoundingClientRect();
+      if(box.bottom>0&&box.top<innerHeight)drawBoard(canvas,state,p,img);
+    }
+  },1000/7);
 }
 function setPlaybackControls(enabled){for(const id of ['play','step-back','step-next','scrubber'])$(id).disabled=!enabled;}
 async function loadAttempt(at=0,updateURL=true){
@@ -201,7 +233,7 @@ async function loadAttempt(at=0,updateURL=true){
   try{
     const p=await getPlayback(currentRun,currentTask.id);const decoded=decodeFrames(p),loaded=await loadImages(p.atlas);
     if(serial!==loadSerial)return;
-    playback=p;states=decoded;images=loaded;playback.viewport=viewport(states,p.width,p.height);
+    playback=p;states=decoded;images=loaded;playback.viewport=viewport(states,p.width,p.height,p.spriteCatalog);
     $('board-loading').hidden=true;$('scrubber').max=String(states.length-1);setPlaybackControls(true);
     $('verification').textContent=staticDelivery?(p.validation_method==='native_reexecution'?`Native trace checked at export · ${p.checked_commands} actions + final outcome`:`Recorded state hashes checked at export · ${p.checked_commands} actions + final outcome`):`Verified on replay · ${p.checked_commands} command hashes + final outcome match`;
     $('board-style').textContent=p.art;
@@ -266,7 +298,7 @@ function renderNotebook(){
 }
 async function loadReference(){
   const serial=++referenceSerial,run=currentRun,task=currentTask.id;$('reference-panel').hidden=false;$('reference-loading').hidden=false;pauseReference();
-  try{const p=await getPlayback(run,task,true),decoded=decodeFrames(p),loaded=await loadImages(p.atlas);if(serial!==referenceSerial||!$('show-reference').checked)return;referencePlayback=p;referenceStates=decoded;referenceImages=loaded;p.viewport=viewport(decoded,p.width,p.height);$('reference-loading').hidden=true;$('reference-scrubber').max=String(decoded.length-1);if(p.reference_moves_recorded>p.checked_commands)$('reference-length').textContent=`${p.checked_commands} moves to win · ${p.reference_moves_recorded} recorded`;
+  try{const p=await getPlayback(run,task,true),decoded=decodeFrames(p),loaded=await loadImages(p.atlas);if(serial!==referenceSerial||!$('show-reference').checked)return;referencePlayback=p;referenceStates=decoded;referenceImages=loaded;p.viewport=viewport(decoded,p.width,p.height,p.spriteCatalog);$('reference-loading').hidden=true;$('reference-scrubber').max=String(decoded.length-1);if(p.reference_moves_recorded>p.checked_commands)$('reference-length').textContent=`${p.checked_commands} moves to win · ${p.reference_moves_recorded} recorded`;
     setReferenceAction(0);}
   catch(e){if(serial===referenceSerial)$('reference-loading').textContent='Reference unavailable: '+e.message;}
 }
@@ -274,7 +306,7 @@ function setReferenceAction(n,updateURL=false){if(!referenceStates.length)return
 function pauseReference(){if(referenceTimer)clearInterval(referenceTimer);referenceTimer=null;$('reference-play').textContent='Play reference';}
 function toggleReferencePlay(){if(!referenceStates.length)return;if(referenceTimer){pauseReference();return;}if(referenceAction===referenceStates.length-1)setReferenceAction(0);$('reference-play').textContent='Pause reference';referenceTimer=setInterval(()=>{setReferenceAction(referenceAction+1);if(referenceAction===referenceStates.length-1)pauseReference();},250);}
 async function hero(){
-  try{const g=data.groups.find(g=>g.model==='claude-opus-5-5'),run=groupRuns(g)[0],p=await getPlayback(run,'puzzle-002'),decoded=decodeFrames(p),img=await loadImages(p.atlas);p.viewport=viewport(decoded,p.width,p.height);drawBoard($('hero-board'),decoded[0],p,img);$('hero-board').hidden=false;$('hero-fallback')?.setAttribute('hidden','');$('hero-loading').hidden=true;}catch{$('hero-loading').textContent=staticDelivery?'The recorded board could not be loaded. Please refresh to try again.':'Open this report with the local report server to load its recorded board.';}
+  try{const g=data.groups.find(g=>g.model==='claude-opus-5-5'),run=groupRuns(g)[0],p=await getPlayback(run,'puzzle-002'),decoded=decodeFrames(p),img=await loadImages(p.atlas);p.viewport=viewport(decoded,p.width,p.height,p.spriteCatalog);heroReplay={state:decoded[0],playback:p,images:img};drawBoard($('hero-board'),decoded[0],p,img);$('hero-board').hidden=false;$('hero-fallback')?.setAttribute('hidden','');$('hero-loading').hidden=true;}catch{$('hero-loading').textContent=staticDelivery?'The recorded board could not be loaded. Please refresh to try again.':'Open this report with the local report server to load its recorded board.';}
 }
 function wire(){
   $('concept-filter')?.addEventListener('change',()=>{for(const row of document.querySelectorAll('[data-concept-row]'))row.hidden=$('concept-filter').value==='intro'&&row.dataset.introduction!=='1';});
@@ -304,11 +336,11 @@ async function init(){
   try{
     data=await fetchJSON('data/summary.json');runs=new Map(data.runs.map(r=>[r.id,r]));tasks=new Map(data.tasks.map(t=>[t.id,t]));if($('learning-tags')){const teaching=await fetchJSON('data/level-concepts.json');concepts=new Map(teaching.levels.map(t=>[t.task_id,t]));}
     $('snapshot-date').textContent=new Date(data.generated_at).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});$('snapshot-date').dateTime=data.generated_at;
-    if(staticDelivery){const exported=await fetchJSON('data/static-export.json');$('audit-description').textContent=`All ${number(data.main_outcomes)} saved verification records and recorded snapshot hashes were checked. ${number(exported.native_reexecuted_attempts)} attempt traces with missing discarded-branch snapshots and all ${exported.references} references were independently re-executed in the matching native runtime during export. The other attempts use their recorded snapshots; these checks are distinguished in the inspector.`;}else $('audit-description').textContent=`The exporter checked cohort membership, matching assignments and configuration fingerprints, counters, budgets, and ${number(data.saved_verified)} successful saved verification records. Full re-simulation of all ${number(data.main_outcomes)} outcomes has not been performed by this report.`;
+    if(staticDelivery){const exported=await fetchJSON('data/static-export.json');installedSprites=exported.replay_graphics?.mode==='installed_sprites';$('audit-description').textContent=`All ${number(data.main_outcomes)} saved verification records and recorded snapshot hashes were checked. ${number(exported.native_reexecuted_attempts)} attempt traces with missing discarded-branch snapshots and all ${exported.references} references were independently re-executed in the matching native runtime during export. The other attempts use their recorded snapshots; these checks are distinguished in the inspector.`;}else $('audit-description').textContent=`The exporter checked cohort membership, matching assignments and configuration fingerprints, counters, budgets, and ${number(data.saved_verified)} successful saved verification records. Full re-simulation of all ${number(data.main_outcomes)} outcomes has not been performed by this report.`;
     $('player-prompt').textContent=data.prompt;$('fingerprints').textContent=JSON.stringify({protocol:data.protocol,engine:data.engine,settings:data.settings,code_sha256:data.code_sha256,suite_sha256:data.suite_sha256,reference_sha256:data.reference_sha256,cohort_sha256:data.cohort_sha256,generated_at:data.generated_at},null,2);
     const count=data.runs.filter(r=>r.main).filter(r=>r.outcomes.find(o=>o.task==='puzzle-011')?.won).length;$('hostile-count').textContent=count+' / 21';
     if(data.behavior)$('wait-tail-finding').textContent=`${number(data.behavior.majority_wait_tail_failures)} of ${number(data.behavior.failures)} unsuccessful attempts`;
-    initSelectors();renderResults();renderNotebookChart();renderEfficiency();renderRegister();wire();
+    initSelectors();renderResults();renderNotebookChart();renderEfficiency();renderRegister();wire();animateSprites();
     const selected=hashSelection();hero();
     if(selected){await selectAttempt(selected.run.model,selected.run.rep,selected.task,false,selected.at,selected.ref,selected.refAt);$('explorer').scrollIntoView();}else await selectAttempt('claude-opus-5-5',1,'puzzle-002');
   }catch(error){$('hero-loading').textContent=staticDelivery?'Results could not be loaded.':'Start the local report server to load results.';const panel=el('div','error-panel',staticDelivery?'Could not load report data. Please refresh to try again. '+error.message:'Could not load report data. Run .venv/bin/python -B tools/serve_continuous_report.py and open http://127.0.0.1:8766. '+error.message);document.querySelector('main').prepend(panel);}
