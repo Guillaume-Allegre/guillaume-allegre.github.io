@@ -37,6 +37,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 #landing { max-width: 700px; margin: 119px auto; }
 #landing h1 { margin-bottom: .6em; }
+#landing p { margin: 0 0 1.25em; }
 .links li { padding-bottom: 5px; }
 .links .contact { padding-bottom: 10px; font-family: var(--mono); }
 
@@ -56,6 +57,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .rows a { display: block; }
 .rows time,
 .rows span { display: block; color: var(--muted); font-size: 13px; }
+.rows .paper-links a { display: inline; }
 
 /* A post */
 

@@ -4,9 +4,9 @@ Plain static HTML for GitHub Pages. No build step, no web fonts, no dependencies
 small, isolated JavaScript files for charts, recorded replays and local video export.
 
 ```
-index.html              Name, then Writing / Work / Contact
-writing/index.html      List of posts
-work/index.html         List of projects and papers
+index.html              Name, short introduction, and navigation
+writing/index.html      Writing and papers
+work/index.html         Projects
 contact/index.html      Email and links
 assets/css/style.css    The only stylesheet
 CNAME                   Custom domain for GitHub Pages
@@ -40,7 +40,7 @@ python3 -m http.server 8000
 <body>
 <nav class="nav">
   <a class="home" href="/">Guillaume Allegre</a>
-  <a href="/writing/" aria-current="page">Writing</a>
+  <a href="/writing/" aria-current="location">Writing &amp; Papers</a>
   <a href="/work/">Work</a>
   <a href="/contact/">Contact</a>
 </nav>
